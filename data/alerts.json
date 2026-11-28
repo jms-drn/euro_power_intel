@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T22:46Z",
+ "generated_utc": "2026-11-28T23:01Z",
  "alerts": [
   {
    "id": "fr_min-low-since-2026-11-29",
@@ -8,22 +8,6 @@
    "title": "Lowest single French day-ahead price since 22 Nov 2026",
    "detail": "\u20ac158.78/MWh on 29 Nov 2026.",
    "link": "prices/explorer?subject=FR&measure=min"
-  },
-  {
-   "id": "hydro-high-since-2026-11-27",
-   "date": "2026-11-27",
-   "level": "since",
-   "title": "Highest hydro output (daily average) since 27 Mar 2026",
-   "detail": "9.6 GW on 27 Nov 2026.",
-   "link": "generation/explorer?subject=hydro"
-  },
-  {
-   "id": "demand-high-since-2026-11-27",
-   "date": "2026-11-27",
-   "level": "since",
-   "title": "Highest demand (daily average) since 29 Jan 2026",
-   "detail": "65.5 GW on 27 Nov 2026.",
-   "link": "demand/explorer"
   }
  ]
 }
