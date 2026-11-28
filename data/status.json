@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T15:46Z",
+ "generated_utc": "2026-11-28T16:16Z",
  "series": {
   "realised": {
    "months": [
@@ -173,7 +173,7 @@
     "2026-11"
    ],
    "first_utc": "2012-12-16T23:00Z",
-   "last_utc": "2026-11-28T15:00Z"
+   "last_utc": "2026-11-28T15:45Z"
   },
   "d1": {
    "months": [
@@ -699,15 +699,19 @@
    "last_utc": "2026-12-07T22:30Z"
   }
  },
- "last_live_update_utc": "2026-11-28T15:45Z",
+ "last_live_update_utc": "2026-11-28T16:16Z",
  "last_backfill_utc": "2026-10-26T15:47Z",
- "last_errors": [],
+ "last_errors": [
+  "latest: HTTP 500 for short_term : {\r\n\t\"error\":\"CONSUMPTION_COMMON_T05\",\r\n\t\"error_description\":\"Internal Server Error.\",\r\n\t\"error_uri\": \"\",\r\n\t\"error_details\": {\r\n\t\t\"transaction_id\":\"Id-f4fb0a6b98e6463e6ef6056a\"\r\n\t}\r\n}"
+ ],
  "power": {
-  "updated_utc": "2026-11-28T15:38Z",
+  "updated_utc": "2026-11-28T16:09Z",
   "errors": []
  },
  "market": {
-  "updated_utc": "2026-11-28T15:39Z",
-  "errors": []
+  "updated_utc": "2026-11-28T16:09Z",
+  "errors": [
+   "generation mix: HTTP 500 for generation_mix_15min_time_scale {'start_date': '2026-11-27T00:00:00+01:00', 'end_date': '2026-11-29T00:00:00+01:00'}: {\r\n\t\"error\":\"ACTUALGEN_COMMON_T05\",\r\n\t\"error_description\":\"Internal Server Error.\",\r\n\t\"error_uri\": \"\",\r\n\t\"error_details\": {\r\n\t\t\"transaction_id\":\"Id-1cfe0a6b6c2b3ee080f1e683\"\r\n\t}\r\n}"
+  ]
  }
 }
