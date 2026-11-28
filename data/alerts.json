@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T16:39Z",
+ "generated_utc": "2026-11-28T17:31Z",
  "alerts": [
   {
    "id": "fr_min-low-since-2026-11-29",
@@ -24,14 +24,6 @@
    "title": "Highest demand (daily average) since 29 Jan 2026",
    "detail": "65.5 GW on 27 Nov 2026.",
    "link": "demand/explorer"
-  },
-  {
-   "id": "nuc-delay-EC-EDF-05470-EDF-T-00104261-10",
-   "date": "2026-11-27",
-   "level": "event",
-   "title": "Return pushed back 58 days: Cattenom 3",
-   "detail": "Now due back 2027-01-31 (was 2026-12-04).",
-   "link": "nuclear/today"
   }
  ]
 }
