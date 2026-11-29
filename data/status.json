@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T22:50Z",
+ "generated_utc": "2026-11-29T23:01Z",
  "series": {
   "realised": {
    "months": [
@@ -173,7 +173,7 @@
     "2026-11"
    ],
    "first_utc": "2012-12-16T23:00Z",
-   "last_utc": "2026-11-29T22:15Z"
+   "last_utc": "2026-11-29T22:30Z"
   },
   "d1": {
    "months": [
@@ -344,10 +344,11 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "first_utc": "2012-12-16T23:00Z",
-   "last_utc": "2026-11-30T22:45Z"
+   "last_utc": "2026-11-30T23:00Z"
   },
   "d2": {
    "months": [
@@ -697,18 +698,18 @@
     "2026-12"
    ],
    "first_utc": "2012-12-16T23:00Z",
-   "last_utc": "2026-12-08T22:30Z"
+   "last_utc": "2026-12-09T22:30Z"
   }
  },
- "last_live_update_utc": "2026-11-29T22:50Z",
+ "last_live_update_utc": "2026-11-29T23:01Z",
  "last_backfill_utc": "2026-10-26T15:47Z",
  "last_errors": [],
  "power": {
-  "updated_utc": "2026-11-29T22:45Z",
+  "updated_utc": "2026-11-29T23:00Z",
   "errors": []
  },
  "market": {
-  "updated_utc": "2026-11-29T22:46Z",
+  "updated_utc": "2026-11-29T23:01Z",
   "errors": []
  }
 }

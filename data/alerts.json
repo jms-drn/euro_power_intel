@@ -1,4 +1,13 @@
 {
- "generated_utc": "2026-11-29T22:46Z",
- "alerts": []
+ "generated_utc": "2026-11-29T23:01Z",
+ "alerts": [
+  {
+   "id": "nuclear_out-high-since-2026-11-29",
+   "date": "2026-11-29",
+   "level": "since",
+   "title": "Highest nuclear output (daily average) since 1 Apr 2026",
+   "detail": "46.6 GW on 29 Nov 2026.",
+   "link": "generation/explorer?subject=nuclear"
+  }
+ ]
 }
