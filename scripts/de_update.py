@@ -3,12 +3,15 @@ France and Spain (every 15 minutes through the refresh service).
 - SMARD hourly demand, TSO areas and generation mix: the newest weekly
   chunk every run, and the newest two once every 6 hours to pick up later
   corrections. Series with no new chunk for 60 days (nuclear) are skipped.
-Then Germany's daily summaries are rebuilt.
+- Partner day-ahead prices (NL, AT, CZ, PL, DK1; ENTSO-E) through
+  de_prices.py, at most every 55 minutes (more often around the auction).
+Then Germany's daily summaries and spreads are rebuilt.
 Never stops the workflow: errors are printed and the run carries on, so the
 France and Spain data are always saved.
 Code note: no asterisks, double underscores or format codes inside
 f-strings (chat formatting strips them).
 """
+import os
 import traceback
 from datetime import datetime, timedelta, timezone
 from operator import mul
@@ -27,12 +30,11 @@ def due(state, key, minutes):
     return datetime.now(UTC) - de_store.parse_t(last) >= timedelta(minutes=minutes)
 
 
-def run():
-    state = de_store.load_state()
-    errors = []
+def smard_part(state, errors):
     now = datetime.now(UTC)
     deep = due(state, "smard_deep", 360)
     count = 2 if deep else 1
+    failed = len(errors)
     for dataset in ("demand", "mix"):
         try:
             idx = de_store.load_indexes(dataset, errors)
@@ -48,13 +50,38 @@ def run():
         except Exception as error:  # noqa: BLE001
             traceback.print_exc()
             errors.append(dataset + ": " + str(error))
-    if deep and not errors:
+    if deep and len(errors) == failed:
         state["smard_deep"] = de_store.fmt_t(now)
+
+
+def prices_part(state, errors):
+    if not os.environ.get("ENTSOE_API_KEY"):
+        errors.append("partner prices: ENTSOE_API_KEY is not set")
+        return
+    import de_prices
+    de_prices.update(state, errors)
+
+
+def run():
+    state = de_store.load_state()
+    errors = []
+    for name, part in (("SMARD", smard_part), ("prices", prices_part)):
+        try:
+            part(state, errors)
+        except Exception as error:  # noqa: BLE001
+            traceback.print_exc()
+            errors.append(name + ": " + str(error))
     try:
         de_store.summarise()
     except Exception as error:  # noqa: BLE001
         traceback.print_exc()
         errors.append("summaries: " + str(error))
+    try:
+        import de_spreads
+        de_spreads.build()
+    except Exception as error:  # noqa: BLE001
+        traceback.print_exc()
+        errors.append("spreads: " + str(error))
     de_store.save_state(state)
     if errors:
         print("Germany update finished with " + str(len(errors)) + " problem(s):")
