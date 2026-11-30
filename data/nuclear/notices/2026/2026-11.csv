@@ -1882,3 +1882,8 @@ Baisse à 50 MW : (30 min) - palier à 50 MW : (1 h)  baisse jusqu'à découpl
 Unit Ramping down before outage
 Ramp down to 50 MW : (30 min)  - threshold at 50 MW : (1 h) ramp down until decoupling."
 EDF-05470_EDF_T_00345658,1,2026-11-29T22:42Z,17W100P100P0123T,DAMPIERRE 4,890,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-11-30T09:00Z,2026-12-03T23:00Z,2026-11-30T09:00Z/2026-12-03T23:00Z/0/890,-
+EC-EDF-05470-EDF-T-00095811,10,2026-11-30T11:14Z,17W100P100P0092E,BLAYAIS 1,910,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-08-28T22:00Z,2026-12-13T22:00Z,2026-08-28T22:00Z/2026-12-13T22:00Z/0/910,"After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours.
+Stop likely to be extended.
+-------------------------------------
+Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
+arrêt susceptible de se prolonger"
