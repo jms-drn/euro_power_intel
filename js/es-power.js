@@ -4,6 +4,8 @@ import { ChartPanel } from "./chart.js";
 import { card } from "./market-common.js";
 import { fmtByUnit } from "./market-data.js";
 import { TimeExplorer } from "./time-explorer.js";
+// Adds the full-resolution CSV download to every explorer on the site.
+import "./explorer-export.js";
 import { QUARTER, addDays, dateKey, fmtDateTime, fmtNumber, fmtPct, fmtPeriod, fmtTime, heroHtml, parisMidnight, todayParis, writeHash } from "./util.js";
 import { ENTSOE, ES_FIRST, FUELS, REE, RENEWABLE, fuelValue, getFlowsDaily, getFlowsRaw, getMixDaily, getMixRaw, hydroGross, pumpValue, totalGen } from "./es-data.js";
 import { GW, cards, headlineBlock, meanOf, mul, pct, wireHeadline } from "./es-common.js";
