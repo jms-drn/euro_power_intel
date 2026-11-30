@@ -1,9 +1,12 @@
 // The pages of each market: sidebar label, header accent (after "France
 // Power"), document title, tabs and the code that draws each tab.
+// Germany (v6.0) has Demand so far; Prices follows. An address for a German
+// page that does not exist yet (such as de/overview after a market switch)
+// opens Demand instead.
 // Code note: no asterisks here (chat formatting strips them when pasted).
-
 const fr = name => import("./" + name + ".js");
 const es = async () => import("./es-pages.js");
+const de = async () => import("./de-demand.js");
 
 const FR_PAGES = {
   overview: {
@@ -114,12 +117,27 @@ const ES_PAGES = {
   }
 };
 
-export const SITE = { fr: FR_PAGES, es: ES_PAGES };
+const DE_PAGES = {
+  demand: {
+    label: "Demand", accent: "Demand Intelligence", doc: "Germany Power Demand Intelligence",
+    tabs: {
+      today: { label: "Today", load: async root => new (await de()).DeDemandToday(root) },
+      explorer: { label: "Explorer", load: async root => (await de()).deDemandExplorer(root) },
+      tso: { label: "By TSO area", load: async root => new (await de()).DeDemandTso(root) }
+    }
+  }
+};
+
+export const SITE = { fr: FR_PAGES, es: ES_PAGES, de: DE_PAGES };
+
+// Page to open when a market has no page of the name asked for.
+const FALLBACK = { de: "demand" };
 
 // The settings of one page of one market (or null).
 export function cfgOf(market, page) {
   const pages = SITE[market];
-  return pages ? pages[page] || null : null;
+  if (!pages) return null;
+  return pages[page] || pages[FALLBACK[market]] || null;
 }
 
 export const HOME_PAGE = { load: async root => new (await import("./home.js")).Home(root) };
