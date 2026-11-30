@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T22:46Z",
+ "generated_utc": "2026-11-30T23:01Z",
  "alerts": [
   {
    "id": "nuc-delay-EC-EDF-05470-EDF-T-00095811-10",
@@ -8,14 +8,6 @@
    "title": "Return pushed back 9 days: Blayais 1",
    "detail": "Now due back 2026-12-13 (was 2026-12-04).",
    "link": "nuclear/today"
-  },
-  {
-   "id": "nuclear_out-high-since-2026-11-29",
-   "date": "2026-11-29",
-   "level": "since",
-   "title": "Highest nuclear output (daily average) since 1 Apr 2026",
-   "detail": "46.6 GW on 29 Nov 2026.",
-   "link": "generation/explorer?subject=nuclear"
   }
  ]
 }
