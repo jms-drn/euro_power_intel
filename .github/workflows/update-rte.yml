@@ -6,7 +6,8 @@ name: Update RTE data
 # rather than the usual wildcard, which gets lost when pasted from chat.
 # Each run also re-checks the past 7 days, so a missed run loses nothing.
 # Can be started by hand from the Actions tab; re-running an old run is safe.
-# Spain (es_update.py) runs after France and never stops the France save.
+# Spain (es_update.py) and Germany (de_update.py) run after France and never
+# stop the France save.
 on:
   schedule:
     - cron: "47 0-23 1-31 1-12 0-6"
@@ -47,6 +48,8 @@ jobs:
         run: python scripts/update.py
       - name: Fetch Spain data
         run: python scripts/es_update.py
+      - name: Fetch Germany data
+        run: python scripts/de_update.py
       - name: Save updated data
         run: |
           git config user.name "github-actions[bot]"
@@ -73,6 +76,7 @@ jobs:
             git reset --hard origin/main
             python scripts/update.py
             python scripts/es_update.py
+            python scripts/de_update.py
             commit_data || exit 0
           done
           echo "Could not save the data after 3 attempts"
