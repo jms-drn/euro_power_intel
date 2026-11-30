@@ -5,7 +5,7 @@ France and Spain (every 15 minutes through the refresh service).
   corrections. Series with no new chunk for 60 days (nuclear) are skipped.
 - Partner day-ahead prices (NL, AT, CZ, PL, DK1; ENTSO-E) through
   de_prices.py, at most every 55 minutes (more often around the auction).
-Then Germany's daily summaries and spreads are rebuilt.
+Then Germany's daily summaries, spreads and bell alerts are rebuilt.
 Never stops the workflow: errors are printed and the run carries on, so the
 France and Spain data are always saved.
 Code note: no asterisks, double underscores or format codes inside
@@ -82,6 +82,12 @@ def run():
     except Exception as error:  # noqa: BLE001
         traceback.print_exc()
         errors.append("spreads: " + str(error))
+    try:
+        import de_alerts
+        de_alerts.build()
+    except Exception as error:  # noqa: BLE001
+        traceback.print_exc()
+        errors.append("alerts: " + str(error))
     de_store.save_state(state)
     if errors:
         print("Germany update finished with " + str(len(errors)) + " problem(s):")
