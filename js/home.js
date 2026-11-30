@@ -1,7 +1,8 @@
 // Home page: a minimal market picker. No sidebar or top bar: the site name,
-// the markets (live ones open their Overview; others are shown faded as
-// coming soon) and a one-line footer. Each visit plays a short fade-and-rise
-// entrance, skipped for visitors who ask their device for reduced motion.
+// the markets (live ones open their first page, usually Overview; others are
+// shown faded as coming soon) and a one-line footer. Each visit plays a short
+// fade-and-rise entrance, skipped for visitors who ask their device for
+// reduced motion.
 import { VERSION } from "./changelog-v5.js";
 import { flag } from "./flags.js";
 import { getPrices } from "./market-data.js";
@@ -48,13 +49,13 @@ export class Home {
               ${m.live ? `<span class="market-price" data-price="${key}">&nbsp;</span>` : ""}
               ${m.live && last === key ? `<span class="market-badge">Last visited</span>` : ""}`;
             return m.live
-              ? `<a class="market-card live" href="#${m.prefix}overview" data-market="${key}" title="Open ${m.name}" ${delay}>${inner}</a>`
+              ? `<a class="market-card live" href="#${m.prefix}${m.start || "overview"}" data-market="${key}" title="Open ${m.name}" ${delay}>${inner}</a>`
               : `<div class="market-card soon" aria-disabled="true" title="${m.name}: coming soon" ${delay}>${inner}</div>`;
           }).join("")}
         </div>
         <footer class="home-foot">
           <b>${SITE_LONG}</b> <span class="muted">· v${VERSION}</span><br>
-          <span class="muted">Data from the national transmission system operators (RTE, REE) and the ENTSO-E Transparency Platform.</span>
+          <span class="muted">Data from the national transmission system operators (RTE, REE), the Bundesnetzagentur (SMARD) and the ENTSO-E Transparency Platform.</span>
         </footer>
       </div>`;
   }
