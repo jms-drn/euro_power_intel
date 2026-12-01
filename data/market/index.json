@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T04:31Z",
+ "generated_utc": "2026-12-01T04:46Z",
  "price_months": {
   "FR": [
    "2015-01",
@@ -2046,7 +2046,7 @@
   "2026-12"
  ],
  "latest_price_utc": "2026-12-01T22:45Z",
- "latest_mix_utc": "2026-12-01T04:00Z",
+ "latest_mix_utc": "2026-12-01T04:15Z",
  "latest_flow_utc": {
   "BE": "2026-12-01T03:45Z",
   "DE": "2026-12-01T03:30Z",
