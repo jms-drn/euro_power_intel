@@ -6,3 +6,15 @@ EDF-05470_EDF_T_00345854,2,2026-12-01T08:29Z,17W100P100P0147F,ST LAURENT 1,915,P
 EDF-05470_EDF_T_00345854,3,2026-12-01T08:38Z,17W100P100P0147F,ST LAURENT 1,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-12T01:00Z,2026-12-13T16:00Z,2026-12-12T01:00Z/2026-12-13T16:00Z/0/915,"Sous réserve accord RTE.
 -------------------------------------
 Subject to TSO agreement."
+EC-EDF-05470-EDF-T-00099868,9,2026-12-01T09:53Z,17W100P100P0152M,TRICASTIN 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-08-28T22:00Z,2026-12-02T23:00Z,2026-08-28T22:00Z/2026-12-02T23:00Z/0/915,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.
+La remontée durera au moins 48h.
+Premier palier à atteindre : 202 MW.
+--------
+After its restart, the plant will gradually return by various load threshold to full power.
+The ramp-up period will take at least 48 hours.
+First threshold after restart : 202 MW."
+EDF-05470_EDF_T_00346081,1,2026-12-01T09:55Z,17W100P100P0148D,ST LAURENT 2,915,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-01T09:55Z,2026-12-02T09:55Z,2026-12-01T09:55Z/2026-12-02T09:55Z/400/515,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
