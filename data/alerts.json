@@ -1,13 +1,4 @@
 {
- "generated_utc": "2026-12-01T11:01Z",
- "alerts": [
-  {
-   "id": "nuc-delay-EC-EDF-05470-EDF-T-00095811-10",
-   "date": "2026-11-30",
-   "level": "event",
-   "title": "Return pushed back 9 days: Blayais 1",
-   "detail": "Now due back 2026-12-13 (was 2026-12-04).",
-   "link": "nuclear/today"
-  }
- ]
+ "generated_utc": "2026-12-01T11:16Z",
+ "alerts": []
 }
