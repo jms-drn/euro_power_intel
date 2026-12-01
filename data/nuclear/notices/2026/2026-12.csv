@@ -1,0 +1,4 @@
+identifier,version,publication_utc,unit_eic,unit_name,installed_mw,type,reason,status,start_utc,end_utc,intervals,remarks
+EDF-05470_EDF_T_00345957,1,2026-12-01T06:50Z,17W100P100P0118M,CRUAS 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-03T07:00Z,2026-12-03T12:00Z,2026-12-03T07:00Z/2026-12-03T12:00Z/905/10,"Remontée à puissance maximale sans palier.
+--------
+Ramp-up to maximal power without load threshold."
