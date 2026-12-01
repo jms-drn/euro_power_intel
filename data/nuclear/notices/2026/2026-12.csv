@@ -30,3 +30,4 @@ First threshold after restart : 202 MW."
 EDF-05470_EDF_T_00346087,1,2026-12-01T10:27Z,17W100P100P0153K,TRICASTIN 4,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-02T03:00Z,2026-12-02T03:30Z,2026-12-02T03:00Z/2026-12-02T03:30Z/180/735,"Essai programmé. Il sera précédé d'une baisse d'une durée de 1h30. La remontée à puissance maximale prendra 1h30.
 ----
 Planned test. The power decrease will take 1 hour and 30 minutes. The unit will return to full load in 1 hour and 30 minutes."
+EDF-05470_EDF_T_00346081,2,2026-12-01T11:49Z,17W100P100P0148D,ST LAURENT 2,915,UNPLANNED,FAILURE,ACTIVE,2026-12-01T09:55Z,2026-12-01T21:00Z,2026-12-01T09:55Z/2026-12-01T21:00Z/370/545,-
