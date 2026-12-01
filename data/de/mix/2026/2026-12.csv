@@ -1,3 +1,4 @@
 start_utc,min,lignite,hard_coal,gas,nuclear,wind_onshore,wind_offshore,solar,biomass,hydro,pump_gen,pump_load,other_conventional,other_renewable
 2026-11-30T23:00Z,60,9241,5395,14186,,14582,5239,,4301,1102,616,1049,1718,102
 2026-12-01T00:00Z,60,9467,5409,13649,,15000,5578,,4263,1107,668,2112,1783,102
+2026-12-01T01:00Z,60,9692,5434,13674,,15199,5645,,4262,1099,562,3202,1729,102
