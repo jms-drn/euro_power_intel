@@ -57,3 +57,19 @@ EDF-05470_EDF_T_00346191,1,2026-12-02T06:54Z,17W100P100P0136K,GRAVELINES 6,910,P
 --------
 Planned test."
 EDF-05470_EDF_T_00345854,4,2026-12-02T09:23Z,17W100P100P0147F,ST LAURENT 1,915,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-12T01:00Z,2026-12-13T16:00Z,2026-12-12T01:00Z/2026-12-13T16:00Z/0/915,-
+EC-EDF-05470-EDF-T-00099868,11,2026-12-02T13:06Z,17W100P100P0152M,TRICASTIN 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-08-28T22:00Z,2026-12-03T09:30Z,2026-08-28T22:00Z/2026-12-03T09:30Z/0/915,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.
+La remontée durera au moins 48h.
+Retour anticipé d'arrêt programmé, sous réserve d'accord du gestionnaire de réseau de transport.
+Premier palier à atteindre : 202 MW.
+-
+After its restart, the plant will gradually return by various load threshold to full power.
+The ramp-up period will take at least 48 hours.
+Early restart, subject to TSO agreement.
+First threshold after restart : 202 MW."
+EC-EDF-05470-EDF-T-00099868,12,2026-12-02T13:08Z,17W100P100P0152M,TRICASTIN 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-08-28T22:00Z,2026-12-03T09:30Z,2026-08-28T22:00Z/2026-12-03T09:30Z/0/915,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.
+La remontée durera au moins 48h.
+Premier palier à atteindre : 202 MW.
+-
+After its restart, the plant will gradually return by various load threshold to full power.
+The ramp-up period will take at least 48 hours.
+First threshold after restart : 202 MW."
