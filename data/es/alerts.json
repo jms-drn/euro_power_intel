@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T05:47Z",
+ "generated_utc": "2026-12-02T06:06Z",
  "alerts": [
   {
    "id": "es-base-hi-2026-12-01",
@@ -16,6 +16,94 @@
    "title": "Spanish demand peak 37.8 GW",
    "detail": "1 Dec 2026: highest since 15 Sep 2026.",
    "link": "es/demand/explorer"
+  },
+  {
+   "id": "es-basin-cantabricooccidental-lo-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Cantábrico Occidental reservoirs 52.4% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: emptiest for the time of year since 2011.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-cantabricooriental-lo-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Cantábrico Oriental reservoirs 50.7% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: emptiest for the time of year since 2006.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-cuencamediterraneaandaluza-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Cuenca Mediterránea Andaluza reservoirs 61.9% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since 2018.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-cuencasinternasdecataluna-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Cuencas Internas de Cataluña reservoirs 78.4% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since 2020.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-galiciacosta-lo-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Galicia Costa reservoirs 51.3% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: emptiest for the time of year since 2021.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-guadaletebarbate-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Guadalete-Barbate reservoirs 74.4% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-guadalquivir-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Guadalquivir reservoirs 69.2% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-guadiana-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Guadiana reservoirs 73.1% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-jucar-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "record",
+   "title": "Júcar reservoirs 52.8% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since records began in 1988.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-minosil-lo-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Miño - Sil reservoirs 50.6% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: emptiest for the time of year since 2021.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-segura-hi-2026-12-01",
+   "date": "2026-12-01",
+   "level": "since",
+   "title": "Segura reservoirs 45.4% full",
+   "detail": "MITECO bulletin of 1 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
   },
   {
    "id": "es-base-hi-2026-11-30",
@@ -109,24 +197,8 @@
    "id": "es-basin-segura-hi-2026-11-24",
    "date": "2026-11-24",
    "level": "since",
-   "title": "Segura reservoirs 45.8% full",
+   "title": "Segura reservoirs 46.0% full",
    "detail": "MITECO bulletin of 24 Nov 2026: fullest for the time of year since 2014.",
-   "link": "es/hydro/map"
-  },
-  {
-   "id": "es-res-move-136-2026-11-24",
-   "date": "2026-11-24",
-   "level": "event",
-   "title": "Fervenza reservoir up 17 points in a week",
-   "detail": "MITECO bulletin of 24 Nov 2026: Galicia Costa, 103 hm³, now 52% full.",
-   "link": "es/hydro/map"
-  },
-  {
-   "id": "es-res-move-96-2026-11-24",
-   "date": "2026-11-24",
-   "level": "event",
-   "title": "Cernadilla reservoir up 12 points in a week",
-   "detail": "MITECO bulletin of 24 Nov 2026: Duero, 255 hm³, now 29% full.",
    "link": "es/hydro/map"
   }
  ]
