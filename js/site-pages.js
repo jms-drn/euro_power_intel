@@ -8,6 +8,7 @@ const fr = name => import("./" + name + ".js");
 const es = async () => import("./es-pages.js");
 const de = async () => import("./de-demand.js");
 const dep = async () => import("./de-prices.js");
+const ded = async () => import("./de-drift.js");
 
 const FR_PAGES = {
   overview: {
@@ -132,7 +133,8 @@ const DE_PAGES = {
     tabs: {
       short: { label: "Short term", load: async root => new (await dep()).DePricesShort(root) },
       explorer: { label: "Explorer", load: async root => (await dep()).dePriceExplorer(root) },
-      spreads: { label: "Spreads", load: async root => new (await dep()).DeSpreads(root) }
+      spreads: { label: "Spreads", load: async root => new (await dep()).DeSpreads(root) },
+      drift: { label: "Spread drift", load: async root => new (await ded()).DeSpreadDrift(root) }
     }
   }
 };
