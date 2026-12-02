@@ -1,11 +1,16 @@
 // Germany data: loaders for the files written by scripts/de_store.py
-// (SMARD hourly demand and generation), de_spreads.py and de_alerts.py.
+// (SMARD hourly demand and generation), de_spreads.py and de_alerts.py, and
+// day-ahead prices for Germany and its neighbours (data/prices/ZONE).
 // Times in the files are UTC; days are Berlin days (the same clock as Paris).
+// Polish prices are used from 1 Jan 2018 (earlier years are patchy) and
+// Austrian from 1 Oct 2018 (before that Austria shared Germany's price).
 // Code note: no asterisks here (chat formatting strips them when pasted).
 import { cached, fetchText, parseUtc } from "./data.js";
-import { addDays, parisMidnight } from "./util.js";
+import { getPrices } from "./market-data.js";
+import { addDays, dateKey, parisMidnight } from "./util.js";
 
 export const DE_FIRST = "2015-01-01";
+export const PRICE_FIRST = "2015-01-05";
 export const SMARD = "Bundesnetzagentur | SMARD.de";
 export const ENTSOE = "ENTSO-E Transparency Platform";
 // The four transmission system operators' control areas. "value" is the
@@ -19,6 +24,23 @@ export const TSOS = [
 export const DEMAND_COLS = ["load", "residual", "load_50hertz", "load_amprion", "load_tennet", "load_transnetbw"];
 export const MIX_COLS = ["lignite", "hard_coal", "gas", "nuclear", "wind_onshore", "wind_offshore", "solar", "biomass",
   "hydro", "pump_gen", "pump_load", "other_conventional", "other_renewable"];
+
+// Price zones. Colours for NL, AT, CZ, PL and DK1 borrow the site's fuel
+// colours until zone colours are added to style.css.
+export const ZONE_INFO = {
+  DE: { name: "Germany", adj: "German", colour: "--z-de" },
+  FR: { name: "France", adj: "French", colour: "--z-fr" },
+  NL: { name: "Netherlands", adj: "Dutch", colour: "--f-hydro" },
+  AT: { name: "Austria", adj: "Austrian", colour: "--f-wind" },
+  CZ: { name: "Czech Republic", adj: "Czech", colour: "--f-coal" },
+  PL: { name: "Poland", adj: "Polish", colour: "--f-gas" },
+  DK1: { name: "Denmark (DK1)", adj: "west Danish", colour: "--f-bio" },
+  CH: { name: "Switzerland", adj: "Swiss", colour: "--z-ch" }
+};
+export const PARTNERS = ["FR", "NL", "AT", "CZ", "PL", "DK1", "CH"].map(z => ({ z, ...ZONE_INFO[z] }));
+const PARTNER_FROM = { AT: "2018-10-01", PL: "2018-01-01" };
+export const partnerFrom = z => PARTNER_FROM[z] || PRICE_FIRST;
+export const partnerOk = (z, d) => !PARTNER_FROM[z] || d >= PARTNER_FROM[z];
 
 const num = s => (s === "" || s == null ? null : Number(s));
 
@@ -96,5 +118,29 @@ export function getMixRaw(from, to) {
   return cached("de-mix-" + from + "-" + to, () => monthly("data/de/mix", from, to, MIX_COLS));
 }
 
+// ---------- Prices (EUR/MWh) ----------
+// Day-ahead prices of one zone: [{t, min, eur}], without the years left out.
+export function getZonePrices(z, from, to) {
+  const first = PARTNER_FROM[z];
+  return getPrices(z, from, to).then(rows => (first ? rows.filter(r => dateKey(r.t) >= first) : rows));
+}
+
 // ---------- Spreads (EUR/MWh, DE minus partner) ----------
-export const getSpreadsDaily = () => daily("spreads/daily");
+// data/de/spreads/daily.csv with Poland before 2018 and Austria before
+// Oct 2018 blanked, and rolling averages blanked until they have full windows.
+const SPREAD_KEYS = ["_base", "_spread", "_peak", "_conv", "_hours", "_r7", "_r30"];
+export function getSpreadsDaily() {
+  return cached("de-spreads-clean", async () => {
+    const t = await daily("spreads/daily");
+    for (const r of t.rows) {
+      for (const z of Object.keys(PARTNER_FROM)) {
+        const first = PARTNER_FROM[z];
+        const p = z.toLowerCase();
+        if (r.date < first) { for (const k of SPREAD_KEYS) r[p + k] = null; continue; }
+        if (r.date < addDays(first, 6)) r[p + "_r7"] = null;
+        if (r.date < addDays(first, 29)) r[p + "_r30"] = null;
+      }
+    }
+    return t;
+  });
+}
