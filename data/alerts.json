@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T22:46Z",
+ "generated_utc": "2026-12-02T23:01Z",
  "alerts": [
   {
    "id": "fr_base-high-since-2026-12-03",
@@ -8,14 +8,6 @@
    "title": "Highest French day-ahead baseload since 16 Dec 2022",
    "detail": "\u20ac368.28/MWh on 3 Dec 2026.",
    "link": "prices/explorer?subject=FR&measure=base"
-  },
-  {
-   "id": "nuclear_out-high-since-2026-12-01",
-   "date": "2026-12-01",
-   "level": "since",
-   "title": "Highest nuclear output (daily average) since 10 Mar 2026",
-   "detail": "46.9 GW on 1 Dec 2026.",
-   "link": "generation/explorer?subject=nuclear"
   }
  ]
 }
