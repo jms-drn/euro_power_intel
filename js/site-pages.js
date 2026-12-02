@@ -1,12 +1,13 @@
 // The pages of each market: sidebar label, header accent (after "France
 // Power"), document title, tabs and the code that draws each tab.
-// Germany (v6.0) has Demand so far; Prices follows. An address for a German
-// page that does not exist yet (such as de/overview after a market switch)
-// opens Demand instead.
+// Germany (v6.0) has Demand and Prices; Generation, Flows and Overview follow.
+// An address for a German page that does not exist yet (such as de/overview
+// after a market switch) opens Demand instead.
 // Code note: no asterisks here (chat formatting strips them when pasted).
 const fr = name => import("./" + name + ".js");
 const es = async () => import("./es-pages.js");
 const de = async () => import("./de-demand.js");
+const dep = async () => import("./de-prices.js");
 
 const FR_PAGES = {
   overview: {
@@ -124,6 +125,14 @@ const DE_PAGES = {
       today: { label: "Today", load: async root => new (await de()).DeDemandToday(root) },
       explorer: { label: "Explorer", load: async root => (await de()).deDemandExplorer(root) },
       tso: { label: "By TSO area", load: async root => new (await de()).DeDemandTso(root) }
+    }
+  },
+  prices: {
+    label: "Prices", accent: "Price Intelligence", doc: "Germany Power Price Intelligence", stepper: true, sharePeriod: true,
+    tabs: {
+      short: { label: "Short term", load: async root => new (await dep()).DePricesShort(root) },
+      explorer: { label: "Explorer", load: async root => (await dep()).dePriceExplorer(root) },
+      spreads: { label: "Spreads", load: async root => new (await dep()).DeSpreads(root) }
     }
   }
 };
