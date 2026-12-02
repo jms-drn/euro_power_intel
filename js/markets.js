@@ -21,7 +21,7 @@ export const MARKETS = {
   de: {
     code: "DE", name: "Germany", adj: "German", live: true, prefix: "de/", start: "demand/today",
     tso: "50Hertz, Amprion, TenneT and TransnetBW", zone: "DE",
-    blurb: "Demand by TSO area and residual load, with day-ahead prices and spreads to Germany's neighbours to follow.",
+    blurb: "Demand by TSO area and residual load, day-ahead prices and spreads to Germany's seven neighbours.",
     sources: "Bundesnetzagentur | SMARD.de hourly grid load, residual load and generation (CC BY 4.0); ENTSO-E Transparency Platform day-ahead prices. Germany's control area. Times in Central European time."
   }
 };
