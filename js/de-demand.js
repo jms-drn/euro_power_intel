@@ -1,6 +1,7 @@
 // Germany: Demand (Today, Explorer, By TSO area). SMARD hourly grid load for
 // Germany's control area, residual load (load minus wind and solar) and the
-// four TSO areas, which add up to the national figure.
+// four TSO areas. The areas add up to the national figure in recent years;
+// in earlier years SMARD's area figures differ from it by up to about 3%.
 // Code note: no asterisks here (chat formatting strips them when pasted).
 import { ChartPanel } from "./chart.js";
 import { bindPeriod, card, periodHtml } from "./market-common.js";
@@ -11,6 +12,7 @@ import { DE_FIRST, SMARD, TSOS, getDemandDaily, getDemandRaw } from "./de-data.j
 import { GW, cards, headlineBlock, meanOf, pct, wireHeadline } from "./es-common.js";
 
 const DAY364 = 31449600000;
+const TSO_NOTE = "The four areas add up to Germany's total in recent years; in earlier years SMARD's area figures differ from it by up to about 3%.";
 const pp = (a, b) => (a != null && b != null ? `${a - b >= 0 ? "+" : "−"}${fmtNumber(Math.abs(a - b), 1)} pp on last year` : "");
 
 export class DeDemandToday {
@@ -116,7 +118,7 @@ export function deDemandExplorer(root) {
     hasQuarters: () => false,
     fmt: (v, mm) => fmtByUnit(v, mm),
     sentenceSubject: (mm, subj) => (subj === "Demand" ? `German ${mm.short}` : `${subj} ${mm.short}`),
-    notes: () => ["Grid load for Germany's control area from SMARD, hourly. Daily peak, minimum and energy are for Germany as a whole. Daily figures need at least 20 hours of data. The four TSO areas add up to the national figure."]
+    notes: () => ["Grid load for Germany's control area from SMARD, hourly. Daily peak, minimum and energy are for Germany as a whole. Daily figures need at least 20 hours of data. " + TSO_NOTE]
   });
 }
 
@@ -126,7 +128,7 @@ export class DeDemandTso {
     this.writesHash = true;
     this.state = { preset: "last30", from: "", to: "" };
     root.innerHTML = `
-      ${heroHtml("German demand", "by TSO area.", "Grid load in the control areas of Germany's four transmission system operators, from SMARD. The areas are grid regions, not federal states, and add up to the national figure.")}
+      ${heroHtml("German demand", "by TSO area.", "Grid load in the control areas of Germany's four transmission system operators, from SMARD. The areas are grid regions, not federal states.")}
       <div class="toolbar">${periodHtml(DE_FIRST)}</div>
       ${headlineBlock()}
       <div data-cards></div>
@@ -166,8 +168,8 @@ export class DeDemandTso {
       for (const x of stats) x.share = total ? pct(x.mean || 0, total) : null;
       const totalCur = meanOf(days.map(d => table.byDate.get(d).mean).filter(v => v != null));
       this.root.querySelector("[data-cards]").innerHTML = cards([
-        card("Germany", GW(totalCur), "Average demand", " accent"),
-        ...stats.map(x => card(x.label, GW(x.mean), `${x.share != null ? fmtNumber(x.share, 1) + "% of the total" : ""}${x.change != null ? " · " + fmtPct(x.change, 1) + " on last year" : ""}`))
+        card("Germany", GW(totalCur), "Average demand, national figure", " accent"),
+        ...stats.map(x => card(x.label, GW(x.mean), `${x.share != null ? fmtNumber(x.share, 1) + "% of the four areas" : ""}${x.change != null ? " · " + fmtPct(x.change, 1) + " on last year" : ""}`))
       ]);
       const big = [...stats].sort((p, q) => (q.share || 0) - (p.share || 0)).at(0);
       const moved = stats.filter(x => x.change != null).sort((p, q) => Math.abs(q.change) - Math.abs(p.change)).at(0);
@@ -181,7 +183,7 @@ export class DeDemandTso {
           name: t.label, colour: t.colour, type: "line", stack: "tso", unit: "GW", decimals: 2, width: 0.6, areaOpacity: 0.8, symbols: false,
           data: days.filter(d => table.byDate.get(d)?.[t.daily] != null).map(d => [parisMidnight(d), table.byDate.get(d)?.[t.daily] / 1000])
         })),
-        notes: ["Changes on last year compare the same weekdays 364 days earlier, for days with data in both years."]
+        notes: ["Shares are of the four areas' combined total. Changes on last year compare the same weekdays 364 days earlier, for days with data in both years. " + TSO_NOTE]
       });
     } catch (error) {
       console.error(error);
