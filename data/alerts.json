@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-03T12:01Z",
+ "generated_utc": "2026-12-03T12:16Z",
  "alerts": [
   {
-   "id": "fr_base-high-since-2026-12-03",
-   "date": "2026-12-03",
+   "id": "fr_base-high-since-2026-12-04",
+   "date": "2026-12-04",
    "level": "since",
    "title": "Highest French day-ahead baseload since 16 Dec 2022",
-   "detail": "\u20ac368.28/MWh on 3 Dec 2026.",
+   "detail": "\u20ac396.55/MWh on 4 Dec 2026.",
    "link": "prices/explorer?subject=FR&measure=base"
   }
  ]
