@@ -197,3 +197,8 @@ Arrêt susceptible d'être prolongé.
 After its restart, the plant will gradually return by various load threshold to full power.
 The ramp-up period will take at least 48 hours.
 Stop likely to be extended."
+EDF-05470_EDF_T_00346850,1,2026-12-04T15:07Z,17W100P100P0106T,CHINON 1,905,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-04T15:05Z,2026-12-05T15:05Z,2026-12-04T15:05Z/2026-12-05T15:05Z/750/155,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
