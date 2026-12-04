@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T04:02Z",
+ "generated_utc": "2026-12-04T04:19Z",
  "alerts": [
   {
    "id": "de-sp-dod-fr-2026-12-04",
@@ -248,6 +248,14 @@
    "rule": "drift",
    "move": 22.69,
    "prev": 5.02
+  },
+  {
+   "id": "de-peak-hi-2026-12-02",
+   "date": "2026-12-02",
+   "level": "since",
+   "title": "German demand peak 76.4 GW",
+   "detail": "2 Dec 2026: highest since 3 Feb 2026.",
+   "link": "de/demand/explorer"
   },
   {
    "id": "de-sp-drift-fr-2026-12-02",
