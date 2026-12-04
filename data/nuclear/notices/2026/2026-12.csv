@@ -207,3 +207,9 @@ Prochain palier : 801 MW
 --------
 Unit is currently ramping up by steps
 Next step : 801 MW."
+EDF-05470_EDF_T_00346837,2,2026-12-04T16:20Z,17W100P100P0103Z,CATTENOM 2,1300,UNPLANNED,COMPLEMENTARY_INFORMATION,INACTIVE,2026-12-04T13:45Z,2026-12-04T16:18Z,2026-12-04T13:45Z/2026-12-04T16:18Z/1000/300,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
+EDF-05470_EDF_T_00346850,2,2026-12-04T16:22Z,17W100P100P0106T,CHINON 1,905,UNPLANNED,FAILURE,ACTIVE,2026-12-04T15:05Z,2026-12-04T17:15Z,2026-12-04T15:05Z/2026-12-04T17:15Z/750/155,-
