@@ -1,6 +1,22 @@
 {
- "generated_utc": "2026-12-04T22:46Z",
+ "generated_utc": "2026-12-04T23:01Z",
  "alerts": [
+  {
+   "id": "gas-high-since-2026-12-04",
+   "date": "2026-12-04",
+   "level": "since",
+   "title": "Highest gas-fired output (daily average) since 7 Jan 2026",
+   "detail": "7.4 GW on 4 Dec 2026.",
+   "link": "generation/explorer?subject=gas"
+  },
+  {
+   "id": "hydro-high-since-2026-12-04",
+   "date": "2026-12-04",
+   "level": "since",
+   "title": "Highest hydro output (daily average) since 14 Mar 2026",
+   "detail": "9.9 GW on 4 Dec 2026.",
+   "link": "generation/explorer?subject=hydro"
+  },
   {
    "id": "nuc-delay-EC-EDF-05470-EDF-T-00095811-11",
    "date": "2026-12-04",
@@ -8,14 +24,6 @@
    "title": "Return pushed back 10 days: Blayais 1",
    "detail": "Now due back 2026-12-23 (was 2026-12-13).",
    "link": "nuclear/today"
-  },
-  {
-   "id": "gas-high-since-2026-12-03",
-   "date": "2026-12-03",
-   "level": "since",
-   "title": "Highest gas-fired output (daily average) since 19 Jan 2026",
-   "detail": "7.2 GW on 3 Dec 2026.",
-   "link": "generation/explorer?subject=gas"
   }
  ]
 }
