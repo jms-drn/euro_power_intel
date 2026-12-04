@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T17:31Z",
+ "generated_utc": "2026-12-04T17:46Z",
  "alerts": [
   {
    "id": "nuc-delay-EC-EDF-05470-EDF-T-00095811-11",
@@ -16,14 +16,6 @@
    "title": "Highest gas-fired output (daily average) since 19 Jan 2026",
    "detail": "7.2 GW on 3 Dec 2026.",
    "link": "generation/explorer?subject=gas"
-  },
-  {
-   "id": "nuc-delay-EDF-05470_EDF_T_00327766-3",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "Return pushed back 7 days: Gravelines 3",
-   "detail": "Now due back 2026-12-25 (was 2026-12-17).",
-   "link": "nuclear/today"
   }
  ]
 }
