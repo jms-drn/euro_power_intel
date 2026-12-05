@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T14:46Z",
+ "generated_utc": "2026-12-05T15:01Z",
  "alerts": [
   {
    "id": "gas-high-since-2026-12-04",
@@ -16,14 +16,6 @@
    "title": "Highest hydro output (daily average) since 27 Mar 2026",
    "detail": "9.8 GW on 4 Dec 2026.",
    "link": "generation/explorer?subject=hydro"
-  },
-  {
-   "id": "nuc-delay-EC-EDF-05470-EDF-T-00095811-11",
-   "date": "2026-12-04",
-   "level": "event",
-   "title": "Return pushed back 10 days: Blayais 1",
-   "detail": "Now due back 2026-12-23 (was 2026-12-13).",
-   "link": "nuclear/today"
   }
  ]
 }
