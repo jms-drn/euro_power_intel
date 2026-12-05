@@ -1,9 +1,9 @@
 {
- "flows_fetched_utc": "2026-12-05T18:46Z",
- "mix_fetched_utc": "2026-12-05T19:33Z",
- "notices_fetched_to_utc": "2026-12-05T19:33Z",
- "output_fetched_utc": "2026-12-05T18:45Z",
+ "flows_fetched_utc": "2026-12-05T19:46Z",
+ "mix_fetched_utc": "2026-12-05T19:46Z",
+ "notices_fetched_to_utc": "2026-12-05T19:45Z",
+ "output_fetched_utc": "2026-12-05T19:45Z",
  "prices_fetched_utc": "2026-12-05T19:16Z",
  "reserves_fetched_utc": "2026-12-05T10:46Z",
- "units_fetched_utc": "2026-12-05T18:45Z"
+ "units_fetched_utc": "2026-12-05T19:45Z"
 }
