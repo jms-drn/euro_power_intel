@@ -5,7 +5,9 @@ France and Spain (every 15 minutes through the refresh service).
   corrections. Series with no new chunk for 60 days (nuclear) are skipped.
 - Partner day-ahead prices (NL, AT, CZ, PL, DK1; ENTSO-E) through
   de_prices.py, at most every 55 minutes (more often around the auction).
-Then Germany's daily summaries, spreads and bell alerts are rebuilt.
+Then Germany's daily summaries, spreads, hourly market file and capture
+prices (de_hourly.py: this year, or every year when files are missing) and
+bell alerts are rebuilt.
 Never stops the workflow: errors are printed and the run carries on, so the
 France and Spain data are always saved.
 Code note: no asterisks, double underscores or format codes inside
@@ -62,6 +64,24 @@ def prices_part(state, errors):
     de_prices.update(state, errors)
 
 
+def rebuild(name, errors):
+    try:
+        if name == "summaries":
+            de_store.summarise()
+        elif name == "spreads":
+            import de_spreads
+            de_spreads.build()
+        elif name == "hourly":
+            import de_hourly
+            de_hourly.update()
+        elif name == "alerts":
+            import de_alerts
+            de_alerts.build()
+    except Exception as error:  # noqa: BLE001
+        traceback.print_exc()
+        errors.append(name + ": " + str(error))
+
+
 def run():
     state = de_store.load_state()
     errors = []
@@ -71,23 +91,8 @@ def run():
         except Exception as error:  # noqa: BLE001
             traceback.print_exc()
             errors.append(name + ": " + str(error))
-    try:
-        de_store.summarise()
-    except Exception as error:  # noqa: BLE001
-        traceback.print_exc()
-        errors.append("summaries: " + str(error))
-    try:
-        import de_spreads
-        de_spreads.build()
-    except Exception as error:  # noqa: BLE001
-        traceback.print_exc()
-        errors.append("spreads: " + str(error))
-    try:
-        import de_alerts
-        de_alerts.build()
-    except Exception as error:  # noqa: BLE001
-        traceback.print_exc()
-        errors.append("alerts: " + str(error))
+    for name in ("summaries", "spreads", "hourly", "alerts"):
+        rebuild(name, errors)
     de_store.save_state(state)
     if errors:
         print("Germany update finished with " + str(len(errors)) + " problem(s):")
