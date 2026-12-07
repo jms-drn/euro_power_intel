@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-07T19:03Z",
+ "generated_utc": "2026-12-07T23:28Z",
  "alerts": [
   {
    "id": "de-sp-dod-fr-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−FR base spread narrowed 52.67 €/MWh tomorrow",
+   "title": "DE−FR base spread narrowed 52.67 €/MWh",
    "detail": "8 Dec 2026: spread −17.51 €/MWh (DE 262.74, FR 280.25), from +35.16 the day before.",
    "link": "de/prices/drift",
    "partner": "FR",
@@ -28,7 +28,7 @@
    "id": "de-sp-dod-nl-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−NL base spread narrowed 9.80 €/MWh tomorrow",
+   "title": "DE−NL base spread narrowed 9.80 €/MWh",
    "detail": "8 Dec 2026: spread +9.13 €/MWh (DE 262.74, NL 253.61), from +18.93 the day before.",
    "link": "de/prices/drift",
    "partner": "NL",
@@ -51,7 +51,7 @@
    "id": "de-sp-dod-at-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−AT base spread narrowed 47.30 €/MWh tomorrow",
+   "title": "DE−AT base spread narrowed 47.30 €/MWh",
    "detail": "8 Dec 2026: spread −35.80 €/MWh (DE 262.74, AT 298.54), from −83.10 the day before.",
    "link": "de/prices/drift",
    "partner": "AT",
@@ -74,7 +74,7 @@
    "id": "de-sp-dod-cz-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−CZ base spread narrowed 49.54 €/MWh tomorrow",
+   "title": "DE−CZ base spread narrowed 49.54 €/MWh",
    "detail": "8 Dec 2026: spread −11.35 €/MWh (DE 262.74, CZ 274.09), from −60.89 the day before.",
    "link": "de/prices/drift",
    "partner": "CZ",
@@ -85,7 +85,7 @@
    "id": "de-sp-dod-pl-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−PL base spread widened 203.51 €/MWh tomorrow",
+   "title": "DE−PL base spread widened 203.51 €/MWh",
    "detail": "8 Dec 2026: spread +132.03 €/MWh (DE 262.74, PL 130.71), from −71.48 the day before.",
    "link": "de/prices/drift",
    "partner": "PL",
@@ -108,7 +108,7 @@
    "id": "de-sp-dod-dk1-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−DK1 base spread narrowed 30.72 €/MWh tomorrow",
+   "title": "DE−DK1 base spread narrowed 30.72 €/MWh",
    "detail": "8 Dec 2026: spread +9.43 €/MWh (DE 262.74, DK1 253.30), from +40.15 the day before.",
    "link": "de/prices/drift",
    "partner": "DK1",
@@ -119,7 +119,7 @@
    "id": "de-sp-dod-ch-2026-12-08",
    "date": "2026-12-08",
    "level": "event",
-   "title": "DE−CH base spread narrowed 40.98 €/MWh tomorrow",
+   "title": "DE−CH base spread narrowed 40.98 €/MWh",
    "detail": "8 Dec 2026: spread −12.43 €/MWh (DE 262.74, CH 275.17), from +28.55 the day before.",
    "link": "de/prices/drift",
    "partner": "CH",
@@ -137,6 +137,14 @@
    "rule": "drift",
    "move": 46.24,
    "prev": 43.63
+  },
+  {
+   "id": "de-peak-hi-2026-12-07",
+   "date": "2026-12-07",
+   "level": "since",
+   "title": "German demand peak 77.5 GW",
+   "detail": "7 Dec 2026: highest since 3 Feb 2026.",
+   "link": "de/demand/explorer"
   },
   {
    "id": "de-sp-dod-fr-2026-12-07",
@@ -634,140 +642,6 @@
    "rule": "drift",
    "move": 30.17,
    "prev": 22.69
-  },
-  {
-   "id": "de-base-hi-2026-12-03",
-   "date": "2026-12-03",
-   "level": "since",
-   "title": "German baseload 558.05 €/MWh",
-   "detail": "3 Dec 2026: highest since 1 Sep 2022.",
-   "link": "de/prices/explorer"
-  },
-  {
-   "id": "de-sp-dod-fr-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−FR base spread widened 203.18 €/MWh",
-   "detail": "3 Dec 2026: spread +189.77 €/MWh (DE 558.05, FR 368.28), from −13.41 the day before.",
-   "link": "de/prices/drift",
-   "partner": "FR",
-   "rule": "dod",
-   "move": 203.18
-  },
-  {
-   "id": "de-sp-drift-fr-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−FR spread drifting: 7-day average 5.71 €/MWh below its 30-day average",
-   "detail": "3 Dec 2026: 7-day average +22.10 €/MWh, 30-day +27.81 €/MWh (DE minus FR).",
-   "link": "de/prices/drift",
-   "partner": "FR",
-   "rule": "drift",
-   "move": -5.71,
-   "prev": -25.94
-  },
-  {
-   "id": "de-sp-dod-nl-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−NL base spread widened 18.33 €/MWh",
-   "detail": "3 Dec 2026: spread +25.84 €/MWh (DE 558.05, NL 532.20), from +7.51 the day before.",
-   "link": "de/prices/drift",
-   "partner": "NL",
-   "rule": "dod",
-   "move": 18.33
-  },
-  {
-   "id": "de-sp-drift-nl-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−NL spread drifting: 7-day average 7.45 €/MWh above its 30-day average",
-   "detail": "3 Dec 2026: 7-day average +12.75 €/MWh, 30-day +5.30 €/MWh (DE minus NL).",
-   "link": "de/prices/drift",
-   "partner": "NL",
-   "rule": "drift",
-   "move": 7.45,
-   "prev": 5.06
-  },
-  {
-   "id": "de-sp-dod-at-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−AT base spread narrowed 78.48 €/MWh",
-   "detail": "3 Dec 2026: spread +20.71 €/MWh (DE 558.05, AT 537.34), from −57.77 the day before.",
-   "link": "de/prices/drift",
-   "partner": "AT",
-   "rule": "dod",
-   "move": 78.48
-  },
-  {
-   "id": "de-sp-drift-at-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−AT spread drifting: 7-day average 8.50 €/MWh above its 30-day average",
-   "detail": "3 Dec 2026: 7-day average −16.62 €/MWh, 30-day −25.12 €/MWh (DE minus AT).",
-   "link": "de/prices/drift",
-   "partner": "AT",
-   "rule": "drift",
-   "move": 8.5,
-   "prev": 6.65
-  },
-  {
-   "id": "de-sp-dod-cz-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−CZ base spread narrowed 82.26 €/MWh",
-   "detail": "3 Dec 2026: spread +23.32 €/MWh (DE 558.05, CZ 534.73), from −58.94 the day before.",
-   "link": "de/prices/drift",
-   "partner": "CZ",
-   "rule": "dod",
-   "move": 82.26
-  },
-  {
-   "id": "de-sp-dod-pl-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−PL base spread narrowed 47.86 €/MWh",
-   "detail": "3 Dec 2026: spread +22.94 €/MWh (DE 558.05, PL 535.11), from −24.92 the day before.",
-   "link": "de/prices/drift",
-   "partner": "PL",
-   "rule": "dod",
-   "move": 47.86
-  },
-  {
-   "id": "de-sp-drift-dk1-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−DK1 spread drifting: 7-day average 7.11 €/MWh above its 30-day average",
-   "detail": "3 Dec 2026: 7-day average +11.27 €/MWh, 30-day +4.16 €/MWh (DE minus DK1).",
-   "link": "de/prices/drift",
-   "partner": "DK1",
-   "rule": "drift",
-   "move": 7.11,
-   "prev": 6.73
-  },
-  {
-   "id": "de-sp-dod-ch-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−CH base spread widened 210.30 €/MWh",
-   "detail": "3 Dec 2026: spread +192.99 €/MWh (DE 558.05, CH 365.06), from −17.31 the day before.",
-   "link": "de/prices/drift",
-   "partner": "CH",
-   "rule": "dod",
-   "move": 210.3
-  },
-  {
-   "id": "de-sp-drift-ch-2026-12-03",
-   "date": "2026-12-03",
-   "level": "event",
-   "title": "DE−CH spread drifting: 7-day average 22.69 €/MWh above its 30-day average",
-   "detail": "3 Dec 2026: 7-day average +9.84 €/MWh, 30-day −12.85 €/MWh (DE minus CH).",
-   "link": "de/prices/drift",
-   "partner": "CH",
-   "rule": "drift",
-   "move": 22.69,
-   "prev": 5.02
   }
  ]
 }
