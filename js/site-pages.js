@@ -9,6 +9,8 @@ const es = async () => import("./es-pages.js");
 const de = async () => import("./de-demand.js");
 const dep = async () => import("./de-prices.js");
 const ded = async () => import("./de-drift.js");
+const dea = async () => import("./de-analysis.js");
+const dec = async () => import("./de-capture.js");
 
 const FR_PAGES = {
   overview: {
@@ -134,7 +136,11 @@ const DE_PAGES = {
       short: { label: "Short term", load: async root => new (await dep()).DePricesShort(root) },
       explorer: { label: "Explorer", load: async root => (await dep()).dePriceExplorer(root) },
       spreads: { label: "Spreads", load: async root => new (await dep()).DeSpreads(root) },
-      drift: { label: "Spread drift", load: async root => new (await ded()).DeSpreadDrift(root) }
+      drift: { label: "Spread drift", load: async root => new (await ded()).DeSpreadDrift(root) },
+      mix: { label: "Mix & Price", load: async root => new (await dea()).DeMixPrice(root) },
+      negative: { label: "Negative Prices", load: async root => new (await dea()).DeNegative(root) },
+      capture: { label: "Capture Prices", load: async root => new (await dec()).DeCapture(root) },
+      residual: { label: "Residual Demand", load: async root => new (await dec()).DeResidual(root) }
     }
   }
 };
