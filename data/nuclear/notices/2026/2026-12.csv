@@ -306,3 +306,8 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 --------
 Unit is currently ramping up by steps - next step : 184 MW
 Ramp-up to 184 MW : 2h30 - Threshold at 184 MW : 1h - Ramp-up to 794 MW : 9h30 - Threshold at 794 MW : 3h - Ramp-up to 920 MW : 5h"
+EDF-05470_EDF_T_00346400,16,2026-12-07T15:46Z,17W100P100P0152M,TRICASTIN 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-03T09:41Z,2026-12-08T01:00Z,2026-12-03T09:41Z/2026-12-08T01:00Z/801/114,"Remontée par paliers en cours
+Prochain palier : PMD
+--------
+Unit is currently ramping up by steps
+Next step : PMD"
