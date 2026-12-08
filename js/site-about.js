@@ -1,6 +1,6 @@
 // Text of the "About the data" and "What's new" panels.
 // Code note: no asterisks here (chat formatting strips them when pasted).
-import { CHANGELOG } from "./changelog-v5.js";
+import { CHANGELOG } from "./changelog-v6.js";
 import { CONFIG } from "./config.js";
 
 const term = (t, d) => `<dt>${t}</dt><dd>${d}</dd>`;
@@ -12,6 +12,26 @@ export function whatsNewHtml() {
       <h3>${v.title}</h3>
       ${v.sections.map(sec => `<h4>${sec.heading}</h4><ul>${sec.items.map(i => `<li>${i}</li>`).join("")}</ul>`).join("")}
     </section>`).join("");
+}
+
+function germanyHtml() {
+  return `
+    <h3>Germany</h3>
+    <p>Demand, residual load and generation come from SMARD, the Bundesnetzagentur's electricity market platform (data credited "Bundesnetzagentur | SMARD.de", licensed CC BY 4.0), hourly from 1 Jan 2015. They cover Germany's control area. Day-ahead prices for Germany and its neighbours come from the ENTSO-E Transparency Platform. Times are Central European time; days run from midnight to midnight in Berlin.</p>
+    <dl class="glossary">
+      ${term("Demand", "SMARD's grid load for Germany, hourly, in MW or GW. The latest hours are usually about two hours old.")}
+      ${term("TSO areas", "The control areas of the four transmission system operators: 50Hertz, Amprion, TenneT and TransnetBW. They are grid regions, not federal states. They add up to Germany's total in recent years; in earlier years SMARD's area figures differ from it by up to about 3%. Shares on the By TSO area tab are of the four areas' combined total.")}
+      ${term("Residual load", "SMARD's residual load: demand minus wind and solar output. It can fall below zero when wind and solar exceed demand, with the surplus exported or used for pumping.")}
+      ${term("Day-ahead price", "Germany is the DE-LU bidding zone (DE-AT-LU, with Austria, before 1 Oct 2018), from 5 Jan 2015. Prices are 15-minute from Oct 2025 and hourly before.")}
+      ${term("Neighbours", "France, the Netherlands, Austria (from 1 Oct 2018), the Czech Republic, Poland (from 1 Jan 2018; earlier years are patchy), west Denmark (DK1) and Switzerland. Switzerland is not coupled with the EU day-ahead market and stays hourly.")}
+      ${term("Spread", "Germany minus the neighbour: positive means Germany was dearer. Daily spreads average the hourly gaps, with 15-minute prices first averaged to the hour so every year is measured the same way.")}
+      ${term("Converged hours", "The share of hours when the German and neighbouring hourly prices were within €0.01/MWh, usually because the interconnector between them was not full. The rest of the time the prices split.")}
+      ${term("Spread drift", "The average spread over the chosen period against the previous period of the same length, the same dates last year or the average of the same dates in the five years before. The rolling spread averages the daily spreads over 7 or 30 days (needing 5 or 21 days with prices). The heat strip averages each week from Monday; its colours are capped at the 95th percentile so one extreme week cannot wash out the rest.")}
+      ${term("Mix & Price", "Each hour's price set against SMARD's generation in the same hour: average output by fuel in each price band, and the average price by the share of demand covered by wind and solar.")}
+      ${term("Negative-price hours", "Time with a price below zero. From Oct 2025 each negative 15-minute period counts as a quarter of an hour. Zero-priced time is shown separately.")}
+      ${term("Capture price", "The German hourly price weighted by a technology's hourly output. Capture rate: capture price divided by the baseload price. Only days with a full day of prices and generation count, so today is usually left out.")}
+      ${term("Nuclear", "Germany's last three reactors closed on 15 Apr 2023.")}
+    </dl>`;
 }
 
 function spainHtml() {
@@ -141,7 +161,10 @@ function franceHtml() {
 
 const SHARED = `
     <h3 style="margin-top:22px">Notable events (the bell)</h3>
-    <p>The bell shows the events of the market on screen, with filters by topic: records, the highest or lowest value for a while (at least a week for prices, a month for demand, generation and flows), negative prices, for France new unplanned nuclear outages of 1 GW or more and return dates pushed back a week or more, and for Spain hydro reserves and basins that are the fullest or emptiest for the time of year in at least five years, unusually large weekly moves, and reservoirs of 100 hm³ or more that move 10 points or more in a week. Events from the past four days are listed.</p>
+    <p>The bell shows the events of the market on screen, with filters by topic: records, the highest or lowest value for a while (at least a week for prices, a month for demand, generation and flows), negative prices, for France new unplanned nuclear outages of 1 GW or more and return dates pushed back a week or more, for Spain hydro reserves and basins that are the fullest or emptiest for the time of year in at least five years, unusually large weekly moves, and reservoirs of 100 hm³ or more that move 10 points or more in a week, and for Germany large moves in the day-ahead spread to a neighbour. Events from the past four days are listed.</p>
+    <dl class="glossary">
+      ${term("German spread alerts", "A day-on-day change in the baseload spread of €20/MWh or more, or the 7-day average spread moving €15/MWh or more away from the 30-day average (shown on the day it crosses that line). Alert settings, at the foot of the bell on German pages, change both thresholds and switch neighbours off; the choice is saved in this browser.")}
+    </dl>
     <h3 style="margin-top:22px">Using the site</h3>
     <dl class="glossary">
       ${term("Quick search", "Ctrl+K (Cmd+K on a Mac), the / key or Search in the header: type part of a page, tab or Spanish basin name, then Enter.")}
@@ -149,10 +172,16 @@ const SHARED = `
       ${term("Copy link", "In the page bar: copies an address that opens exactly the view on screen, with its settings. The address bar always holds the same link.")}
       ${term("Folding panels", "The − button on a panel folds it away and + brings it back; the site remembers your choice in this browser.")}
       ${term("Updated dots", "A dot beside Prices or Hydro in the Spain sidebar means new day-ahead prices or a new reservoir bulletin since you last opened that page.")}
+      ${term("Full-resolution downloads", "On every explorer, with Resolution set to Hourly or 15 minutes, a download button saves the whole period at that resolution in one CSV file, even when the chart shows daily values. Times are given in UTC and Paris time.")}
       ${term("Motion", "Pages fade in and charts ease into place. If your computer or phone is set to reduce motion, the site does too.")}
     </dl>`;
 
+// The market on screen comes first; the others follow.
+const ORDER = { fr: ["fr", "es", "de"], es: ["es", "fr", "de"], de: ["de", "fr", "es"] };
+const SECTIONS = { fr: franceHtml, es: spainHtml, de: germanyHtml };
+
 export function aboutHtml(market) {
-  const foot = `<p class="muted">Map outlines: Natural Earth (public domain) and MITECO (Spanish basins). Methodology, data files and code: <a href="${CONFIG.repoUrl}" target="_blank" rel="noopener">GitHub repository</a>.</p>`;
-  return (market === "es" ? spainHtml() + franceHtml() : franceHtml() + spainHtml()) + SHARED + foot;
+  const foot = `<p class="muted">Map outlines: Natural Earth (public domain) and MITECO (Spanish basins). German data: Bundesnetzagentur | SMARD.de (CC BY 4.0). Methodology, data files and code: <a href="${CONFIG.repoUrl}" target="_blank" rel="noopener">GitHub repository</a>.</p>`;
+  const parts = (ORDER[market] || ORDER.fr).map(k => SECTIONS[k]);
+  return parts.map(fn => fn()).join("") + SHARED + foot;
 }
