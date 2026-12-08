@@ -5,6 +5,8 @@ France and Spain (every 15 minutes through the refresh service).
   corrections. Series with no new chunk for 60 days (nuclear) are skipped.
 - Partner day-ahead prices (NL, AT, CZ, PL, DK1; ENTSO-E) through
   de_prices.py, at most every 55 minutes (more often around the auction).
+- Cross-border physical flows on 11 borders (ENTSO-E) through de_flows.py,
+  two days back to now, at most every 30 minutes.
 Then Germany's daily summaries, spreads, hourly market file and capture
 prices (de_hourly.py: this year, or every year when files are missing) and
 bell alerts are rebuilt.
@@ -58,10 +60,17 @@ def smard_part(state, errors):
 
 def prices_part(state, errors):
     if not os.environ.get("ENTSOE_API_KEY"):
-        errors.append("partner prices: ENTSOE_API_KEY is not set")
+        errors.append("partner prices and flows: ENTSOE_API_KEY is not set")
         return
     import de_prices
     de_prices.update(state, errors)
+
+
+def flows_part(state, errors):
+    if not os.environ.get("ENTSOE_API_KEY"):
+        return
+    import de_flows
+    de_flows.update(state, errors)
 
 
 def rebuild(name, errors):
@@ -85,7 +94,7 @@ def rebuild(name, errors):
 def run():
     state = de_store.load_state()
     errors = []
-    for name, part in (("SMARD", smard_part), ("prices", prices_part)):
+    for name, part in (("SMARD", smard_part), ("prices", prices_part), ("flows", flows_part)):
         try:
             part(state, errors)
         except Exception as error:  # noqa: BLE001
