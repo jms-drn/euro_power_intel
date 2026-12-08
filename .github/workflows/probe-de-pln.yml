@@ -1,0 +1,39 @@
+name: Polish currency probe (one-off)
+# Start by hand from the Actions tab. Checks which currency ENTSO-E uses for
+# Polish day-ahead prices over time and reads the ECB's PLN rates. Writes
+# probe/out/de_probe_pln_report.md; the report is also printed in the log.
+# Read-only for data/. About 5 minutes. Safe to re-run.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ENTSOE_API_KEY: ${{ secrets.ENTSOE_API_KEY }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Run the Polish currency probe
+        run: python scripts/de_probe_pln.py
+      - name: Save the report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe/out
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -qm "Polish currency probe report"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            sleep 15
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort; exit 1; }
+          done
+          exit 1
