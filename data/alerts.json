@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T23:22Z",
+ "generated_utc": "2026-12-08T08:39Z",
  "alerts": [
   {
    "id": "wind-low-since-2026-12-07",
@@ -38,7 +38,7 @@
    "date": "2026-12-07",
    "level": "since",
    "title": "Highest demand (daily average) since 8 Jan 2026",
-   "detail": "71.4 GW on 7 Dec 2026.",
+   "detail": "71.6 GW on 7 Dec 2026.",
    "link": "demand/explorer"
   }
  ]
