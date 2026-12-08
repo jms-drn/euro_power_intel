@@ -1,6 +1,22 @@
 {
- "generated_utc": "2026-12-08T08:39Z",
+ "generated_utc": "2026-12-08T20:56Z",
  "alerts": [
+  {
+   "id": "fr_base-low-since-2026-12-09",
+   "date": "2026-12-09",
+   "level": "since",
+   "title": "Lowest French day-ahead baseload since 29 Nov 2026",
+   "detail": "\u20ac214.24/MWh on 9 Dec 2026.",
+   "link": "prices/explorer?subject=FR&measure=base"
+  },
+  {
+   "id": "fr_min-low-since-2026-12-09",
+   "date": "2026-12-09",
+   "level": "since",
+   "title": "Lowest single French day-ahead price since 29 Nov 2026",
+   "detail": "\u20ac169.66/MWh on 9 Dec 2026.",
+   "link": "prices/explorer?subject=FR&measure=min"
+  },
   {
    "id": "wind-low-since-2026-12-07",
    "date": "2026-12-07",
@@ -30,7 +46,7 @@
    "date": "2026-12-07",
    "level": "since",
    "title": "Lowest net exports (daily average) since 6 Jan 2026",
-   "detail": "-1.6 GW on 7 Dec 2026.",
+   "detail": "-1.7 GW on 7 Dec 2026.",
    "link": "flows/explorer?subject=net"
   },
   {
