@@ -6,8 +6,9 @@ name: Update RTE data
 # rather than the usual wildcard, which gets lost when pasted from chat.
 # Each run also re-checks the past 7 days, so a missed run loses nothing.
 # Can be started by hand from the Actions tab; re-running an old run is safe.
-# Spain (es_update.py) and Germany (de_update.py) run after France and never
-# stop the France save.
+# Spain (es_update.py) and Germany (de_update.py) run after France. The
+# Germany step has its own 8-minute limit and may fail without stopping the
+# save, so France and Spain are always saved.
 on:
   schedule:
     - cron: "47 0-23 1-31 1-12 0-6"
@@ -21,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       RTE_CLIENT_ID: ${{ secrets.RTE_CLIENT_ID }}
       RTE_CLIENT_SECRET: ${{ secrets.RTE_CLIENT_SECRET }}
@@ -50,6 +51,8 @@ jobs:
         run: python scripts/es_update.py
       - name: Fetch Germany data
         run: python scripts/de_update.py
+        timeout-minutes: 8
+        continue-on-error: true
       - name: Save updated data
         run: |
           git config user.name "github-actions[bot]"
@@ -76,7 +79,7 @@ jobs:
             git reset --hard origin/main
             python scripts/update.py
             python scripts/es_update.py
-            python scripts/de_update.py
+            timeout 480 python scripts/de_update.py || echo "Germany update skipped on retry"
             commit_data || exit 0
           done
           echo "Could not save the data after 3 attempts"
