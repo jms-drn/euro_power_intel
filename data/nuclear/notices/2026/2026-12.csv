@@ -347,3 +347,23 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 --------
 Unit is currently ramping up by steps - next step : 794 MW
 Ramp-up to 794 MW : 9h30 - Threshold at 794 MW : 3h - Ramp-up to 920 MW : 5h"
+EDF-05470_EDF_T_00347356,7,2026-12-08T21:20Z,17W100P100P0123T,DAMPIERRE 4,890,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-08T09:00Z,2026-12-09T09:00Z,2026-12-08T09:00Z/2026-12-09T09:00Z/705/185,"Remontée par paliers en cours - prochain palier : 794 MW
+ Montée à 794 MW : 9h30 - Palier à 794 MW : 3h  - Montée à 920 MW : 5h 
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+--------
+Unit is currently ramping up by steps - next step : 794 MW
+Ramp-up to 794 MW : 9h30 - Threshold at 794 MW : 3h - Ramp-up to 920 MW : 5h"
+EDF-05470_EDF_T_00347356,8,2026-12-09T01:28Z,17W100P100P0123T,DAMPIERRE 4,890,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-08T09:00Z,2026-12-09T09:00Z,2026-12-08T09:00Z/2026-12-09T09:00Z/780/110,"Remontée par paliers en cours - prochain palier : 920 MW
+Palier à 780 MW : 3h  - Montée à 920 MW : 5h 
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques.
+--------
+Unit is currently ramping up by steps - next step : 920 MW
+Threshold at 780 MW : 3h - Ramp-up to 920 MW : 5h
+The indicated duration could be reassessed according to technical analysis."
+EDF-05470_EDF_T_00347356,9,2026-12-09T03:45Z,17W100P100P0123T,DAMPIERRE 4,890,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-08T09:00Z,2026-12-09T10:00Z,2026-12-08T09:00Z/2026-12-09T10:00Z/780/110,"Remontée par paliers en cours - prochain palier : 920 MW
+Palier à 780 MW : 4h  - Montée à 920 MW : 5h 
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques.
+--------
+Unit is currently ramping up by steps - next step : 920 MW
+Threshold at 780 MW : 4h - Ramp-up to 920 MW : 5h
+The indicated duration could be reassessed according to technical analysis."
