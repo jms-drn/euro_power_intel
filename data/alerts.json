@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T22:46Z",
+ "generated_utc": "2026-12-09T23:01Z",
  "alerts": [
   {
    "id": "fr_base-low-since-2026-12-10",
@@ -18,28 +18,12 @@
    "link": "prices/explorer?subject=FR&measure=min"
   },
   {
-   "id": "nuclear_out-high-since-2026-12-08",
-   "date": "2026-12-08",
+   "id": "nuclear_out-high-since-2026-12-09",
+   "date": "2026-12-09",
    "level": "since",
    "title": "Highest nuclear output (daily average) since 20 Feb 2026",
-   "detail": "49.7 GW on 8 Dec 2026.",
+   "detail": "50.2 GW on 9 Dec 2026.",
    "link": "generation/explorer?subject=nuclear"
-  },
-  {
-   "id": "net_exports-low-since-2026-12-08",
-   "date": "2026-12-08",
-   "level": "since",
-   "title": "Lowest net exports (daily average) since 7 Mar 2023",
-   "detail": "-4.5 GW on 8 Dec 2026.",
-   "link": "flows/explorer?subject=net"
-  },
-  {
-   "id": "demand-high-since-2026-12-08",
-   "date": "2026-12-08",
-   "level": "since",
-   "title": "Highest demand (daily average) since 7 Jan 2026",
-   "detail": "73.7 GW on 8 Dec 2026.",
-   "link": "demand/explorer"
   }
  ]
 }
