@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T19:11Z",
+ "generated_utc": "2026-12-10T19:32Z",
  "series": {
   "realised": {
    "months": [
@@ -174,7 +174,7 @@
     "2026-12"
    ],
    "first_utc": "2012-12-16T23:00Z",
-   "last_utc": "2026-12-10T18:30Z"
+   "last_utc": "2026-12-10T19:00Z"
   },
   "d1": {
    "months": [
@@ -702,23 +702,15 @@
    "last_utc": "2026-12-19T22:30Z"
   }
  },
- "last_live_update_utc": "2026-12-10T19:11Z",
+ "last_live_update_utc": "2026-12-10T19:31Z",
  "last_backfill_utc": "2026-10-26T15:47Z",
  "last_errors": [],
  "power": {
-  "updated_utc": "2026-12-10T19:00Z",
+  "updated_utc": "2026-12-10T19:31Z",
   "errors": []
  },
  "market": {
-  "updated_utc": "2026-12-10T19:01Z",
-  "errors": [
-   "generation mix: HTTP 403 for generation_mix_15min_time_scale {'start_date': '2026-12-09T00:00:00+01:00', 'end_date': '2026-12-11T00:00:00+01:00'}: ",
-   "prices FR: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>832251ad-7747-4</mRID> <createdDateTime>2026-12-10T19:01:59Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_",
-   "prices DE: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>955aaf9e-d9e4-4</mRID> <createdDateTime>2026-12-10T19:02:44Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_",
-   "prices BE: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>b84fb5ee-1e4b-4</mRID> <createdDateTime>2026-12-10T19:03:23Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_",
-   "prices CH: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>252199a4-4d53-4</mRID> <createdDateTime>2026-12-10T19:03:56Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_",
-   "prices IT_NORD: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>ebcf8b93-0750-4</mRID> <createdDateTime>2026-12-10T19:04:34Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_",
-   "prices ES: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>982a68d1-640c-4</mRID> <createdDateTime>2026-12-10T19:05:10Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_"
-  ]
+  "updated_utc": "2026-12-10T19:31Z",
+  "errors": []
  }
 }
