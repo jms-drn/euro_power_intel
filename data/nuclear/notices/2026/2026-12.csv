@@ -413,3 +413,10 @@ EDF-05470_EDF_T_00347970,2,2026-12-11T07:22Z,17W100P100P0119K,CRUAS 4,915,PLANNE
 EDF-05470_EDF_T_00348345,1,2026-12-11T07:26Z,17W100P100P0153K,TRICASTIN 4,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-12T02:30Z,2026-12-14T01:00Z,2026-12-12T02:30Z/2026-12-14T01:00Z/0/915,"Sous réserve accord RTE. 
 ------------------------------------- 
 Subject to TSO agreement"
+EC-EDF-05470-EDF-T-00099859,11,2026-12-11T07:32Z,17W100P100P0130W,GRAVELINES 1,910,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-10-23T22:30Z,2026-12-12T22:00Z,2026-10-23T22:30Z/2026-12-12T22:00Z/0/910,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.
+La remontée durera au moins 48h.
+Premier palier à atteindre : 180 MW.
+--------
+After its restart, the plant will gradually return by various load threshold to full power.
+The ramp-up period will take at least 48 hours.
+First threshold after restart : 180 MW."
