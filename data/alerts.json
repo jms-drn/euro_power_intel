@@ -1,22 +1,6 @@
 {
- "generated_utc": "2026-12-11T12:16Z",
+ "generated_utc": "2026-12-11T12:31Z",
  "alerts": [
-  {
-   "id": "fr_base-low-since-2026-12-11",
-   "date": "2026-12-11",
-   "level": "since",
-   "title": "Lowest French day-ahead baseload since 22 Nov 2026",
-   "detail": "\u20ac182.27/MWh on 11 Dec 2026.",
-   "link": "prices/explorer?subject=FR&measure=base"
-  },
-  {
-   "id": "fr_min-low-since-2026-12-11",
-   "date": "2026-12-11",
-   "level": "since",
-   "title": "Lowest single French day-ahead price since 22 Nov 2026",
-   "detail": "\u20ac127.22/MWh on 11 Dec 2026.",
-   "link": "prices/explorer?subject=FR&measure=min"
-  },
   {
    "id": "hydro-low-since-2026-12-10",
    "date": "2026-12-10",
