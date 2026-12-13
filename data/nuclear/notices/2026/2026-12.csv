@@ -481,3 +481,10 @@ The duration of the unavailability is a pre-defined 24 hours period, assessed on
 A new version will be published according to diagnostic and technical instruction."
 EDF-05470_EDF_T_00348839,2,2026-12-13T10:12Z,17W100P100P0106T,CHINON 1,905,UNPLANNED,FAILURE,INACTIVE,2026-12-13T09:45Z,2026-12-13T10:10Z,2026-12-13T09:45Z/2026-12-13T10:10Z/595/310,-
 EDF-05470_EDF_T_00348852,1,2026-12-13T11:20Z,17W100P100P0105V,CATTENOM 4,1300,UNPLANNED,FAILURE,ACTIVE,2026-12-13T11:15Z,2026-12-14T18:00Z,2026-12-13T11:15Z/2026-12-14T18:00Z/1195/105,-
+EC-EDF-05470-EDF-T-00099859,15,2026-12-13T13:18Z,17W100P100P0130W,GRAVELINES 1,910,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-10-23T22:30Z,2026-12-13T17:00Z,2026-10-23T22:30Z/2026-12-13T17:00Z/0/910,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.
+La remontée durera au moins 48h.
+Premier palier à atteindre : 180 MW.
+--------
+After its restart, the plant will gradually return by various load threshold to full power.
+The ramp-up period will take at least 48 hours.
+First threshold after restart : 180 MW."
