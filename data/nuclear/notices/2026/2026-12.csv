@@ -549,3 +549,6 @@ Arrêt susceptible de se prolonger.
 --------
 Strike
 Stoppage is likely to continue."
+EC-EDF-05470-EDF-T-00122764,11,2026-12-14T12:14Z,17W100P100P0143N,PENLY 1,1330,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2027-05-07T20:00Z,2027-08-18T20:00Z,2027-05-07T20:00Z/2027-08-18T20:00Z/0/1330,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
+ -------------------------------------  
+After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours."
