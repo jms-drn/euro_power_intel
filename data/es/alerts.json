@@ -1,6 +1,14 @@
 {
- "generated_utc": "2026-12-14T22:47Z",
+ "generated_utc": "2026-12-14T23:07Z",
  "alerts": [
+  {
+   "id": "es-peak-hi-2026-12-14",
+   "date": "2026-12-14",
+   "level": "since",
+   "title": "Spanish demand peak 39.4 GW",
+   "detail": "14 Dec 2026: highest since 8 Sep 2026.",
+   "link": "es/demand/explorer"
+  },
   {
    "id": "es-base-lo-2026-12-13",
    "date": "2026-12-13",
@@ -16,22 +24,6 @@
    "title": "Spanish baseload 201.65 €/MWh",
    "detail": "11 Dec 2026: lowest since 26 Nov 2026.",
    "link": "es/prices/explorer"
-  },
-  {
-   "id": "es-base-lo-2026-12-10",
-   "date": "2026-12-10",
-   "level": "since",
-   "title": "Spanish baseload 207.70 €/MWh",
-   "detail": "10 Dec 2026: lowest since 26 Nov 2026.",
-   "link": "es/prices/explorer"
-  },
-  {
-   "id": "es-peak-hi-2026-12-10",
-   "date": "2026-12-10",
-   "level": "since",
-   "title": "Spanish demand peak 39.3 GW",
-   "detail": "10 Dec 2026: highest since 8 Sep 2026.",
-   "link": "es/demand/explorer"
   },
   {
    "id": "es-basin-cantabricooccidental-lo-2026-12-08",
