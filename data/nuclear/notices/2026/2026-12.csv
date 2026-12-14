@@ -544,3 +544,8 @@ Planned test."
 EC-EDF-05470-EDF-T-00090867,38,2026-12-14T09:22Z,17W100P100P0126N,FLAMANVILLE 1,1330,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-09-17T15:00Z,2026-12-24T22:00Z,2026-09-17T15:00Z/2026-12-24T22:00Z/0/1330,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
 -------------------------------------
 After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours."
+EDF-05470_EDF_T_00348904,2,2026-12-14T11:44Z,17W100P100P0119K,CRUAS 4,915,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-13T22:12Z,2026-12-15T09:00Z,2026-12-13T22:12Z/2026-12-15T09:00Z/0/915,"Grève
+Arrêt susceptible de se prolonger.
+--------
+Strike
+Stoppage is likely to continue."
