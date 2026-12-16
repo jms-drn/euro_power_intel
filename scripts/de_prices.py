@@ -1,16 +1,18 @@
-"""Day-ahead prices for Germany's spread partners (ENTSO-E), v6.
+"""Day-ahead prices for Germany's spread partners (ENTSO-E), v6.1.
 
-Adds NL, AT, CZ, PL and DK1 to the site's price store, using the France
-price code in market_store.py unchanged (same files, same format):
+Adds NL, AT, CZ, PL and DK1 to the site's price store, in the same files
+and format as every other zone:
   data/prices/ZONE/YYYY/YYYY-MM.csv   start_utc,eur,min
+NL, AT, CZ and DK1 use the France price code in market_store.py unchanged.
+Poland goes through de_pln.py, which reads each series' currency and
+converts złoty (Mar 2017 to Nov 2019 on ENTSO-E) at the ECB daily rate.
 DE (DE-LU, DE-AT-LU before Oct 2018), FR and CH are already fetched by
 market_update.py, so they are not fetched again here.
 Austria shared Germany's zone until 30 Sep 2018, so AT starts 1 Oct 2018.
-Zone codes confirmed by the Germany probe (27 Nov 2026).
   update(state, errors)  called by de_update.py: yesterday to 3 days ahead,
                          at most every 55 minutes (every run 12:00-15:00
-                         Berlin while tomorrow is missing)
-  python scripts/de_prices.py --first-year 2015 [--zones NL,AT]
+                         while tomorrow is missing)
+  python scripts/de_prices.py --first-year 2015 [--zones PL]
                          one-off history, run by backfill-de-prices.yml;
                          prints the periods found per zone and year
 Code note: no asterisks, double underscores or format codes inside
@@ -34,20 +36,26 @@ ZONES = list(NEW)
 AT_FROM = ms.DE_SPLIT
 
 
-def fetch(zone, a, b):
+def save(zone, a, b):
+    """Fetch and store one zone for UTC times a to b. Returns (periods, converted)."""
     if zone == "AT":
         a = max(a, AT_FROM)
         if a >= b:
-            return {}
-    return ms.fetch_prices(zone, a, b)
+            return 0, 0
+    if zone == "PL":
+        import de_pln
+        return de_pln.save(a, b)
+    pts = ms.fetch_prices(zone, a, b)
+    ms.store_prices(zone, pts)
+    return len(pts), 0
 
 
 def has_day(zone, day):
     start = ms.paris_midnight(day).astimezone(UTC)
     end = ms.paris_midnight(day + timedelta(days=1)).astimezone(UTC)
     rows = ms.read_rows(ms.month_path(ms.PRICES_DIR / zone, start))
-    lo = ms.fmt_utc(start)
-    hi = ms.fmt_utc(end)
+    lo = start.strftime("%Y-%m-%dT%H:%MZ")
+    hi = end.strftime("%Y-%m-%dT%H:%MZ")
     minutes = sum(int(r.get("min") or 60) for r in rows if lo <= r.get("start_utc") < hi)
     return minutes >= (end - start).total_seconds() / 60 - 1
 
@@ -73,12 +81,12 @@ def update(state, errors):
     done = 0
     for zone in ZONES:
         try:
-            done += ms.store_prices(zone, fetch(zone, a, b))
+            done += save(zone, a, b)[0]
         except Exception as error:  # noqa: BLE001
             traceback.print_exc()
             errors.append("prices " + zone + ": " + str(error)[0:200])
     print("Partner prices: " + str(done) + " periods added or changed")
-    state["de_prices_utc"] = ms.fmt_utc(now)
+    state["de_prices_utc"] = now.strftime("%Y-%m-%dT%H:%MZ")
 
 
 def windows(first_year, end):
@@ -92,6 +100,17 @@ def windows(first_year, end):
         y += 1
 
 
+def quarter_chunks(a, b):
+    out = []
+    start = a.astimezone(PARIS)
+    while start.astimezone(UTC) < b:
+        m = start.month + 2
+        nxt = datetime(start.year + m // 12, m % 12 + 1, 1, tzinfo=PARIS)
+        out.append((start.astimezone(UTC), min(nxt.astimezone(UTC), b)))
+        start = nxt
+    return out
+
+
 def backfill(first_year, zones):
     end = ms.paris_midnight(datetime.now(PARIS).date() + timedelta(days=2)).astimezone(UTC)
     failures = []
@@ -100,25 +119,25 @@ def backfill(first_year, zones):
         for a, b in windows(first_year, end):
             year = a.astimezone(PARIS).strftime("%Y")
             n = 0
-            pieces = [(a, b)]
+            conv = 0
+            pieces = []
             try:
-                pts = fetch(zone, a, b)
-                ms.store_prices(zone, pts)
-                n = len(pts)
-                pieces = []
+                n, conv = save(zone, a, b)
             except Exception as error:  # noqa: BLE001
                 print("  " + zone + " " + year + ": whole year failed (" + str(error)[0:120] + "); trying quarters")
                 pieces = quarter_chunks(a, b)
             for x, y in pieces:
                 try:
-                    pts = fetch(zone, x, y)
-                    ms.store_prices(zone, pts)
-                    n += len(pts)
+                    got = save(zone, x, y)
+                    n += got[0]
+                    conv += got[1]
                 except Exception as error:  # noqa: BLE001
                     failures.append(zone + " " + x.astimezone(PARIS).strftime("%Y-%m") + ": " + str(error)[0:160])
                 time.sleep(2)
             line = "  prices " + zone + " " + year + ": " + str(n) + " periods"
-            print(line)
+            if conv:
+                line += ", " + str(conv) + " converted from PLN"
+            print(line, flush=True)
             report.append(line)
             time.sleep(1)
     print("== coverage by zone and year")
@@ -129,17 +148,6 @@ def backfill(first_year, zones):
         shown = failures[0:40]
         for f in shown:
             print("  - " + f)
-
-
-def quarter_chunks(a, b):
-    out = []
-    start = a.astimezone(PARIS)
-    while start.astimezone(UTC) < b:
-        m = start.month + 2
-        nxt = datetime(start.year + m // 12, m % 12 + 1, 1, tzinfo=PARIS)
-        out.append((start.astimezone(UTC), min(nxt.astimezone(UTC), b)))
-        start = nxt
-    return out
 
 
 def main():
