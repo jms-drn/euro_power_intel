@@ -9,13 +9,16 @@ name: Update RTE data
 # Spain (es_update.py) and Germany (de_update.py) run after France. The
 # Germany step has its own 8-minute limit and may fail without stopping the
 # save, so France and Spain are always saved.
+# Saving: if someone else saved first (usually a code commit made while this
+# run was working), this run's data commit is placed on top of the latest
+# version and pushed again, in seconds. It does not fetch everything again.
 on:
   schedule:
     - cron: "47 0-23 1-31 1-12 0-6"
   workflow_dispatch:
 permissions:
   contents: write
-# The update and the backfill never run at the same time.
+# The update and the backfills never save at the same time.
 concurrency:
   group: rte-data
   cancel-in-progress: false
@@ -54,33 +57,32 @@ jobs:
         timeout-minutes: 8
         continue-on-error: true
       - name: Save updated data
+        timeout-minutes: 5
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          commit_data() {
-            git add data
-            if git diff --cached --quiet; then
-              echo "No changes to save"
-              return 1
-            fi
-            git commit -q -m "Data update $(date -u '+%Y-%m-%d %H:%M') UTC"
-          }
-          commit_data || exit 0
-          for attempt in 1 2 3; do
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes to save"
+            exit 0
+          fi
+          git commit -q -m "Data update $(date -u '+%Y-%m-%d %H:%M') UTC"
+          for attempt in 1 2 3 4 5; do
             if git push origin HEAD:main; then
+              echo "Saved"
               exit 0
             fi
-            # Someone else saved changes first. The data files are generated,
-            # so rather than merge them, start again from the latest version
-            # and fetch the data again on top of it.
-            echo "Push rejected (attempt $attempt); refreshing from the latest version"
-            sleep 20
+            # Someone saved first. Put this run's data commit on top of the
+            # latest version; where both changed a data file, this run's
+            # newer data wins. Code files are never touched by this run.
+            echo "Push rejected (attempt $attempt); placing this run's data on top of the latest version"
+            sleep 10
             git fetch origin main
-            git reset --hard origin/main
-            python scripts/update.py
-            python scripts/es_update.py
-            timeout 480 python scripts/de_update.py || echo "Germany update skipped on retry"
-            commit_data || exit 0
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort
+              echo "Could not combine with the latest version. Nothing is lost: the next run re-checks the past 7 days."
+              exit 1
+            fi
           done
-          echo "Could not save the data after 3 attempts"
+          echo "Could not save after 5 attempts. The next run re-checks the past 7 days."
           exit 1
