@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T03:47Z",
+ "generated_utc": "2026-12-16T04:06Z",
  "alerts": [
   {
    "id": "es-base-lo-2026-12-16",
@@ -8,6 +8,102 @@
    "title": "Spanish baseload 198.37 €/MWh",
    "detail": "16 Dec 2026: lowest since 26 Nov 2026.",
    "link": "es/prices/explorer"
+  },
+  {
+   "id": "es-resw-2026-12-15",
+   "date": "2026-12-15",
+   "level": "record",
+   "title": "Spanish hydro reserves down 10,045 GWh in a week",
+   "detail": "MITECO bulletin of 15 Dec 2026: largest weekly fall since records began on 12 Jan 1988.",
+   "link": "es/hydro/year"
+  },
+  {
+   "id": "es-basin-cantabricooccidental-lo-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Cantábrico Occidental reservoirs 50.9% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: emptiest for the time of year since 2001.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-cantabricooriental-lo-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Cantábrico Oriental reservoirs 50.7% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: emptiest for the time of year since 2001.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-cuencamediterraneaandaluza-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Cuenca Mediterránea Andaluza reservoirs 61.3% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2018.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-cuencasinternasdecataluna-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Cuencas Internas de Cataluña reservoirs 78.0% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2020.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-galiciacosta-lo-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Galicia Costa reservoirs 49.3% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: emptiest for the time of year since 2017.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-guadaletebarbate-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Guadalete-Barbate reservoirs 73.9% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-guadalquivir-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Guadalquivir reservoirs 69.1% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-guadiana-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Guadiana reservoirs 73.0% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-jucar-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "record",
+   "title": "Júcar reservoirs 54.0% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since records began in 1988.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-minosil-lo-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Miño - Sil reservoirs 45.5% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: emptiest for the time of year since 2017.",
+   "link": "es/hydro/map"
+  },
+  {
+   "id": "es-basin-segura-hi-2026-12-15",
+   "date": "2026-12-15",
+   "level": "since",
+   "title": "Segura reservoirs 44.0% full",
+   "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2014.",
+   "link": "es/hydro/map"
   },
   {
    "id": "es-peak-hi-2026-12-14",
@@ -24,6 +120,14 @@
    "title": "Spanish baseload 201.41 €/MWh",
    "detail": "13 Dec 2026: lowest since 26 Nov 2026.",
    "link": "es/prices/explorer"
+  },
+  {
+   "id": "es-resw-2026-12-08",
+   "date": "2026-12-08",
+   "level": "record",
+   "title": "Spanish hydro reserves up 9,321 GWh in a week",
+   "detail": "MITECO bulletin of 8 Dec 2026: largest weekly rise since records began on 12 Jan 1988.",
+   "link": "es/hydro/year"
   },
   {
    "id": "es-basin-cantabricooccidental-lo-2026-12-08",
@@ -119,30 +223,6 @@
    "level": "since",
    "title": "Tajo reservoirs down 4.3 points in a week",
    "detail": "MITECO bulletin of 8 Dec 2026: largest weekly fall for at least a year, now 52.2% full.",
-   "link": "es/hydro/map"
-  },
-  {
-   "id": "es-res-move-15-2026-12-08",
-   "date": "2026-12-08",
-   "level": "event",
-   "title": "Alcántara reservoir down 12 points in a week",
-   "detail": "MITECO bulletin of 8 Dec 2026: Tajo, 3,160 hm³, now 45% full.",
-   "link": "es/hydro/map"
-  },
-  {
-   "id": "es-res-move-151-2026-12-08",
-   "date": "2026-12-08",
-   "level": "event",
-   "title": "Grado, El reservoir up 11 points in a week",
-   "detail": "MITECO bulletin of 8 Dec 2026: Ebro, 400 hm³, now 63% full.",
-   "link": "es/hydro/map"
-  },
-  {
-   "id": "es-res-move-275-2026-12-08",
-   "date": "2026-12-08",
-   "level": "event",
-   "title": "San. Estevo reservoir down 11 points in a week",
-   "detail": "MITECO bulletin of 8 Dec 2026: Miño - Sil, 213 hm³, now 80% full.",
    "link": "es/hydro/map"
   }
  ]
