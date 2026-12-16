@@ -32495,19 +32495,35 @@ date,basin,key,water_hm3,cap_hm3,hydro_water_hm3,hydro_cap_hm3,energy,energy_cap
 2026-12-01,Segura,segura,516,1140,5,6,91,178,15
 2026-12-01,Tajo,tajo,6248,11056,3146,5268,1931,4686,51
 2026-12-01,"Tinto, Odiel y Piedras",tintoodielypiedras,143,229,,,,0,7
-2026-12-08,Cantábrico Occidental,cantabricooccidental,250,485,226,439,55,171,9
-2026-12-08,Cantábrico Oriental,cantabricooriental,36,73,,,,0,4
-2026-12-08,Cuenca Mediterránea Andaluza,cuencamediterraneaandaluza,723,1174,,,27,28,12
-2026-12-08,Cuencas Internas de Cataluña,cuencasinternasdecataluna,529,677,,,,0,7
-2026-12-08,Cuencas Internas del País Vasco,cuencasinternasdelpaisvasco,13,21,,,,0,2
-2026-12-08,Duero,duero,3200,7602,1807,4692,2255,6528,35
-2026-12-08,Ebro,ebro,3767,7813,1736,3366,2045,4365,76
-2026-12-08,Galicia Costa,galiciacosta,346,684,295,605,131,236,11
-2026-12-08,Guadalete-Barbate,guadaletebarbate,1223,1651,,,21,41,8
-2026-12-08,Guadalquivir,guadalquivir,5551,8030,28,59,449,957,47
-2026-12-08,Guadiana,guadiana,6967,9538,,,596,793,39
-2026-12-08,Júcar,jucar,1519,2846,114,148,1419,2062,23
-2026-12-08,Miño - Sil,minosil,1432,3030,1299,2668,1052,2968,29
-2026-12-08,Segura,segura,508,1140,5,6,91,178,15
-2026-12-08,Tajo,tajo,5776,11056,2689,5268,1719,4686,51
-2026-12-08,"Tinto, Odiel y Piedras",tintoodielypiedras,144,229,,,,0,7
+2026-12-08,Cantábrico Occidental,cantabricooccidental,500,970,452,878,110,342,18
+2026-12-08,Cantábrico Oriental,cantabricooriental,72,146,,,,0,8
+2026-12-08,Cuenca Mediterránea Andaluza,cuencamediterraneaandaluza,1446,2348,,,54,56,24
+2026-12-08,Cuencas Internas de Cataluña,cuencasinternasdecataluna,1058,1354,,,,0,14
+2026-12-08,Cuencas Internas del País Vasco,cuencasinternasdelpaisvasco,26,42,,,,0,4
+2026-12-08,Duero,duero,6400,15204,3614,9384,4510,13056,70
+2026-12-08,Ebro,ebro,7534,15626,3472,6732,4090,8730,152
+2026-12-08,Galicia Costa,galiciacosta,692,1368,590,1210,262,472,22
+2026-12-08,Guadalete-Barbate,guadaletebarbate,2446,3302,,,42,82,16
+2026-12-08,Guadalquivir,guadalquivir,11102,16060,56,118,898,1914,94
+2026-12-08,Guadiana,guadiana,13934,19076,,,1192,1586,78
+2026-12-08,Júcar,jucar,3038,5692,228,296,2838,4124,46
+2026-12-08,Miño - Sil,minosil,2864,6060,2598,5336,2104,5936,58
+2026-12-08,Segura,segura,1016,2280,10,12,180,356,30
+2026-12-08,Tajo,tajo,11552,22112,5378,10536,3438,9372,102
+2026-12-08,"Tinto, Odiel y Piedras",tintoodielypiedras,288,458,,,,0,14
+2026-12-15,Cantábrico Occidental,cantabricooccidental,247,485,224,439,55,171,9
+2026-12-15,Cantábrico Oriental,cantabricooriental,37,73,,,,0,4
+2026-12-15,Cuenca Mediterránea Andaluza,cuencamediterraneaandaluza,720,1174,,,27,28,12
+2026-12-15,Cuencas Internas de Cataluña,cuencasinternasdecataluna,528,677,,,,0,7
+2026-12-15,Cuencas Internas del País Vasco,cuencasinternasdelpaisvasco,14,21,,,,0,2
+2026-12-15,Duero,duero,3148,7602,1756,4692,2189,6528,35
+2026-12-15,Ebro,ebro,3772,7813,1711,3366,2041,4365,76
+2026-12-15,Galicia Costa,galiciacosta,337,684,286,605,128,236,11
+2026-12-15,Guadalete-Barbate,guadaletebarbate,1220,1651,,,21,41,8
+2026-12-15,Guadalquivir,guadalquivir,5548,8030,28,59,450,957,47
+2026-12-15,Guadiana,guadiana,6966,9538,,,596,793,39
+2026-12-15,Júcar,jucar,1537,2846,116,148,1435,2062,23
+2026-12-15,Miño - Sil,minosil,1379,3030,1257,2668,966,2968,29
+2026-12-15,Segura,segura,502,1140,5,6,88,178,15
+2026-12-15,Tajo,tajo,5714,11056,2632,5268,1677,4686,51
+2026-12-15,"Tinto, Odiel y Piedras",tintoodielypiedras,145,229,,,,0,7

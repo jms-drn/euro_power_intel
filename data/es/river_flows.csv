@@ -101677,7 +101677,10 @@ date,station_id,station,river,basin,flow
 2026-10-13,156,Castellbell i El Vilar,,Cuencas Internas de Cataluña,9.62
 2026-10-13,157,Loja,,Guadalquivir,5.6
 2026-10-13,158,El Villar,,Guadalquivir,3.89
+2026-10-13,159,Calasparra,,Segura,16.96
 2026-10-13,16,Mengíbar,,Guadalquivir,15.18
+2026-10-13,160,Contraparada,,Segura,9.44
+2026-10-13,161,Benejúzar (Alfeitamí),,Segura,4.14
 2026-10-13,17,Alcalá del Río,,Guadalquivir,21.88
 2026-10-13,18,San Pablo Buceite,,Cuenca Mediterránea Andaluza,1.45
 2026-10-13,21,Zagra,,Júcar,3.87
@@ -101855,6 +101858,12 @@ date,station_id,station,river,basin,flow
 2026-10-20,98,438 Landro en Viveiro,,Galicia Costa,1.23
 2026-10-20,99,443 Mera en Ortigueira,,Galicia Costa,0.39
 2026-10-27,1,1629 Emb. de Los Peares,,Miño - Sil,11.16
+2026-10-27,100,485 Anllons en Ponteceso,,Galicia Costa,1.04
+2026-10-27,101,520 Tambre en Oroso,,Galicia Costa,1.09
+2026-10-27,102,554 Ulla en Teo,,Galicia Costa,13.65
+2026-10-27,103,552 Deza en Silleda,,Galicia Costa,1.25
+2026-10-27,104,578 Lérez en Pontevedra,,Galicia Costa,0.87
+2026-10-27,105,464 Mandeo en Irixoa,,Galicia Costa,0.36
 2026-10-27,106,Ricobayo (salida embalse),,Duero,62.66
 2026-10-27,107,Ávila,,Duero,0
 2026-10-27,108,Rabal,,Duero,0.55
@@ -101893,7 +101902,7 @@ date,station_id,station,river,basin,flow
 2026-10-27,143,9099 Guadalope en Caspe,,Ebro,0.43
 2026-10-27,145,9040 Ara en Boltaña,,Ebro,3.68
 2026-10-27,146,9080 Veral en Zuriza,,Ebro,0.27
-2026-10-27,147,Valdeobispo,,Tajo,30.16
+2026-10-27,147,Valdeobispo,,Tajo,2.43
 2026-10-27,148,Besande,,Duero,0.14
 2026-10-27,149,Tormes en Hoyos del Espino,,Duero,0.14
 2026-10-27,150,Castelló D' Empúries,,Cuencas Internas de Cataluña,0.54
@@ -101916,24 +101925,24 @@ date,station_id,station,river,basin,flow
 2026-10-27,23,9002 Ebro en Castejón,,Ebro,33.06
 2026-10-27,24,9011 Ebro en Zaragoza,,Ebro,47.97
 2026-10-27,3,1768 Emb. de San Esteban,,Miño - Sil,60.66
-2026-10-27,31,Cedillo,,Tajo,191.29
-2026-10-27,32,Atazar,,Tajo,6.51
-2026-10-27,33,Azután,,Tajo,52.14
+2026-10-27,31,Cedillo,,Tajo,174.29
+2026-10-27,32,Atazar,,Tajo,5.96
+2026-10-27,33,Azután,,Tajo,51.57
 2026-10-27,34,Bolarque,,Tajo,22.48
 2026-10-27,35,Buendía,,Tajo,5.38
-2026-10-27,36,Castrejón,,Tajo,41.13
-2026-10-27,37,Cazalegas,,Tajo,2.2
-2026-10-27,38,Borbollón,,Tajo,1.24
+2026-10-27,36,Castrejón,,Tajo,41.11
+2026-10-27,37,Cazalegas,,Tajo,2.06
+2026-10-27,38,Borbollón,,Tajo,0.84
 2026-10-27,39,Entrepeñas,,Tajo,6.42
 2026-10-27,4,Valladolid,,Duero,14.48
-2026-10-27,40,Gabriel y Galán,,Tajo,21.18
-2026-10-27,41,Picadas,,Tajo,3.41
-2026-10-27,42,Rosarito,,Tajo,2
-2026-10-27,43,San Juan,,Tajo,4.03
+2026-10-27,40,Gabriel y Galán,,Tajo,1.5
+2026-10-27,41,Picadas,,Tajo,4.99
+2026-10-27,42,Rosarito,,Tajo,1.07
+2026-10-27,43,San Juan,,Tajo,6.07
 2026-10-27,44,Torrejón - Tajo,,Tajo,0.29
-2026-10-27,45,Torrejón - Tiétar,,Tajo,3
-2026-10-27,46,Valdecañas,,Tajo,0
-2026-10-27,47,Pinilla (Entrada),,Tajo,0.61
+2026-10-27,45,Torrejón - Tiétar,,Tajo,3.28
+2026-10-27,46,Valdecañas,,Tajo,1
+2026-10-27,47,Pinilla (Entrada),,Tajo,0.78
 2026-10-27,49,Aranda,,Duero,7.65
 2026-10-27,5,Toro,,Duero,31.11
 2026-10-27,51,Morla,,Duero,0.59
@@ -101964,6 +101973,9 @@ date,station_id,station,river,basin,flow
 2026-10-27,92,Pedro Marín,,Guadalquivir,2.89
 2026-10-27,93,El Carpio,,Guadalquivir,8.14
 2026-10-27,94,Esponellá,,Cuencas Internas de Cataluña,3.06
+2026-10-27,95,431 Masma en Mondoñedo,,Galicia Costa,1.26
+2026-10-27,98,438 Landro en Viveiro,,Galicia Costa,1.14
+2026-10-27,99,443 Mera en Ortigueira,,Galicia Costa,0.41
 2026-11-03,1,1629 Emb. de Los Peares,,Miño - Sil,8.65
 2026-11-03,100,485 Anllons en Ponteceso,,Galicia Costa,1.05
 2026-11-03,101,520 Tambre en Oroso,,Galicia Costa,1.12
@@ -102021,10 +102033,7 @@ date,station_id,station,river,basin,flow
 2026-11-03,156,Castellbell i El Vilar,,Cuencas Internas de Cataluña,8.78
 2026-11-03,157,Loja,,Guadalquivir,5.5
 2026-11-03,158,El Villar,,Guadalquivir,1.1
-2026-11-03,159,Calasparra,,Segura,12.45
 2026-11-03,16,Mengíbar,,Guadalquivir,9.87
-2026-11-03,160,Contraparada,,Segura,8.89
-2026-11-03,161,Benejúzar (Alfeitamí),,Segura,3.92
 2026-11-03,17,Alcalá del Río,,Guadalquivir,9.89
 2026-11-03,18,San Pablo Buceite,,Cuenca Mediterránea Andaluza,1.64
 2026-11-03,21,Zagra,,Júcar,3.47
@@ -102141,7 +102150,10 @@ date,station_id,station,river,basin,flow
 2026-11-10,156,Castellbell i El Vilar,,Cuencas Internas de Cataluña,7.88
 2026-11-10,157,Loja,,Guadalquivir,5.19
 2026-11-10,158,El Villar,,Guadalquivir,2.64
+2026-11-10,159,Calasparra,,Segura,14.04
 2026-11-10,16,Mengíbar,,Guadalquivir,8.58
+2026-11-10,160,Contraparada,,Segura,9.86
+2026-11-10,161,Benejúzar (Alfeitamí),,Segura,4.97
 2026-11-10,17,Alcalá del Río,,Guadalquivir,10.29
 2026-11-10,18,San Pablo Buceite,,Cuenca Mediterránea Andaluza,1.69
 2026-11-10,21,Zagra,,Júcar,3.92
@@ -102201,12 +102213,6 @@ date,station_id,station,river,basin,flow
 2026-11-10,98,438 Landro en Viveiro,,Galicia Costa,0.89
 2026-11-10,99,443 Mera en Ortigueira,,Galicia Costa,0.41
 2026-11-17,1,1629 Emb. de Los Peares,,Miño - Sil,14.74
-2026-11-17,100,485 Anllons en Ponteceso,,Galicia Costa,2.09
-2026-11-17,101,520 Tambre en Oroso,,Galicia Costa,2.57
-2026-11-17,102,554 Ulla en Teo,,Galicia Costa,22.26
-2026-11-17,103,552 Deza en Silleda,,Galicia Costa,5.58
-2026-11-17,104,578 Lérez en Pontevedra,,Galicia Costa,10.56
-2026-11-17,105,464 Mandeo en Irixoa,,Galicia Costa,0.7
 2026-11-17,106,Ricobayo (salida embalse),,Duero,58.78
 2026-11-17,107,Ávila,,Duero,0.1
 2026-11-17,108,Rabal,,Duero,8.48
@@ -102317,10 +102323,13 @@ date,station_id,station,river,basin,flow
 2026-11-17,92,Pedro Marín,,Guadalquivir,1.38
 2026-11-17,93,El Carpio,,Guadalquivir,11.37
 2026-11-17,94,Esponellá,,Cuencas Internas de Cataluña,1.85
-2026-11-17,95,431 Masma en Mondoñedo,,Galicia Costa,1.82
-2026-11-17,98,438 Landro en Viveiro,,Galicia Costa,2.01
-2026-11-17,99,443 Mera en Ortigueira,,Galicia Costa,0.58
 2026-11-24,1,1629 Emb. de Los Peares,,Miño - Sil,16.15
+2026-11-24,100,485 Anllons en Ponteceso,,Galicia Costa,5.76
+2026-11-24,101,520 Tambre en Oroso,,Galicia Costa,9.51
+2026-11-24,102,554 Ulla en Teo,,Galicia Costa,55.12
+2026-11-24,103,552 Deza en Silleda,,Galicia Costa,21.96
+2026-11-24,104,578 Lérez en Pontevedra,,Galicia Costa,49.22
+2026-11-24,105,464 Mandeo en Irixoa,,Galicia Costa,4.54
 2026-11-24,106,Ricobayo (salida embalse),,Duero,41.91
 2026-11-24,107,Ávila,,Duero,0.48
 2026-11-24,108,Rabal,,Duero,8.54
@@ -102430,6 +102439,9 @@ date,station_id,station,river,basin,flow
 2026-11-24,92,Pedro Marín,,Guadalquivir,1.57
 2026-11-24,93,El Carpio,,Guadalquivir,8.92
 2026-11-24,94,Esponellá,,Cuencas Internas de Cataluña,1.67
+2026-11-24,95,431 Masma en Mondoñedo,,Galicia Costa,7.91
+2026-11-24,98,438 Landro en Viveiro,,Galicia Costa,6.59
+2026-11-24,99,443 Mera en Ortigueira,,Galicia Costa,2.81
 2026-12-01,1,1629 Emb. de Los Peares,,Miño - Sil,22.48
 2026-12-01,100,485 Anllons en Ponteceso,,Galicia Costa,7.81
 2026-12-01,101,520 Tambre en Oroso,,Galicia Costa,9.92
@@ -102489,10 +102501,7 @@ date,station_id,station,river,basin,flow
 2026-12-01,156,Castellbell i El Vilar,,Cuencas Internas de Cataluña,9.45
 2026-12-01,157,Loja,,Guadalquivir,5.82
 2026-12-01,158,El Villar,,Guadalquivir,3.77
-2026-12-01,159,Calasparra,,Segura,15.73
 2026-12-01,16,Mengíbar,,Guadalquivir,8.09
-2026-12-01,160,Contraparada,,Segura,8.89
-2026-12-01,161,Benejúzar (Alfeitamí),,Segura,3.29
 2026-12-01,17,Alcalá del Río,,Guadalquivir,15.8
 2026-12-01,18,San Pablo Buceite,,Cuenca Mediterránea Andaluza,7.31
 2026-12-01,21,Zagra,,Júcar,4.77
@@ -102669,3 +102678,121 @@ date,station_id,station,river,basin,flow
 2026-12-08,95,431 Masma en Mondoñedo,,Galicia Costa,3.24
 2026-12-08,98,438 Landro en Viveiro,,Galicia Costa,3.14
 2026-12-08,99,443 Mera en Ortigueira,,Galicia Costa,2.15
+2026-12-15,1,1629 Emb. de Los Peares,,Miño - Sil,21.04
+2026-12-15,100,485 Anllons en Ponteceso,,Galicia Costa,2.08
+2026-12-15,101,520 Tambre en Oroso,,Galicia Costa,3.99
+2026-12-15,102,554 Ulla en Teo,,Galicia Costa,25.88
+2026-12-15,103,552 Deza en Silleda,,Galicia Costa,4.95
+2026-12-15,104,578 Lérez en Pontevedra,,Galicia Costa,10.28
+2026-12-15,105,464 Mandeo en Irixoa,,Galicia Costa,1.74
+2026-12-15,106,Ricobayo (salida embalse),,Duero,101.12
+2026-12-15,107,Ávila,,Duero,0.98
+2026-12-15,108,Rabal,,Duero,2.21
+2026-12-15,109,León,,Duero,0.6
+2026-12-15,11,Alcántara,,Tajo,183
+2026-12-15,110,Secos de Porma,,Duero,5.47
+2026-12-15,111,Bernardos,,Duero,1.9
+2026-12-15,112,Castropepe,,Duero,31.22
+2026-12-15,113,1619 Begonte,,Miño - Sil,5.09
+2026-12-15,114,1622 Lugo,,Miño - Sil,10.3
+2026-12-15,115,1724 Quilós,,Miño - Sil,6.22
+2026-12-15,116,1631 Velle,,Miño - Sil,211
+2026-12-15,117,1645 Puenteareas,,Miño - Sil,15.57
+2026-12-15,118,1791 Prada,,Miño - Sil,7.91
+2026-12-15,119,1807 Salas,,Miño - Sil,0.57
+2026-12-15,12,La Cubeta,,Guadiana,2.32
+2026-12-15,120,1719 Ponferrada,,Miño - Sil,3.22
+2026-12-15,121,1765 Monforte,,Miño - Sil,2.01
+2026-12-15,122,Jubrique,,Cuenca Mediterránea Andaluza,0.77
+2026-12-15,123,Las Millanas,,Cuenca Mediterránea Andaluza,0.63
+2026-12-15,125,Bobadilla,,Cuenca Mediterránea Andaluza,0.33
+2026-12-15,126,1163 Lemoa,,Cantábrico Oriental,2.68
+2026-12-15,127,1295 Cangas de Onís,,Cantábrico Occidental,3.02
+2026-12-15,128,1359 Requejo,,Cantábrico Occidental,11.67
+2026-12-15,13,Cijara (Entrada),,Guadiana,1.63
+2026-12-15,131,9001 Ebro en Miranda,,Ebro,10.35
+2026-12-15,132,9280 Ebro en Logroño,,Ebro,24.06
+2026-12-15,133,9074 Zadorra en Arce,,Ebro,2.59
+2026-12-15,134,9005 Aragón en Caparroso,,Ebro,4.86
+2026-12-15,135,9260 Arba en Tauste,,Ebro,1.91
+2026-12-15,136,9089 Gállego en Zaragoza,,Ebro,1.51
+2026-12-15,137,9003 Ega en Andosilla,,Ebro,2.56
+2026-12-15,138,9017 Cinca en Fraga,,Ebro,10.69
+2026-12-15,139,9281 Tirón en Haro,,Ebro,2.11
+2026-12-15,140,9038 Najerilla-Torremontalbo,,Ebro,4.43
+2026-12-15,141,9087 Jalón en Grisén,,Ebro,5.29
+2026-12-15,142,9014 Martín en Híjar,,Ebro,0.87
+2026-12-15,143,9099 Guadalope en Caspe,,Ebro,0.21
+2026-12-15,145,9040 Ara en Boltaña,,Ebro,5.03
+2026-12-15,146,9080 Veral en Zuriza,,Ebro,1.05
+2026-12-15,147,Valdeobispo,,Tajo,16.53
+2026-12-15,148,Besande,,Duero,0.29
+2026-12-15,149,Tormes en Hoyos del Espino,,Duero,0.33
+2026-12-15,150,Castelló D' Empúries,,Cuencas Internas de Cataluña,0.51
+2026-12-15,151,Masies de Roda,,Cuencas Internas de Cataluña,2.84
+2026-12-15,152,Gerona (Ter),,Cuencas Internas de Cataluña,3.43
+2026-12-15,153,Torroella de Montgrí,,Cuencas Internas de Cataluña,4.79
+2026-12-15,154,Santa Coloma de Gramenet,,Cuencas Internas de Cataluña,3.38
+2026-12-15,155,Súria,,Cuencas Internas de Cataluña,2.22
+2026-12-15,156,Castellbell i El Vilar,,Cuencas Internas de Cataluña,7.65
+2026-12-15,157,Loja,,Guadalquivir,7.14
+2026-12-15,158,El Villar,,Guadalquivir,3.73
+2026-12-15,16,Mengíbar,,Guadalquivir,8.95
+2026-12-15,17,Alcalá del Río,,Guadalquivir,7.68
+2026-12-15,18,San Pablo Buceite,,Cuenca Mediterránea Andaluza,3.53
+2026-12-15,21,Zagra,,Júcar,5.33
+2026-12-15,22,Villarreal,,Júcar,1.46
+2026-12-15,23,9002 Ebro en Castejón,,Ebro,44.52
+2026-12-15,24,9011 Ebro en Zaragoza,,Ebro,59.14
+2026-12-15,3,1768 Emb. de San Esteban,,Miño - Sil,173.55
+2026-12-15,31,Cedillo,,Tajo,188.57
+2026-12-15,32,Atazar,,Tajo,4.29
+2026-12-15,33,Azután,,Tajo,43.57
+2026-12-15,34,Bolarque,,Tajo,32.65
+2026-12-15,35,Buendía,,Tajo,9.25
+2026-12-15,36,Castrejón,,Tajo,41.93
+2026-12-15,37,Cazalegas,,Tajo,3.52
+2026-12-15,38,Borbollón,,Tajo,2.88
+2026-12-15,39,Entrepeñas,,Tajo,19.54
+2026-12-15,4,Valladolid,,Duero,32.58
+2026-12-15,40,Gabriel y Galán,,Tajo,18.21
+2026-12-15,41,Picadas,,Tajo,5.41
+2026-12-15,42,Rosarito,,Tajo,1.59
+2026-12-15,43,San Juan,,Tajo,6.13
+2026-12-15,44,Torrejón - Tajo,,Tajo,146.71
+2026-12-15,45,Torrejón - Tiétar,,Tajo,21.57
+2026-12-15,46,Valdecañas,,Tajo,123.43
+2026-12-15,47,Pinilla (Entrada),,Tajo,1.52
+2026-12-15,49,Aranda,,Duero,12.12
+2026-12-15,5,Toro,,Duero,57.96
+2026-12-15,51,Morla,,Duero,2.41
+2026-12-15,52,Cebrones,,Duero,13.75
+2026-12-15,55,Palencia,,Duero,7.13
+2026-12-15,56,Herrera de Pisuerga,,Duero,2.88
+2026-12-15,57,Quintana del Puente,,Duero,10.92
+2026-12-15,59,Salamanca,,Duero,15.71
+2026-12-15,62,9004 Arga en Funes,,Ebro,11.15
+2026-12-15,63,9022 Valira en Seo de Urgell,,Ebro,1.35
+2026-12-15,65,1641 Emb. de Frieira,,Miño - Sil,216.5
+2026-12-15,66,1808 Emb. de Las Conchas,,Miño - Sil,4.47
+2026-12-15,7,Saucelle,,Duero,236.92
+2026-12-15,70,Salida embalse el Naranjero,,Júcar,17.17
+2026-12-15,71,9027 Ebro en Tortosa,,Ebro,127.59
+2026-12-15,72,Azud de Santa Quiteria,,Júcar,7.94
+2026-12-15,73,Azud del Repartiment,,Júcar,0.11
+2026-12-15,74,Azud de La Marquesa,,Júcar,0
+2026-12-15,76,Sant Joan Despí,,Cuencas Internas de Cataluña,5.53
+2026-12-15,78,Fogars de la Selva (Can Simó),,Cuencas Internas de Cataluña,0.97
+2026-12-15,79,Tarragona,,Cuencas Internas de Cataluña,1.18
+2026-12-15,80,1080 Oria en Andoain,,Cantábrico Oriental,12.8
+2026-12-15,81,1106  Endarlaza,,Cantábrico Oriental,11.2
+2026-12-15,87,1237 Torrelavega,,Cantábrico Occidental,2.44
+2026-12-15,88,1269 Panes,,Cantábrico Occidental,6.5
+2026-12-15,89,1276 Mier,,Cantábrico Occidental,3.77
+2026-12-15,91,1427 San Tirso,,Cantábrico Occidental,2.34
+2026-12-15,92,Pedro Marín,,Guadalquivir,1.73
+2026-12-15,93,El Carpio,,Guadalquivir,6.81
+2026-12-15,94,Esponellá,,Cuencas Internas de Cataluña,1.41
+2026-12-15,95,431 Masma en Mondoñedo,,Galicia Costa,2.02
+2026-12-15,98,438 Landro en Viveiro,,Galicia Costa,2.23
+2026-12-15,99,443 Mera en Ortigueira,,Galicia Costa,1.15
