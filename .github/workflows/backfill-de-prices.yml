@@ -1,9 +1,10 @@
 name: Backfill Germany partner prices (one-off)
 # Start by hand from the Actions tab. Downloads day-ahead prices for NL, AT,
-# CZ, PL and DK1 from ENTSO-E (AT from Oct 2018), then builds Germany's
-# spreads (data/de/spreads/daily.csv). One call per zone and year: about
-# 10 to 20 minutes. Safe to re-run; stored data is merged. The regular
-# updates keep running; only the save step waits its turn.
+# CZ, PL and DK1 from ENTSO-E (AT from Oct 2018; Polish złoty prices are
+# converted at the ECB daily rate), then builds Germany's spreads
+# (data/de/spreads/daily.csv). One call per zone and year: about 10 to 20
+# minutes. Safe to re-run; stored data is merged. The regular updates keep
+# running; only the save step waits its turn.
 on:
   workflow_dispatch:
     inputs:
@@ -33,11 +34,16 @@ jobs:
           python-version: "3.12"
       - name: Download partner prices
         run: python scripts/de_prices.py --zones "${{ inputs.zones }}" --first-year "${{ inputs.first_year }}"
+      # Both paths sit under data/, so the artifact keeps that layout:
+      # prices/... and de/pln_converted.json (when Poland was converted).
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: partner-prices
-          path: data/prices
+          path: |
+            data/prices
+            data/de/pln_converted.json
+          if-no-files-found: warn
           retention-days: 7
   save:
     needs: download
@@ -57,7 +63,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: partner-prices
-          path: data/prices
+          path: data
       - name: Build Germany spreads
         run: python scripts/de_spreads.py
       - name: Save
