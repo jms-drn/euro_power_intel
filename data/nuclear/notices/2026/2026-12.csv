@@ -756,3 +756,9 @@ The ramp-up period may take several hours according to technical issues monitori
 EDF-05470_EDF_T_00349923,3,2026-12-17T20:03Z,17W100P100P0119K,CRUAS 4,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-17T17:00Z,2026-12-17T23:00Z,2026-12-17T17:00Z/2026-12-17T23:00Z/600/315,"La remontée peut prendre plusieurs heures en fonction de l'évolution de paramètres techniques
 --------
 The ramp-up period may take several hours according to technical issues monitoring."
+EDF-05470_EDF_T_00349135,15,2026-12-17T21:07Z,17W100P100P0130W,GRAVELINES 1,910,UNPLANNED,FAILURE,ACTIVE,2026-12-14T16:31Z,2026-12-18T07:00Z,2026-12-14T16:31Z/2026-12-18T07:00Z/336/574,-
+EDF-05470_EDF_T_00348863,19,2026-12-17T21:08Z,17W100P100P0130W,GRAVELINES 1,910,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-13T19:00Z,2026-12-20T01:00Z,2026-12-13T19:00Z/2026-12-20T01:00Z/336/574,"Remontée par paliers en cours
+Prochain palier : 774 MW
+--------
+Unit is currently ramping up by steps
+Next step : 774 MW."
