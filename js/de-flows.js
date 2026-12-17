@@ -1,8 +1,9 @@
 // Germany Flows: Live map and Explorer. Physical flows on Germany's 11
 // borders from ENTSO-E, hourly. Positive (net) means power left Germany.
-// Map arrows are drawn in screen pixels (custom series), so every head sits
-// at the tip whatever the zoom; a faint dot runs along each arrow unless the
-// device asks for reduced motion (and never in PNG exports).
+// Map arrows are drawn in screen pixels (custom series): shaft and head are
+// one shape ending exactly at the tip, whatever the zoom. A small glowing dot
+// runs from tail to tip inside each arrow, head included, unless the device
+// asks for reduced motion (and never in PNG exports).
 // Code note: no asterisks here (chat formatting strips them when pasted).
 import { ChartPanel } from "./chart.js";
 import { card } from "./market-common.js";
@@ -13,8 +14,8 @@ import { cards, headlineBlock, meanOf, mul, wireHeadline } from "./es-common.js"
 
 const gw = mw => `${fmtNumber(Math.abs(mw) / 1000, mw && Math.abs(mw) < 1000 ? 2 : 1)} GW`;
 const RECENT = 172800000;
-// Arrow ends [German side, neighbour side] as [lon, lat], and where each
-// label sits beyond the neighbour end, clear of the arrow.
+// Arrow ends [German side, neighbour side] as [lon, lat]; each label sits
+// beyond the neighbour end (pos), clear of the arrow and the other labels.
 const ARROWS = {
   FR: { geo: [[7.9, 48.75], [6.7, 48.45]], pos: "left" },
   NL: { geo: [[7.1, 52.3], [5.9, 52.35]], pos: "left" },
@@ -23,10 +24,10 @@ const ARROWS = {
   CH: { geo: [[8.4, 47.75], [8.3, 46.95]], pos: "bottom" },
   CZ: { geo: [[13.1, 50.35], [14.5, 49.95]], pos: "right" },
   PL: { geo: [[14.3, 52.3], [15.9, 52.35]], pos: "right" },
-  DK1: { geo: [[9.4, 54.75], [9.3, 55.75]], pos: "top" },
-  DK2: { geo: [[12.0, 54.35], [12.0, 55.25]], pos: "left" },
-  SE4: { geo: [[13.5, 54.55], [14.0, 55.55]], pos: "right" },
-  NO2: { geo: [[8.6, 54.6], [7.8, 57.4]], pos: "left" }
+  NO2: { geo: [[7.9, 54.45], [6.3, 57.0]], pos: "left" },
+  DK1: { geo: [[9.35, 54.8], [9.3, 55.9]], pos: "right" },
+  DK2: { geo: [[11.95, 54.4], [12.05, 55.25]], pos: "top" },
+  SE4: { geo: [[13.5, 54.6], [14.3, 55.45]], pos: "right" }
 };
 const reduced = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -127,7 +128,6 @@ export class DeFlowsMap {
     const tip = l => `<b>${l.b.name}</b><br>${l.v.net >= 0 ? "Germany exporting" : "Germany importing"} net <b>${gw(l.v.net)}</b><br>Germany → ${l.b.short}: ${gw(l.v.exp)}<br>${l.b.short} → Germany: ${gw(l.v.imp)}`;
     const option = (tk, { forExport }) => {
       const still = forExport || reduced();
-      const edge = tk.muted;
       return {
         backgroundColor: "transparent", animation: !still,
         tooltip: forExport ? undefined : { trigger: "item", backgroundColor: tk.tooltip, borderColor: tk.border, textStyle: { color: tk.text, fontSize: 12 },
@@ -135,24 +135,39 @@ export class DeFlowsMap {
         geo: {
           map: "de-region", roam: !forExport, scaleLimit: { min: 1, max: 5 }, boundingCoords: [[2.5, 59.2], [19.5, 45.6]],
           top: forExport ? 100 : 10, bottom: forExport ? 60 : 10, silent: true, label: { show: false },
-          itemStyle: { areaColor: cssVar("--map-other"), borderColor: edge, borderWidth: 1 },
+          itemStyle: { areaColor: cssVar("--map-other"), borderColor: tk.muted, borderWidth: 1 },
           regions: ["Germany", "Luxembourg"].map(name => ({ name, itemStyle: { areaColor: cssVar("--map-land"), borderColor: tk.text, borderWidth: 1.4 } }))
         },
         series: [
-          { type: "custom", coordinateSystem: "geo", z: 3,
+          { type: "custom", coordinateSystem: "geo", z: 3, animationDurationUpdate: 0,
             data: lines.map(l => l.coords.at(0)),
             renderItem: (params, api) => {
               const l = lines.at(params.dataIndex);
-              const pts = arrowPoints(api.coord(l.coords.at(0)), api.coord(l.coords.at(1)), l.width);
-              return { type: "polygon", shape: { points: pts },
-                style: { fill: l.colour, opacity: 0.95, shadowBlur: still ? 0 : 14, shadowColor: l.colour, stroke: l.colour, lineWidth: 0.5 } };
+              const a = api.coord(l.coords.at(0));
+              const b = api.coord(l.coords.at(1));
+              const arrow = { type: "polygon", shape: { points: arrowPoints(a, b, l.width) },
+                style: { fill: l.colour, opacity: 0.95, shadowBlur: still ? 0 : 6, shadowColor: l.colour } };
+              if (still) return arrow;
+              // The dot starts invisible at the tail, so it simply stays hidden
+              // if a browser cannot run the animation.
+              const len = Math.hypot(b.at(0) - a.at(0), b.at(1) - a.at(1)) || 1;
+              const r = Math.max(2, Math.min(3.5, l.width / 2.4));
+              const stop = Math.max(0, len - r - 2) / len;
+              const ex = a.at(0) + mul(b.at(0) - a.at(0), stop);
+              const ey = a.at(1) + mul(b.at(1) - a.at(1), stop);
+              const dot = { type: "circle", shape: { cx: 0, cy: 0, r }, x: a.at(0), y: a.at(1), silent: true,
+                style: { fill: "#ffffff", opacity: 0, shadowBlur: 8, shadowColor: "#ffffff" },
+                keyframeAnimation: { duration: 900 + mul(len, 12), loop: true, delay: mul(params.dataIndex, 170),
+                  keyframes: [
+                    { percent: 0, x: a.at(0), y: a.at(1), style: { opacity: 0 } },
+                    { percent: 0.15, style: { opacity: 0.95 } },
+                    { percent: 0.85, style: { opacity: 0.95 } },
+                    { percent: 1, x: ex, y: ey, style: { opacity: 0 } }
+                  ] } };
+              return { type: "group", children: [arrow, dot] };
             } },
-          ...(still ? [] : [{ type: "lines", coordinateSystem: "geo", z: 4, silent: true, polyline: false,
-            lineStyle: { width: 0, opacity: 0 },
-            effect: { show: true, constantSpeed: 45, trailLength: 0.45, symbol: "circle", symbolSize: 5, color: "rgba(255,255,255,0.9)" },
-            data: lines.map(l => ({ coords: l.coords })) }]),
           { type: "scatter", coordinateSystem: "geo", symbolSize: 0, z: 5, silent: true,
-            data: lines.map(l => ({ name: `${l.b.short} ${l.v.net >= 0 ? "→" : "←"} ${gw(l.v.net)}`, value: l.label, label: { position: l.pos } })),
+            data: lines.map(l => ({ name: `${l.b.short} ${l.v.net >= 0 ? "export" : "import"} ${gw(l.v.net)}`, value: l.label, label: { position: l.pos } })),
             label: { show: true, formatter: p => p.name, distance: 10, color: tk.text, fontSize: 11, fontWeight: 600, fontFamily: "Inter",
               backgroundColor: tk.tooltip, borderColor: tk.border, borderWidth: 1, borderRadius: 4, padding: [3, 6] } }
         ]
@@ -166,7 +181,7 @@ export class DeFlowsMap {
         legend: [{ name: "Germany exporting", colour: "--s-actual" }, { name: "Germany importing", colour: "--s-d1" }],
         table: () => ({ headers: ["Border", "Germany exports (MW)", "Germany imports (MW)", "Net (MW)"], rows: lines.map(l => [l.b.name, Math.round(l.v.exp), Math.round(l.v.imp), Math.round(l.v.net)]) })
       },
-      notes: ["Each arrow points the way the net flow runs. Luxembourg shares Germany's bidding zone and is shaded with it. DK1, DK2, SE4 and NO2 are the Danish, Swedish and Norwegian bidding zones. Map: Natural Earth."]
+      notes: ["Each arrow points the way the net flow runs; labels say whether Germany is exporting to or importing from that zone. Luxembourg shares Germany's bidding zone and is shaded with it. DK1, DK2, SE4 and NO2 are the Danish, Swedish and Norwegian bidding zones. Map: Natural Earth."]
     });
   }
 
