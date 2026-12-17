@@ -1,9 +1,10 @@
 // Germany Flows: Live map and Explorer. Physical flows on Germany's 11
 // borders from ENTSO-E, hourly. Positive (net) means power left Germany.
 // Map arrows are drawn in screen pixels (custom series): shaft and head are
-// one shape ending exactly at the tip, whatever the zoom. A small glowing dot
-// runs from tail to tip inside each arrow, head included, unless the device
-// asks for reduced motion (and never in PNG exports).
+// one shape ending exactly at the tip, whatever the zoom. A soft light wave
+// runs from tail to tip through each arrow, head included: the arrow is cut
+// into thin slices whose brightness rises and falls one after another. No
+// wave when the device asks for reduced motion, and never in PNG exports.
 // Code note: no asterisks here (chat formatting strips them when pasted).
 import { ChartPanel } from "./chart.js";
 import { card } from "./market-common.js";
@@ -25,7 +26,7 @@ const ARROWS = {
   CZ: { geo: [[13.1, 50.35], [14.5, 49.95]], pos: "right" },
   PL: { geo: [[14.3, 52.3], [15.9, 52.35]], pos: "right" },
   NO2: { geo: [[7.9, 54.45], [6.3, 57.0]], pos: "left" },
-  DK1: { geo: [[9.35, 54.8], [9.3, 55.9]], pos: "right" },
+  DK1: { geo: [[9.35, 54.8], [9.3, 55.9]], pos: "top" },
   DK2: { geo: [[11.95, 54.4], [12.05, 55.25]], pos: "top" },
   SE4: { geo: [[13.5, 54.6], [14.3, 55.45]], pos: "right" }
 };
@@ -46,6 +47,49 @@ function arrowPoints(a, b, w) {
   const side = (x, y, d) => [x - mul(uy, d), y + mul(ux, d)];
   return [side(a.at(0), a.at(1), hw), side(bx, by, hw), side(bx, by, hh), [b.at(0), b.at(1)],
     side(bx, by, -hh), side(bx, by, -hw), side(a.at(0), a.at(1), -hw)];
+}
+
+// The same arrow cut into thin slices along its length, for the light wave.
+// Each slice: {pts, f}, f = how far along the arrow it sits (0 tail, 1 tip).
+function arrowSlices(a, b, w) {
+  const dx = b.at(0) - a.at(0);
+  const dy = b.at(1) - a.at(1);
+  const len = Math.hypot(dx, dy) || 1;
+  const ux = dx / len;
+  const uy = dy / len;
+  const head = Math.min(mul(len, 0.5), mul(w, 1.4) + 9);
+  const shaft = len - head;
+  const hw = w / 2;
+  const hh = mul(w, 1.05) + 5;
+  const at = (d, o) => [a.at(0) + mul(ux, d) - mul(uy, o), a.at(1) + mul(uy, d) + mul(ux, o)];
+  const half = d => (d <= shaft ? hw : mul(hh, (len - d) / head));
+  const cuts = [];
+  const ns = Math.max(3, Math.round(shaft / 5));
+  const nh = Math.max(3, Math.round(head / 4));
+  for (let i = 0; i <= ns; i++) cuts.push(mul(shaft, i / ns));
+  for (let i = 1; i <= nh; i++) cuts.push(shaft + mul(head, i / nh));
+  const out = [];
+  for (let i = 1; i < cuts.length; i++) {
+    const d0 = cuts.at(i - 1);
+    const d1 = cuts.at(i);
+    const w0 = d0 >= shaft ? half(d0 + 0.001) : hw;
+    const w1 = half(d1);
+    out.push({ pts: [at(d0, w0), at(d1, w1), at(d1, -w1), at(d0, -w0)], f: (d0 + d1) / 2 / len });
+  }
+  return out;
+}
+
+// Brightness keyframes for a slice at position f: dark, a short rise and
+// fall, dark again. Every slice shares one duration, so the wave stays in step.
+function waveFrames(f) {
+  const start = mul(f, 0.45);
+  const steps = [[0, 0], [start, 0], [start + 0.1, 0.55], [start + 0.26, 0], [1, 0]];
+  const frames = [];
+  for (const st of steps) {
+    if (frames.length && st.at(0) <= frames.at(-1).percent) continue;
+    frames.push({ percent: st.at(0), style: { opacity: st.at(1) } });
+  }
+  return frames;
 }
 
 export class DeFlowsMap {
@@ -146,25 +190,16 @@ export class DeFlowsMap {
               const a = api.coord(l.coords.at(0));
               const b = api.coord(l.coords.at(1));
               const arrow = { type: "polygon", shape: { points: arrowPoints(a, b, l.width) },
-                style: { fill: l.colour, opacity: 0.95, shadowBlur: still ? 0 : 6, shadowColor: l.colour } };
+                style: { fill: l.colour, opacity: 0.95, shadowBlur: still ? 0 : 8, shadowColor: l.colour } };
               if (still) return arrow;
-              // The dot starts invisible at the tail, so it simply stays hidden
-              // if a browser cannot run the animation.
-              const len = Math.hypot(b.at(0) - a.at(0), b.at(1) - a.at(1)) || 1;
-              const r = Math.max(2, Math.min(3.5, l.width / 2.4));
-              const stop = Math.max(0, len - r - 2) / len;
-              const ex = a.at(0) + mul(b.at(0) - a.at(0), stop);
-              const ey = a.at(1) + mul(b.at(1) - a.at(1), stop);
-              const dot = { type: "circle", shape: { cx: 0, cy: 0, r }, x: a.at(0), y: a.at(1), silent: true,
-                style: { fill: "#ffffff", opacity: 0, shadowBlur: 8, shadowColor: "#ffffff" },
-                keyframeAnimation: { duration: 900 + mul(len, 12), loop: true, delay: mul(params.dataIndex, 170),
-                  keyframes: [
-                    { percent: 0, x: a.at(0), y: a.at(1), style: { opacity: 0 } },
-                    { percent: 0.15, style: { opacity: 0.95 } },
-                    { percent: 0.85, style: { opacity: 0.95 } },
-                    { percent: 1, x: ex, y: ey, style: { opacity: 0 } }
-                  ] } };
-              return { type: "group", children: [arrow, dot] };
+              const len = Math.hypot(b.at(0) - a.at(0), b.at(1) - a.at(1));
+              const duration = 1800 + mul(len, 6);
+              const wave = arrowSlices(a, b, l.width).map(sl => ({
+                type: "polygon", silent: true, shape: { points: sl.pts },
+                style: { fill: "#ffffff", opacity: 0 },
+                keyframeAnimation: { duration, loop: true, keyframes: waveFrames(sl.f) }
+              }));
+              return { type: "group", children: [arrow].concat(wave) };
             } },
           { type: "scatter", coordinateSystem: "geo", symbolSize: 0, z: 5, silent: true,
             data: lines.map(l => ({ name: `${l.b.short} ${l.v.net >= 0 ? "export" : "import"} ${gw(l.v.net)}`, value: l.label, label: { position: l.pos } })),
