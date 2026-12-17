@@ -1,5 +1,8 @@
 // Germany Flows: Live map and Explorer. Physical flows on Germany's 11
 // borders from ENTSO-E, hourly. Positive (net) means power left Germany.
+// Map arrows are drawn in screen pixels (custom series), so every head sits
+// at the tip whatever the zoom; a faint dot runs along each arrow unless the
+// device asks for reduced motion (and never in PNG exports).
 // Code note: no asterisks here (chat formatting strips them when pasted).
 import { ChartPanel } from "./chart.js";
 import { card } from "./market-common.js";
@@ -10,6 +13,39 @@ import { cards, headlineBlock, meanOf, mul, wireHeadline } from "./es-common.js"
 
 const gw = mw => `${fmtNumber(Math.abs(mw) / 1000, mw && Math.abs(mw) < 1000 ? 2 : 1)} GW`;
 const RECENT = 172800000;
+// Arrow ends [German side, neighbour side] as [lon, lat], and where each
+// label sits beyond the neighbour end, clear of the arrow.
+const ARROWS = {
+  FR: { geo: [[7.9, 48.75], [6.7, 48.45]], pos: "left" },
+  NL: { geo: [[7.1, 52.3], [5.9, 52.35]], pos: "left" },
+  BE: { geo: [[6.2, 50.65], [5.2, 50.55]], pos: "left" },
+  AT: { geo: [[12.6, 47.85], [13.9, 47.45]], pos: "right" },
+  CH: { geo: [[8.4, 47.75], [8.3, 46.95]], pos: "bottom" },
+  CZ: { geo: [[13.1, 50.35], [14.5, 49.95]], pos: "right" },
+  PL: { geo: [[14.3, 52.3], [15.9, 52.35]], pos: "right" },
+  DK1: { geo: [[9.4, 54.75], [9.3, 55.75]], pos: "top" },
+  DK2: { geo: [[12.0, 54.35], [12.0, 55.25]], pos: "left" },
+  SE4: { geo: [[13.5, 54.55], [14.0, 55.55]], pos: "right" },
+  NO2: { geo: [[8.6, 54.6], [7.8, 57.4]], pos: "left" }
+};
+const reduced = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Outline of one arrow (shaft and head) in pixels, from a to b.
+function arrowPoints(a, b, w) {
+  const dx = b.at(0) - a.at(0);
+  const dy = b.at(1) - a.at(1);
+  const len = Math.hypot(dx, dy) || 1;
+  const ux = dx / len;
+  const uy = dy / len;
+  const head = Math.min(mul(len, 0.5), mul(w, 1.4) + 9);
+  const hw = w / 2;
+  const hh = mul(w, 1.05) + 5;
+  const bx = b.at(0) - mul(ux, head);
+  const by = b.at(1) - mul(uy, head);
+  const side = (x, y, d) => [x - mul(uy, d), y + mul(ux, d)];
+  return [side(a.at(0), a.at(1), hw), side(bx, by, hw), side(bx, by, hh), [b.at(0), b.at(1)],
+    side(bx, by, -hh), side(bx, by, -hw), side(a.at(0), a.at(1), -hw)];
+}
 
 export class DeFlowsMap {
   constructor(root) {
@@ -80,31 +116,48 @@ export class DeFlowsMap {
 
   renderMap(now, t) {
     const max = Math.max(1000, ...[...now.values()].map(v => Math.abs(v.net)));
-    const lines = DE_BORDERS.filter(b => now.has(b.z)).map(b => {
+    const lines = DE_BORDERS.filter(b => now.has(b.z) && ARROWS[b.z]).map(b => {
       const v = now.get(b.z);
-      const out = v.net >= 0;
-      const de = b.geo.at(0);
-      const nb = b.geo.at(1);
-      return { b, v, coords: out ? [de, nb] : [nb, de], width: 2 + mul(10, Math.abs(v.net) / max), colour: cssVar(out ? "--s-actual" : "--s-d1") };
+      const a = ARROWS[b.z];
+      const de = a.geo.at(0);
+      const nb = a.geo.at(1);
+      const outward = v.net >= 0;
+      return { b, v, pos: a.pos, label: nb, coords: outward ? [de, nb] : [nb, de], width: 3 + mul(7, Math.abs(v.net) / max), colour: cssVar(outward ? "--s-actual" : "--s-d1") };
     });
-    const option = (tk, { forExport }) => ({
-      backgroundColor: "transparent", animation: false,
-      tooltip: forExport ? undefined : { trigger: "item", backgroundColor: tk.tooltip, borderColor: tk.border, textStyle: { color: tk.text, fontSize: 12 },
-        formatter: p => { const l = lines.find(x => x.b.z === p.data?.z); return l ? `<b>${l.b.name}</b><br>${l.v.net >= 0 ? "Germany exporting" : "Germany importing"} net <b>${gw(l.v.net)}</b><br>Germany → ${l.b.short}: ${gw(l.v.exp)}<br>${l.b.short} → Germany: ${gw(l.v.imp)}` : ""; } },
-      geo: {
-        map: "de-region", roam: !forExport, scaleLimit: { min: 1, max: 5 }, boundingCoords: [[2.5, 59.2], [19.5, 45.6]],
-        top: forExport ? 100 : 10, bottom: forExport ? 60 : 10, silent: true, label: { show: false },
-        itemStyle: { areaColor: cssVar("--map-other"), borderColor: tk.grid, borderWidth: 1 },
-        regions: ["Germany", "Luxembourg"].map(name => ({ name, itemStyle: { areaColor: cssVar("--map-land"), borderColor: tk.axis, borderWidth: 1.2 } }))
-      },
-      series: [
-        { type: "lines", coordinateSystem: "geo", z: 3, symbol: ["none", "arrow"], symbolSize: 12,
-          data: lines.map(l => ({ z: l.b.z, coords: l.coords, lineStyle: { color: l.colour, width: l.width, opacity: 0.9, curveness: 0 } })) },
-        { type: "scatter", coordinateSystem: "geo", symbolSize: 0, z: 4, silent: true,
-          data: lines.map(l => ({ name: `${l.b.short} ${l.v.net >= 0 ? "→" : "←"} ${gw(l.v.net)}`, value: l.b.geo.at(1) })),
-          label: { show: true, formatter: p => p.name, position: "right", distance: 6, color: tk.text, fontSize: 11, fontWeight: 600, fontFamily: "Inter" } }
-      ]
-    });
+    const tip = l => `<b>${l.b.name}</b><br>${l.v.net >= 0 ? "Germany exporting" : "Germany importing"} net <b>${gw(l.v.net)}</b><br>Germany → ${l.b.short}: ${gw(l.v.exp)}<br>${l.b.short} → Germany: ${gw(l.v.imp)}`;
+    const option = (tk, { forExport }) => {
+      const still = forExport || reduced();
+      const edge = tk.muted;
+      return {
+        backgroundColor: "transparent", animation: !still,
+        tooltip: forExport ? undefined : { trigger: "item", backgroundColor: tk.tooltip, borderColor: tk.border, textStyle: { color: tk.text, fontSize: 12 },
+          formatter: p => (p.seriesType === "custom" ? tip(lines.at(p.dataIndex)) : "") },
+        geo: {
+          map: "de-region", roam: !forExport, scaleLimit: { min: 1, max: 5 }, boundingCoords: [[2.5, 59.2], [19.5, 45.6]],
+          top: forExport ? 100 : 10, bottom: forExport ? 60 : 10, silent: true, label: { show: false },
+          itemStyle: { areaColor: cssVar("--map-other"), borderColor: edge, borderWidth: 1 },
+          regions: ["Germany", "Luxembourg"].map(name => ({ name, itemStyle: { areaColor: cssVar("--map-land"), borderColor: tk.text, borderWidth: 1.4 } }))
+        },
+        series: [
+          { type: "custom", coordinateSystem: "geo", z: 3,
+            data: lines.map(l => l.coords.at(0)),
+            renderItem: (params, api) => {
+              const l = lines.at(params.dataIndex);
+              const pts = arrowPoints(api.coord(l.coords.at(0)), api.coord(l.coords.at(1)), l.width);
+              return { type: "polygon", shape: { points: pts },
+                style: { fill: l.colour, opacity: 0.95, shadowBlur: still ? 0 : 14, shadowColor: l.colour, stroke: l.colour, lineWidth: 0.5 } };
+            } },
+          ...(still ? [] : [{ type: "lines", coordinateSystem: "geo", z: 4, silent: true, polyline: false,
+            lineStyle: { width: 0, opacity: 0 },
+            effect: { show: true, constantSpeed: 45, trailLength: 0.45, symbol: "circle", symbolSize: 5, color: "rgba(255,255,255,0.9)" },
+            data: lines.map(l => ({ coords: l.coords })) }]),
+          { type: "scatter", coordinateSystem: "geo", symbolSize: 0, z: 5, silent: true,
+            data: lines.map(l => ({ name: `${l.b.short} ${l.v.net >= 0 ? "→" : "←"} ${gw(l.v.net)}`, value: l.label, label: { position: l.pos } })),
+            label: { show: true, formatter: p => p.name, distance: 10, color: tk.text, fontSize: 11, fontWeight: 600, fontFamily: "Inter",
+              backgroundColor: tk.tooltip, borderColor: tk.border, borderWidth: 1, borderRadius: 4, padding: [3, 6] } }
+        ]
+      };
+    };
     this.mapPanel.setTitle("Net flow on each border, latest hour", `${fmtDateTime(t)} Berlin time · arrow width shows size`);
     this.mapPanel.render({
       series: [], source: FLOW_SRC, legendCaption: null,
