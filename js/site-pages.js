@@ -1,6 +1,6 @@
 // The pages of each market: sidebar label, header accent (after "France
 // Power"), document title, tabs and the code that draws each tab.
-// Germany (v6.1) has Demand, Prices and Generation; Flows and Overview follow.
+// Germany (v6.1) has Demand, Prices, Generation and Flows; Overview follows.
 // An address for a German page that does not exist yet (such as de/overview
 // after a market switch) opens Demand instead.
 // Code note: no asterisks here (chat formatting strips them when pasted).
@@ -13,6 +13,8 @@ const dea = async () => import("./de-analysis.js");
 const dec = async () => import("./de-capture.js");
 const deg = async () => import("./de-generation.js");
 const dex = async () => import("./de-gen-extra.js");
+const def = async () => import("./de-flows.js");
+const dfp = async () => import("./de-flows-prices.js");
 
 const FR_PAGES = {
   overview: {
@@ -152,6 +154,14 @@ const DE_PAGES = {
       explorer: { label: "Explorer", load: async root => (await deg()).deGenExplorer(root) },
       thermal: { label: "Thermal", load: async root => new (await dex()).DeThermal(root) },
       records: { label: "Records", load: async root => new (await dex()).DeGenRecords(root) }
+    }
+  },
+  flows: {
+    label: "Flows", accent: "Flows Intelligence", doc: "Germany Power Flows Intelligence",
+    tabs: {
+      today: { label: "Live map", load: async root => new (await def()).DeFlowsMap(root) },
+      explorer: { label: "Explorer", load: async root => (await def()).deFlowsExplorer(root) },
+      prices: { label: "Flows and prices", load: async root => new (await dfp()).DeFlowsPrices(root) }
     }
   }
 };
