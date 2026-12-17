@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-17T22:48Z",
+ "generated_utc": "2026-12-17T23:06Z",
  "alerts": [
   {
    "id": "es-base-lo-2026-12-18",
    "date": "2026-12-18",
    "level": "since",
-   "title": "Spanish baseload 173.67 €/MWh tomorrow",
+   "title": "Spanish baseload 173.67 €/MWh",
    "detail": "18 Dec 2026: lowest since 25 Nov 2026.",
    "link": "es/prices/explorer"
   },
@@ -120,14 +120,6 @@
    "title": "Spanish demand peak 39.4 GW",
    "detail": "14 Dec 2026: highest since 8 Sep 2026.",
    "link": "es/demand/explorer"
-  },
-  {
-   "id": "es-base-lo-2026-12-13",
-   "date": "2026-12-13",
-   "level": "since",
-   "title": "Spanish baseload 201.41 €/MWh",
-   "detail": "13 Dec 2026: lowest since 26 Nov 2026.",
-   "link": "es/prices/explorer"
   }
  ]
 }
