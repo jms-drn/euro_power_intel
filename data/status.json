@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T19:39Z",
+ "generated_utc": "2026-12-18T20:17Z",
  "series": {
   "realised": {
    "months": [
@@ -174,7 +174,7 @@
     "2026-12"
    ],
    "first_utc": "2012-12-16T23:00Z",
-   "last_utc": "2026-12-18T19:00Z"
+   "last_utc": "2026-12-18T19:30Z"
   },
   "d1": {
    "months": [
@@ -702,15 +702,17 @@
    "last_utc": "2026-12-27T22:30Z"
   }
  },
- "last_live_update_utc": "2026-12-18T19:38Z",
+ "last_live_update_utc": "2026-12-18T20:16Z",
  "last_backfill_utc": "2026-10-26T15:47Z",
  "last_errors": [],
  "power": {
-  "updated_utc": "2026-12-18T19:27Z",
+  "updated_utc": "2026-12-18T20:01Z",
   "errors": []
  },
  "market": {
-  "updated_utc": "2026-12-18T19:28Z",
-  "errors": []
+  "updated_utc": "2026-12-18T20:01Z",
+  "errors": [
+   "flows BE: HTTP 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Acknowledgement_MarketDocument xmlns=\"urn:iec62325.351:tc57wg16:451-1:acknowledgementdocument:7:0\"> <mRID>7b33e322-05f3-4</mRID> <createdDateTime>2026-12-18T20:04:43Z</createdDateTime> <sender_MarketParticipant.mRID codingScheme=\"A01\">10X1001A1001A450</sender_"
+  ]
  }
 }
