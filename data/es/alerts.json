@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T22:47Z",
+ "generated_utc": "2026-12-18T23:06Z",
  "alerts": [
   {
    "id": "es-base-lo-2026-12-19",
    "date": "2026-12-19",
    "level": "since",
-   "title": "Spanish baseload 46.11 €/MWh tomorrow",
+   "title": "Spanish baseload 46.11 €/MWh",
    "detail": "19 Dec 2026: lowest since 19 Nov 2026.",
    "link": "es/prices/explorer"
   },
@@ -120,14 +120,6 @@
    "title": "Segura reservoirs 44.0% full",
    "detail": "MITECO bulletin of 15 Dec 2026: fullest for the time of year since 2014.",
    "link": "es/hydro/map"
-  },
-  {
-   "id": "es-peak-hi-2026-12-14",
-   "date": "2026-12-14",
-   "level": "since",
-   "title": "Spanish demand peak 39.4 GW",
-   "detail": "14 Dec 2026: highest since 8 Sep 2026.",
-   "link": "es/demand/explorer"
   }
  ]
 }
