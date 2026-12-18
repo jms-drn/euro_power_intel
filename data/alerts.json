@@ -1,4 +1,13 @@
 {
- "generated_utc": "2026-12-18T08:01Z",
- "alerts": []
+ "generated_utc": "2026-12-18T08:16Z",
+ "alerts": [
+  {
+   "id": "nuc-new-EDF-05470_EDF_T_00350042",
+   "date": "2026-12-18",
+   "level": "event",
+   "title": "New unplanned outage: Belleville 2",
+   "detail": "1,070 MW off from 2026-12-18 08:00 UTC to 2026-12-18 09:00 UTC.",
+   "link": "nuclear/today"
+  }
+ ]
 }
