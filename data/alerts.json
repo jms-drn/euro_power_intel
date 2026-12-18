@@ -1,6 +1,14 @@
 {
- "generated_utc": "2026-12-18T10:31Z",
+ "generated_utc": "2026-12-18T10:46Z",
  "alerts": [
+  {
+   "id": "nuc-delay-EC-EDF-05470-EDF-T-00090867-39",
+   "date": "2026-12-18",
+   "level": "event",
+   "title": "Return pushed back 7 days: Flamanville 1",
+   "detail": "Now due back 2026-12-31 (was 2026-12-24).",
+   "link": "nuclear/today"
+  },
   {
    "id": "nuc-new-EDF-05470_EDF_T_00350042",
    "date": "2026-12-18",
