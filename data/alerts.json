@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T22:56Z",
+ "generated_utc": "2026-12-20T23:16Z",
  "alerts": [
   {
    "id": "fr_base-high-since-2026-12-21",
@@ -8,30 +8,6 @@
    "title": "Highest French day-ahead baseload since 14 Dec 2026",
    "detail": "\u20ac179.19/MWh on 21 Dec 2026.",
    "link": "prices/explorer?subject=FR&measure=base"
-  },
-  {
-   "id": "low_carbon-high-since-2026-12-19",
-   "date": "2026-12-19",
-   "level": "since",
-   "title": "Highest low-carbon share of generation since 19 Nov 2026",
-   "detail": "97.8% on 19 Dec 2026.",
-   "link": "generation/explorer?subject=lowc&measure=share"
-  },
-  {
-   "id": "wind-high-month-2026-12-19",
-   "date": "2026-12-19",
-   "level": "month",
-   "title": "Highest wind output (daily average) for December",
-   "detail": "18.0 GW on 19 Dec 2026, the highest for any December since 2015.",
-   "link": "generation/explorer?subject=wind"
-  },
-  {
-   "id": "gas-low-month-2026-12-19",
-   "date": "2026-12-19",
-   "level": "month",
-   "title": "Lowest gas-fired output (daily average) for December",
-   "detail": "1.2 GW on 19 Dec 2026, the lowest for any December since 2015.",
-   "link": "generation/explorer?subject=gas"
   }
  ]
 }
