@@ -864,3 +864,13 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 Unit is currently ramping up by steps - next step : 98 MW
 Current ramp-up to 98 MW : 1h -  Threshold at 98 MW: 15h - Ramp-up to 905 MW : 9h 
 The indicated duration could be reassessed according to technical analysis"
+EDF-05470_EDF_T_00349944,5,2026-12-20T01:38Z,17W100P100P0118M,CRUAS 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-18T00:15Z,2026-12-20T17:00Z,2026-12-18T00:15Z/2026-12-20T17:00Z/0/915,"Indisponibilité fortuite
+--------
+Forced unavailability."
+EDF-05470_EDF_T_00350397,3,2026-12-20T01:42Z,17W100P100P0118M,CRUAS 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-20T17:00Z,2026-12-21T18:00Z,2026-12-20T17:00Z/2026-12-21T18:00Z/10/905,"Remontée par paliers en cours - prochain palier : 98 MW
+Montée en cours à 98 MW : en 1h - Palier à 98 MW : 15h  - Montée à 905 MW : 9h 
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+--------
+Unit is currently ramping up by steps - next step : 98 MW
+Current ramp-up to 98 MW : 1h -  Threshold at 98 MW: 15h - Ramp-up to 905 MW : 9h 
+The indicated duration could be reassessed according to technical analysis"
