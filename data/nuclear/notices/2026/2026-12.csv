@@ -947,3 +947,8 @@ EDF-05470_EDF_T_00349658,5,2026-12-20T21:41Z,17W100P100P0108P,CHINON 3,905,PLANN
 EDF-05470_EDF_T_00350055,6,2026-12-20T21:52Z,17W100P100P0108P,CHINON 3,905,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-22T03:00Z,2026-12-22T12:00Z,2026-12-22T03:00Z/2026-12-22T12:00Z/50/855,"Remontée par paliers en cours
 --------
 Unit is currently ramping up by steps"
+EDF-05470_EDF_T_00350627,1,2026-12-20T23:44Z,17W100P100P00982,BUGEY 4,880,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-20T23:42Z,2026-12-21T23:42Z,2026-12-20T23:42Z/2026-12-21T23:42Z/0/880,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
