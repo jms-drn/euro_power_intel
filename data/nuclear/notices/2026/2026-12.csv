@@ -929,3 +929,10 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 Unit is currently ramping up by steps - next step : 905 MW
  Threshold at 138 MW: 2h - Ramp-up to 905 MW : 2h30 
 The indicated duration could be reassessed according to technical analysis"
+EDF-05470_EDF_T_00350397,7,2026-12-20T17:57Z,17W100P100P0118M,CRUAS 3,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-20T15:00Z,2026-12-20T23:30Z,2026-12-20T15:00Z/2026-12-20T23:30Z/138/777,"Remontée par paliers en cours - prochain palier : 905MW
+ Palier à 138 MW : 5h  - Montée à 905 MW : 2h30 
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+--------
+Unit is currently ramping up by steps - next step : 905 MW
+ Threshold at 138 MW: 5h - Ramp-up to 905 MW : 2h30 
+The indicated duration could be reassessed according to technical analysis"
