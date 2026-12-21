@@ -966,3 +966,8 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 Unit is currently ramping up by steps - next step : 905 MW
  Ramp-up to 905 MW : 1:00
 The indicated duration could be reassessed according to technical analysis"
+EDF-05470_EDF_T_00350644,1,2026-12-21T01:08Z,17W100P100P0103Z,CATTENOM 2,1300,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-21T01:04Z,2026-12-22T01:04Z,2026-12-21T01:04Z/2026-12-22T01:04Z/90/1210,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
