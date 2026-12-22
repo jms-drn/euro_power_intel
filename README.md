@@ -1,5 +1,7 @@
 # fr_power_intel
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=french-nuclear-reactors)
+
 **France Power Intelligence**: a web tool for the French power system from RTE and ENTSO-E data — electricity demand, nuclear availability and outages, hydro reservoirs, day-ahead prices, generation by fuel and cross-border flows — each compared with earlier years.
 
 ## The site
