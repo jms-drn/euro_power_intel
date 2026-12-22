@@ -1028,3 +1028,10 @@ Ramp-up to maximal power without load threshold."
 EDF-05470_EDF_T_00351056,1,2026-12-22T16:41Z,17W100P100P0141R,PALUEL 3,1330,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-23T01:30Z,2026-12-23T02:00Z,2026-12-23T01:30Z/2026-12-23T02:00Z/587/743,"Essai programmé.
 --------
 Planned test."
+EC-EDF-05470-EDF-T-00095811,13,2026-12-22T17:10Z,17W100P100P0092E,BLAYAIS 1,910,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-08-28T22:00Z,2027-01-06T22:00Z,2026-08-28T22:00Z/2027-01-06T22:00Z/0/910,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.
+La remontée durera au moins 48h.
+Arrêt susceptible d'être prolongé.
+--------
+After its restart, the plant will gradually return by various load threshold to full power.
+The ramp-up period will take at least 48 hours.
+Stop likely to be extended."
