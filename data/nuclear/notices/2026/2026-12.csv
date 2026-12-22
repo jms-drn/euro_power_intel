@@ -1021,3 +1021,7 @@ Ramp down to 100MW : [2h] – threshold at 100MW : [1h] - ramp down until decoup
 EC-EDF-05470-EDF-T-00099848,8,2026-12-22T13:18Z,17W100P100P0107R,CHINON 2,905,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-07-15T22:00Z,2027-01-08T19:00Z,2026-07-15T22:00Z/2027-01-08T19:00Z/0/905,"After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours.
 -------------------------------------
 Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h."
+EDF-05470_EDF_T_00350627,4,2026-12-22T15:45Z,17W100P100P00982,BUGEY 4,880,UNPLANNED,FAILURE,ACTIVE,2026-12-20T23:42Z,2026-12-24T11:00Z,2026-12-20T23:42Z/2026-12-24T11:00Z/0/880,-
+EDF-05470_EDF_T_00350727,3,2026-12-22T15:47Z,17W100P100P00982,BUGEY 4,880,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-24T11:00Z,2026-12-24T21:00Z,2026-12-24T11:00Z/2026-12-24T21:00Z/878/2,"Remontée à puissance maximale sans palier.
+--------
+Ramp-up to maximal power without load threshold."
