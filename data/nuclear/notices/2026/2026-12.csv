@@ -1040,3 +1040,11 @@ Outage likely to be extended
 -------------------------------------
 Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
 Arrêt susceptible de se prolonger"
+EDF-05470_EDF_T_00349658,7,2026-12-22T20:38Z,17W100P100P0108P,CHINON 3,905,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-16T23:00Z,2026-12-23T02:00Z,2026-12-16T23:00Z/2026-12-23T02:00Z/0/905,-
+EDF-05470_EDF_T_00350055,9,2026-12-22T20:39Z,17W100P100P0108P,CHINON 3,905,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-23T02:00Z,2026-12-23T11:00Z,2026-12-23T02:00Z/2026-12-23T11:00Z/10/895,"Remontée par paliers en cours - prochain palier : 410 MW
+Montée à 410 MW : 2h30  - Palier à 410 MW : 1h30 - Montée à PMD : 5h
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+-
+Unit is currently ramping up by steps - next step : 410 MW
+Ramp-up to 410 MW : 2h30 - Threshold at 410 MW :1h30 - Ramp-up to PMD : 5h
+The indicated duration could be reassessed according to technical analysis."
