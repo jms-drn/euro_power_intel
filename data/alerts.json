@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T21:01Z",
+ "generated_utc": "2026-12-22T21:16Z",
  "alerts": [
   {
    "id": "nuc-delay-EC-EDF-05470-EDF-T-00104261-11",
@@ -15,14 +15,6 @@
    "level": "event",
    "title": "Return pushed back 7 days: Blayais 1",
    "detail": "Now due back 2027-01-06 (was 2026-12-30).",
-   "link": "nuclear/today"
-  },
-  {
-   "id": "nuc-delay-EDF-05470_EDF_T_00327766-4",
-   "date": "2026-12-21",
-   "level": "event",
-   "title": "Return pushed back 9 days: Gravelines 3",
-   "detail": "Now due back 2027-01-03 (was 2026-12-25).",
    "link": "nuclear/today"
   }
  ]
