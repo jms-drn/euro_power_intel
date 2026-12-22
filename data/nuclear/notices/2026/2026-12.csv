@@ -1035,3 +1035,8 @@ Arrêt susceptible d'être prolongé.
 After its restart, the plant will gradually return by various load threshold to full power.
 The ramp-up period will take at least 48 hours.
 Stop likely to be extended."
+EC-EDF-05470-EDF-T-00104261,11,2026-12-22T17:18Z,17W100P100P0104X,CATTENOM 3,1300,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-09-25T21:00Z,2027-02-10T22:00Z,2026-09-25T21:00Z/2027-02-10T22:00Z/0/1300,"After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours.
+Outage likely to be extended
+-------------------------------------
+Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
+Arrêt susceptible de se prolonger"
