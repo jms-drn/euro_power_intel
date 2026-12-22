@@ -102099,7 +102099,7 @@ date,station_id,station,zone,mm
 2026-12-15,17,Soria,Duero,0
 2026-12-15,18,Lleida,Ebro,0.2
 2026-12-15,19,Barcelona (A),Cuencas Internas de Cataluña,0
-2026-12-15,2,San Sebastián - Donostia,Cuencas Internas del País Vasco,25.3
+2026-12-15,2,San Sebastián - Donostia,Cuencas Internas del País Vasco,24.9
 2026-12-15,20,Zamora,Duero,1.2
 2026-12-15,21,Valladolid,Duero,0
 2026-12-15,22,Zaragoza (A),Ebro,0
@@ -102151,5 +102151,70 @@ date,station_id,station,zone,mm
 2026-12-15,76,Madrid Retiro,Tajo,0
 2026-12-15,77,Morón de la Frontera,Cuenca Atlántica Andaluza,0
 2026-12-15,78,Pontevedra,Galicia Costa,0
-2026-12-15,8,Vitoria - Gasteiz (A),Ebro,2.6
+2026-12-15,8,Vitoria - Gasteiz (A),Ebro,2.7
 2026-12-15,9,Pamplona,Ebro,1
+2026-12-22,1,Santander,Cantábrico,71
+2026-12-22,10,Girona (A),Cuencas Internas de Cataluña,17.2
+2026-12-22,11,Vigo (A),Galicia Costa,89.6
+2026-12-22,12,León (A),Duero,26.4
+2026-12-22,13,Burgos (A),Duero,26.6
+2026-12-22,14,Logroño,Ebro,37.4
+2026-12-22,15,Huesca (A),Ebro,24
+2026-12-22,16,Ponferrada,Miño - Sil,33.2
+2026-12-22,17,Soria,Duero,37
+2026-12-22,18,Lleida,Ebro,14
+2026-12-22,19,Barcelona (A),Cuencas Internas de Cataluña,36
+2026-12-22,2,San Sebastián - Donostia,Cuencas Internas del País Vasco,59.7
+2026-12-22,20,Zamora,Duero,12
+2026-12-22,21,Valladolid,Duero,11.3
+2026-12-22,22,Zaragoza (A),Ebro,14.4
+2026-12-22,23,Reus (A),Cuencas Internas de Cataluña,0
+2026-12-22,24,Segovia,Duero,28.4
+2026-12-22,26,Salamanca (A),Duero,20.4
+2026-12-22,27,Molina de Aragón,Tajo,10.6
+2026-12-22,28,Ávila,Duero,15.8
+2026-12-22,29,Navacerrada,Tajo,47.6
+2026-12-22,3,A Coruña,Galicia Costa,54.6
+2026-12-22,30,Tortosa,Ebro,1.6
+2026-12-22,31,Guadalajara,Tajo,9.8
+2026-12-22,32,Teruel,Júcar,6.2
+2026-12-22,33,Madrid (A),Tajo,8.1
+2026-12-22,34,Castellón,Júcar,1.8
+2026-12-22,35,Cuenca,Júcar,18.7
+2026-12-22,37,Toledo,Tajo,9.2
+2026-12-22,38,Valencia,Júcar,3.6
+2026-12-22,39,Cáceres,Tajo,29.4
+2026-12-22,4,Lugo,Miño - Sil,48.6
+2026-12-22,40,Albacete (A),Júcar,5.2
+2026-12-22,42,Ciudad Real,Guadiana,18
+2026-12-22,43,Alicante (A),Júcar,3
+2026-12-22,44,Murcia,Segura,4.2
+2026-12-22,45,Melilla,Melilla,5.8
+2026-12-22,46,Badajoz (A),Guadiana,30.8
+2026-12-22,49,Jaén,Guadalquivir,29
+2026-12-22,5,Bilbao (A) - Bilbo (A),Cuencas Internas del País Vasco,91
+2026-12-22,50,Córdoba (A),Guadalquivir,46.2
+2026-12-22,52,Granada (A),Guadalquivir,16
+2026-12-22,53,Sevilla (A),Guadalquivir,35.7
+2026-12-22,54,Huelva,Cuenca Atlántica Andaluza,50.2
+2026-12-22,55,Jerez de la Frontera (A),Cuenca Atlántica Andaluza,20.5
+2026-12-22,56,Málaga (A),Cuenca Mediterránea Andaluza,5.4
+2026-12-22,58,Almería (A),Cuenca Mediterránea Andaluza,0.8
+2026-12-22,59,Palma de Mallorca,Islas Baleares,9.5
+2026-12-22,6,Oviedo,Cantábrico,63.8
+2026-12-22,60,Mahón (A),Islas Baleares,2.3
+2026-12-22,61,Santa Cruz de Tenerife,Islas Canarias,3.2
+2026-12-22,62,Las Palmas de Gran Canaria (A),Islas Canarias,11.2
+2026-12-22,63,Fuerteventura (A),Islas Canarias,2.9
+2026-12-22,64,Lanzarote (A),Islas Canarias,3
+2026-12-22,65,Ourense,Miño - Sil,31.6
+2026-12-22,7,Santiago de Compostela,Galicia Costa,49.1
+2026-12-22,71,Cádiz Obs.,Cuenca Atlántica Andaluza,19.2
+2026-12-22,72,Ceuta,Ceuta,25.2
+2026-12-22,74,Daroca I,Ebro,14.2
+2026-12-22,75,Gijón,Cantábrico,54.7
+2026-12-22,76,Madrid Retiro,Tajo,10.5
+2026-12-22,77,Morón de la Frontera,Cuenca Atlántica Andaluza,28.9
+2026-12-22,78,Pontevedra,Galicia Costa,86.6
+2026-12-22,8,Vitoria - Gasteiz (A),Ebro,52.1
+2026-12-22,9,Pamplona,Ebro,41.5
