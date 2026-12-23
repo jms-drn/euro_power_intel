@@ -1127,3 +1127,7 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 Unit is currently ramping up by steps - next step : 410MW
 Ramp-up to 410MW : 1h30 - Threshold at 410MW :3h30  - available without restrictions after the threshold 
 The indicated duration could be reassessed according to technical analysis."
+EDF-05470_EDF_T_00350627,5,2026-12-23T18:29Z,17W100P100P00982,BUGEY 4,880,UNPLANNED,FAILURE,ACTIVE,2026-12-20T23:42Z,2026-12-26T08:00Z,2026-12-20T23:42Z/2026-12-26T08:00Z/0/880,-
+EDF-05470_EDF_T_00350727,4,2026-12-23T18:29Z,17W100P100P00982,BUGEY 4,880,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-26T08:00Z,2026-12-26T18:00Z,2026-12-26T08:00Z/2026-12-26T18:00Z/878/2,"Remontée à puissance maximale sans palier.
+--------
+Ramp-up to maximal power without load threshold."
