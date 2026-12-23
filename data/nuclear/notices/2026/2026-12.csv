@@ -1078,3 +1078,8 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 Unit is currently ramping up by steps - next step : 410 MW
 Ramp-up to 410 MW : 2h00 - Threshold at 410 MW :4h30 - Ramp-up to PMD : 3h30
 The indicated duration could be reassessed according to technical analysis."
+EDF-05470_EDF_T_00351156,1,2026-12-23T08:42Z,17W100P100P0146H,ST ALBAN 2,1335,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2027-02-12T20:30Z,2027-02-12T22:00Z,2027-02-12T20:30Z/2027-02-12T22:00Z/100/1235,"Baisse avant arrêt 
+Baisse à 100MW : [1h] – palier à 100MW : [1h] baisse jusqu’à découplage : [30min]
+_______________
+Unit Ramping down before outage 
+Ramp down to 100MW : [1h] – threshold at 100MW : [1h] - ramp down until decoupling : [30min]"
