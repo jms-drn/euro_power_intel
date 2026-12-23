@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T17:16Z",
+ "generated_utc": "2026-12-23T17:46Z",
  "alerts": [
   {
-   "id": "nuc-delay-EC-EDF-05470-EDF-T-00104261-11",
-   "date": "2026-12-22",
+   "id": "nuc-delay-EC-EDF-05470-EDF-T-00095792-12",
+   "date": "2026-12-23",
    "level": "event",
-   "title": "Return pushed back 10 days: Cattenom 3",
-   "detail": "Now due back 2027-02-10 (was 2027-01-31).",
+   "title": "Return pushed back 35 days: Gravelines 5",
+   "detail": "Now due back 2027-03-01 (was 2027-01-25).",
    "link": "nuclear/today"
   }
  ]
