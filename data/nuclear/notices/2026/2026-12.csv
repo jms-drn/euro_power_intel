@@ -1083,3 +1083,7 @@ Baisse à 100MW : [1h] – palier à 100MW : [1h] baisse jusqu’à découplage 
 _______________
 Unit Ramping down before outage 
 Ramp down to 100MW : [1h] – threshold at 100MW : [1h] - ramp down until decoupling : [30min]"
+EC-EDF-05470-EDF-T-00116546,8,2026-12-23T09:16Z,17W100P100P0146H,ST ALBAN 2,1335,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2027-02-12T22:00Z,2027-04-03T21:00Z,2027-02-12T22:00Z/2027-04-03T21:00Z/0/1335,"After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours.
+-------------------------------------
+Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h."
+EDF-05470_EDF_T_00349658,11,2026-12-23T10:13Z,17W100P100P0108P,CHINON 3,905,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-16T23:00Z,2026-12-23T15:00Z,2026-12-16T23:00Z/2026-12-23T15:00Z/0/905,-
