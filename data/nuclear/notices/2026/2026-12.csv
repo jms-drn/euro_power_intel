@@ -1049,3 +1049,10 @@ Unit is currently ramping up by steps - next step : 410 MW
 Ramp-up to 410 MW : 2h30 - Threshold at 410 MW :1h30 - Ramp-up to PMD : 5h
 The indicated duration could be reassessed according to technical analysis."
 EDF-05470_EDF_T_00349658,8,2026-12-22T23:30Z,17W100P100P0108P,CHINON 3,905,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-16T23:00Z,2026-12-23T04:00Z,2026-12-16T23:00Z/2026-12-23T04:00Z/0/905,-
+EDF-05470_EDF_T_00350055,10,2026-12-22T23:32Z,17W100P100P0108P,CHINON 3,905,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-23T04:00Z,2026-12-23T17:30Z,2026-12-23T04:00Z/2026-12-23T17:30Z/10/895,"Remontée par paliers en cours - prochain palier : 410 MW
+Montée à 410 MW : 2h30  - Palier à 410 MW : 7h30 - Montée à PMD : 3h30
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+-
+Unit is currently ramping up by steps - next step : 410 MW
+Ramp-up to 410 MW : 2h30 - Threshold at 410 MW :7h30 - Ramp-up to PMD : 3h30
+The indicated duration could be reassessed according to technical analysis."
