@@ -1,0 +1,141 @@
+Spain source probe, run 2026-12-24 12:03 UTC. Mean MW per month (Dec 2026 to the run).
+REData values assumed MWh per month and divided by the hours in the window.
+REData series seen: biocombustibles, carbon, ciclo combinado, cogeneracion, eolica, fuel + gas, generacion total, hidraulica, nuclear, otras renovables, residuos no renovables, residuos renovables, solar fotovoltaica, solar termica, turbina de vapor
+
+== A  Dashboard (ESIOS) vs REData
+month    pv_repo  pv_redata  ratio   ccgt_repo  ccgt_redata  ratio
+2025-01     2952       3053   0.97        3759         3759   1.00
+2025-02     4573       4717   0.97        3869         3871   1.00
+2025-03     3960       4112   0.96        2653         2658   1.00
+2025-04     5398       5583   0.97        2792         2811   0.99
+2025-05     6367       6548   0.97        3612         3619   1.00
+2025-06     8174       8321   0.98        5540         5529   1.00
+2025-07     8288       8393   0.99        4823         4810   1.00
+2025-08     7721       7783   0.99        4765         4756   1.00
+2025-09     6883       6963   0.99        4388         4377   1.00
+2025-10     5368       5391   1.00        6153         6150   1.00
+2025-11     4277       4288   1.00        4979         4984   1.00
+2025-12     3378       2991   1.13        5793         5783   1.00
+2026-01     3629       3042   1.19        4730         4720   1.00
+2026-02     4671       3759   1.24        3353         3354   1.00
+2026-03     7250       5733   1.26        3678         3748   0.98
+2026-04     8849       6969   1.27        3224         3220   1.00
+2026-05    10244       8312   1.23        3474         3442   1.01
+2026-06    11829       9842   1.20        4516         4491   1.01
+2026-07    12491      10263   1.22        6512         6474   1.01
+2026-08    11950       9749   1.23        6296         6264   1.01
+2026-09    10742       8635   1.24        6148         6105   1.01
+2026-10     7898       6355   1.24        5782         5759   1.00
+2026-11     5169       4128   1.25        5587         5580   1.00
+2026-12     5246       4137   1.27        8935         8768   1.02
+
+== B  ENTSO-E solar (A75, B16) vs REData
+month    entsoe  redata  ratio
+2025-01    3075    3053   1.01
+2025-02    4821    4717   1.02
+2025-03    4204    4112   1.02
+2025-04    5999    5583   1.07
+2025-05    7022    6548   1.07
+2025-06    8822    8321   1.06
+2025-07    9161    8393   1.09
+2025-08    8370    7783   1.08
+2025-09    7429    6963   1.07
+2025-10    5682    5391   1.05
+2025-11    4421    4288   1.03
+2025-12    3007    2991   1.01
+2026-01    2988    3042   0.98
+2026-02    3812    3759   1.01
+2026-03    6252    5733   1.09
+2026-04    7524    6969   1.08
+2026-05    8905    8312   1.07
+2026-06   10588    9842   1.08
+2026-07   11105   10263   1.08
+2026-08   10697    9749   1.10
+2026-09    9496    8635   1.10
+2026-10    6824    6355   1.07
+2026-11    4347    4128   1.05
+2026-12    4536    4137   1.10
+
+== C  ESIOS indicators with solar or self-consumption in the name
+2085 indicators in the catalogue; 73 match. Skipped (prices, forecasts) are listed but not tested.
+Reference REData solar PV: 2025-11 4288 MW, 2026-07 10263 MW
+id     Nov-25 mean  ratio   Jul-26 mean  ratio   units | areas | name
+14            1546   0.36          3330   0.32   Energía | Península 2804 | Generación programada PBF Solar fotovoltaica
+15             133   0.03           279   0.03   Energía | Península 2977 | Generación programada PBF Solar térmica
+49            1346   0.31          2944   0.29   Energía | Península 2803 | Generación programada PVP Solar fotovoltaica
+50              58   0.01           227   0.02   Energía | Península 2977 | Generación programada PVP Solar térmica
+84            1436   0.33          3057   0.30   Energía | Península 2543 | Generación programada P48 Solar fotovoltaica
+85              55   0.01           228   0.02   Energía | Península 2977 | Generación programada P48 Solar térmica
+119           1310   0.31          2970   0.29   Energía | Península 2781 | Generación programada PHF1 Solar fotovoltaica
+120             58   0.01           239   0.02   Energía | Península 2977 | Generación programada PHF1 Solar térmica
+154           1486   0.35          3222   0.31   Energía | Península 2530 | Generación programada PHF2 Solar fotovoltaica
+155             57   0.01           239   0.02   Energía | Península 2977 | Generación programada PHF2 Solar térmica
+189           1541   0.36          3867   0.38   Energía | Península 1488 | Generación programada PHF3 Solar fotovoltaica
+190             80   0.02           334   0.03   Energía | Península 1488 | Generación programada PHF3 Solar térmica
+224            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF4 Solar fotovoltaica
+225            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF4 Solar térmica
+259            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF5 Solar fotovoltaica
+260            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF5 Solar térmica
+294            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF6 Solar fotovoltaica
+295            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF6 Solar térmica
+329            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF7 Solar fotovoltaica
+330            n/a    n/a           n/a    n/a   Energía |  | Generación programada PHF7 Solar térmica
+356            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PBF Corrección solar
+363            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PVP Corrección solar
+370            -35  -0.01           n/a    n/a   Energía |  | Demanda programada P48 Corrección solar
+377            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF1 Corrección solar
+384            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF2 Corrección solar
+391            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF3 Corrección solar
+398            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF4 Corrección solar
+405            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF5 Corrección solar
+412            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF6 Corrección solar
+419            n/a    n/a           n/a    n/a   Energía |  | Demanda programada PHF7 Corrección solar
+434    (not tested) Programa bilateral PBF Solar fotovoltaica
+435    (not tested) Programa bilateral PBF Solar térmica
+542    (not tested) Generación prevista Solar fotovoltaica
+543    (not tested) Generación prevista Solar térmica
+552    (not tested) Generación T.Real solar
+1161   (not tested) Generación medida Solar fotovoltaica
+1162   (not tested) Generación medida Solar térmica
+1294   (not tested) Generación T.Real Solar térmica
+1295   (not tested) Generación T.Real Solar fotovoltaica
+1413   (not tested) Generación programada PHFC Solar fotovoltaica
+1414   (not tested) Generación programada PHFC Solar térmica
+1440   (not tested) Demanda programada PHFC Corrección solar
+1486   (not tested) Potencia instalada de generación solar fotovoltaica
+1487   (not tested) Potencia instalada de generación solar térmica
+1739   (not tested) Precio de la energía excedentaria del autoconsumo para el mecanismo de compensación simplificada (PVPC)
+1748   (not tested) Generación t.real solar fotovoltaica territorios no peninsulares
+1779   (not tested) Previsión diaria D+1 fotovoltaica
+1780   (not tested) Previsión intradiaria H+3 fotovoltaica
+1943   (not tested) Potencia instalada de generación autoconsumo hidráulica
+1944   (not tested) Potencia instalada de generación autoconsumo eólica
+1945   (not tested) Potencia instalada de generación autoconsumo solar fotovoltaica
+1946   (not tested) Potencia instalada de generación autoconsumo cogeneración
+1947   (not tested) Potencia instalada de generación autoconsumo biocombustibles
+1948   (not tested) Potencia instalada de generación autoconsumo residuos renovables
+2017   (not tested) Potencia instalada de generación autoconsumo solar térmica
+2018   (not tested) Potencia instalada de generación autoconsumo residuos no renovables
+2044   (not tested) Generación T.Real solar fotovoltaica nacional
+2045   (not tested) Generación T.Real solar térmica nacional
+2253   (not tested) Serie estadística generación híbrida solar fotovoltaica por sistema eléctrico
+2263   (not tested) Serie estadística generación híbrida solar fotovoltaica por CCAA
+2272   (not tested) Potencia instalada de generación solar fotovoltaica híbridada
+2333   (not tested) Potencia habilitada en aFRR Solar Térmica
+2334   (not tested) Potencia habilitada en aFRR Solar Fotovoltaica
+2355   (not tested) Serie estadística generación híbrida solar térmica por CCAA
+2357   (not tested) Serie estadística generación híbrida solar térmica por sistema eléctrico
+2359   (not tested) Potencia instalada de híbrida solar térmica
+2366   (not tested) Potencia instalada de autoconsumo baterías
+10034  (not tested) Generación prevista Solar
+10205  (not tested) Generación medida solar
+10206  (not tested) Generación T.Real Solar
+10358  (not tested) Previsión diaria D+1 eólica más fotovoltaica
+10359  (not tested) Previsión intradiaria H+3 eólica más fotovoltaica
+10413  (not tested) Potencia instalada de generación autoconsumo total
+
+How to read this:
+- A: ratio near 1.00 means the dashboard matches REE. Solar jumps from Dec 2025; check whether CCGT does too.
+- B: ENTSO-E ratio near 1.00 in both years means it is a clean hourly replacement.
+- C: a ratio near 1.00 in both months is a grid-only solar series. A self-consumption series
+  would show roughly the gap: about 2,200 MW in Jul 2026 and little or nothing in Nov 2025.
