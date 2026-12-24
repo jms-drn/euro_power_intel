@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T22:49Z",
+ "generated_utc": "2026-12-24T23:03Z",
  "alerts": [
   {
    "id": "es-basin-cantabricooriental-lo-2026-12-22",
@@ -80,14 +80,6 @@
    "title": "Tajo reservoirs 51.7% full",
    "detail": "MITECO bulletin of 22 Dec 2026: emptiest for the time of year since 2021.",
    "link": "es/hydro/map"
-  },
-  {
-   "id": "es-base-lo-2026-12-20",
-   "date": "2026-12-20",
-   "level": "since",
-   "title": "Spanish baseload 27.27 €/MWh",
-   "detail": "20 Dec 2026: lowest since 24 May 2026.",
-   "link": "es/prices/explorer"
   }
  ]
 }

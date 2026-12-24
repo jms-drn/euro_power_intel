@@ -1,4 +1,21 @@
 {
- "generated_utc": "2026-12-24T22:46Z",
- "alerts": []
+ "generated_utc": "2026-12-24T23:01Z",
+ "alerts": [
+  {
+   "id": "gas-low-month-2026-12-24",
+   "date": "2026-12-24",
+   "level": "month",
+   "title": "Lowest gas-fired output (daily average) for December",
+   "detail": "1.1 GW on 24 Dec 2026, the lowest for any December since 2015.",
+   "link": "generation/explorer?subject=gas"
+  },
+  {
+   "id": "low_carbon-high-month-2026-12-24",
+   "date": "2026-12-24",
+   "level": "month",
+   "title": "Highest low-carbon share of generation for December",
+   "detail": "98.3% on 24 Dec 2026, the highest for any December since 2015.",
+   "link": "generation/explorer?subject=lowc&measure=share"
+  }
+ ]
 }
