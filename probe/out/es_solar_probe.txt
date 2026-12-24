@@ -1,0 +1,40 @@
+Spain solar PV probe, run 2026-12-24 11:48 UTC
+All figures are mean MW over the month (December 2026 to the time of the run).
+REData values are assumed to be MWh per month; check the ratio column looks sensible.
+
+== 2025
+month    esios_raw  esios_stored  repo  redata  repo/redata  geos and points
+2025-01       2951          2952   2952    3053         0.97  Península 8929
+2025-02       4572          4573   4573    4717         0.97  Península 8065
+2025-03       3960          3960   3960    4112         0.96  Península 8917
+2025-04       5398          5398   5398    5583         0.97  Península 8641
+2025-05       6366          6367   6367    6548         0.97  Península 8929
+2025-06       8173          8174   8174    8321         0.98  Península 8641
+2025-07       8287          8288   8288    8393         0.99  Península 8929
+2025-08       7720          7721   7721    7783         0.99  Península 8929
+2025-09       6882          6883   6883    6963         0.99  Península 8641
+2025-10       5367          5368   5368    5391         1.00  Península 8941
+2025-11       4276          4277   4277    4288         1.00  Península 8641
+2025-12       3377          3378   3378    2991         1.13  Península 8929
+Year so far: esios_raw 5613, esios_stored 5614, repo 5614, redata 5680 MW
+
+== 2026
+month    esios_raw  esios_stored  repo  redata  repo/redata  geos and points
+2026-01       3629          3629   3629    3042         1.19  Península 8929
+2026-02       4670          4671   4671    3759         1.24  Península 8065
+2026-03       7249          7250   7250    5733         1.26  Península 8917
+2026-04       8848          8849   8849    6969         1.27  Península 8641
+2026-05      10243         10244  10244    8312         1.23  Península 8929
+2026-06      11827         11829  11829    9842         1.20  Península 8641
+2026-07      12490         12492  12491   10263         1.22  Península 8929
+2026-08      11948         11950  11950    9749         1.23  Península 8929
+2026-09      10741         10742  10742    8635         1.24  Península 8641
+2026-10       7897          7898   7898    6355         1.24  Península 8941
+2026-11       5168          5169   5169    4128         1.25  Península 8641
+2026-12       5241          5246   5246    4139         1.27  Península 6763
+Year so far: esios_raw 8415, esios_stored 8417, repo 8417, redata 6816 MW
+
+How to read this:
+- repo about equal to esios_raw: the pipeline stores ESIOS faithfully; any gap is ESIOS vs REData.
+- repo above esios_raw: something in our storage or averaging inflates the data.
+- one geo name per month expected (Peninsula). Several names or a change between years matters.
