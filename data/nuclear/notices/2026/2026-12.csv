@@ -1145,3 +1145,13 @@ Les durées indiquées peuvent varier en fonction de l'évolution de paramètres
 Unit is currently ramping up by steps - next step : 410MW
 Threshold at 410MW : 1h45  - available without restrictions after the threshold 
 The indicated duration could be reassessed according to technical analysis."
+EDF-05470_EDF_T_00351314,1,2026-12-24T02:21Z,17W100P100P0145J,ST ALBAN 1,1335,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-24T02:18Z,2026-12-25T02:18Z,2026-12-24T02:18Z/2026-12-25T02:18Z/665/670,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
+EDF-05470_EDF_T_00351314,2,2026-12-24T02:24Z,17W100P100P0145J,ST ALBAN 1,1335,UNPLANNED,COMPLEMENTARY_INFORMATION,INACTIVE,2026-12-24T02:18Z,2026-12-24T02:22Z,2026-12-24T02:18Z/2026-12-24T02:22Z/665/670,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
