@@ -1173,3 +1173,10 @@ EDF-05470_EDF_T_00351376,1,2026-12-24T06:53Z,17W100P100P0122V,DAMPIERRE 3,890,PL
 --------
 Planned test."
 EDF-05470_EDF_T_00351380,1,2026-12-24T07:01Z,17W100P100P0109N,CHINON 4,905,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-26T22:00Z,2026-12-27T00:00Z,2026-12-26T22:00Z/2026-12-27T00:00Z/780/125,-
+EDF-05470_EDF_T_00350055,22,2026-12-24T10:41Z,17W100P100P0108P,CHINON 3,905,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-23T19:00Z,2026-12-24T17:00Z,2026-12-23T19:00Z/2026-12-24T17:00Z/410/495,"Remontée par paliers en cours - prochain palier : 410MW
+Palier à 410MW : 6h30- disponible sans contrainte après le palier 
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+-
+Unit is currently ramping up by steps - next step : 410MW
+Threshold at 410MW : 6:30  - available without restrictions after the threshold 
+The indicated duration could be reassessed according to technical analysis."
