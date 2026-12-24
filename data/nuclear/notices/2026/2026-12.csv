@@ -1190,3 +1190,10 @@ EDF-05470_EDF_T_00351483,2,2026-12-24T13:45Z,17W100P100P0130W,GRAVELINES 1,910,P
 Subject to TSO agreement"
 EDF-05470_EDF_T_00351480,3,2026-12-24T16:09Z,17W100P100P0094A,BLAYAIS 3,910,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-26T23:00Z,2027-01-01T19:00Z,2026-12-26T23:00Z/2027-01-01T19:00Z/0/910,-
 EDF-05470_EDF_T_00351483,3,2026-12-24T16:09Z,17W100P100P0130W,GRAVELINES 1,910,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-28T23:00Z,2026-12-31T11:00Z,2026-12-28T23:00Z/2026-12-31T11:00Z/0/910,-
+EDF-05470_EDF_T_00350055,23,2026-12-24T16:17Z,17W100P100P0108P,CHINON 3,905,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-23T19:00Z,2026-12-24T21:00Z,2026-12-23T19:00Z/2026-12-24T21:00Z/410/495,"Remontée par paliers en cours - prochain palier : 410MW
+Temps restant au palier à 410MW : 4h45 - disponible sans contrainte après le palier
+Les durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques
+-
+Unit is currently ramping up by steps - next step : 410MW
+Time remaining at threshold at 410MW : 4:45 - available without restrictions after the threshold
+The indicated duration could be reassessed according to technical analysis."
