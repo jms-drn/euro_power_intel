@@ -1,13 +1,4 @@
 {
- "generated_utc": "2026-12-24T17:16Z",
- "alerts": [
-  {
-   "id": "nuc-delay-EC-EDF-05470-EDF-T-00095792-12",
-   "date": "2026-12-23",
-   "level": "event",
-   "title": "Return pushed back 35 days: Gravelines 5",
-   "detail": "Now due back 2027-03-01 (was 2027-01-25).",
-   "link": "nuclear/today"
-  }
- ]
+ "generated_utc": "2026-12-24T17:31Z",
+ "alerts": []
 }
