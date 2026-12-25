@@ -1,6 +1,129 @@
 {
- "generated_utc": "2026-12-25T05:49Z",
+ "generated_utc": "2026-12-25T13:01Z",
  "alerts": [
+  {
+   "id": "de-base-lo-2026-12-26",
+   "date": "2026-12-26",
+   "level": "since",
+   "title": "German baseload 81.43 €/MWh tomorrow",
+   "detail": "26 Dec 2026: lowest since 25 Oct 2026.",
+   "link": "de/prices/explorer"
+  },
+  {
+   "id": "de-sp-dod-fr-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−FR base spread narrowed 16.75 €/MWh tomorrow",
+   "detail": "26 Dec 2026: spread +0.64 €/MWh (DE 81.43, FR 80.79), from +17.39 the day before.",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "dod",
+   "move": -16.75
+  },
+  {
+   "id": "de-sp-drift-fr-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−FR spread drifting: 7-day average 5.54 €/MWh above its 30-day average",
+   "detail": "26 Dec 2026: 7-day average +18.21 €/MWh, 30-day +12.67 €/MWh (DE minus FR).",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "drift",
+   "move": 5.54,
+   "prev": 8.41
+  },
+  {
+   "id": "de-sp-dod-at-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−AT base spread widened 12.62 €/MWh tomorrow",
+   "detail": "26 Dec 2026: spread −14.30 €/MWh (DE 81.43, AT 95.73), from −1.68 the day before.",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "dod",
+   "move": -12.62
+  },
+  {
+   "id": "de-sp-drift-at-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−AT spread drifting: 7-day average 25.66 €/MWh above its 30-day average",
+   "detail": "26 Dec 2026: 7-day average −18.01 €/MWh, 30-day −43.67 €/MWh (DE minus AT).",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "drift",
+   "move": 25.66,
+   "prev": 24.84
+  },
+  {
+   "id": "de-sp-drift-cz-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−CZ spread drifting: 7-day average 15.67 €/MWh above its 30-day average",
+   "detail": "26 Dec 2026: 7-day average −7.19 €/MWh, 30-day −22.86 €/MWh (DE minus CZ).",
+   "link": "de/prices/drift",
+   "partner": "CZ",
+   "rule": "drift",
+   "move": 15.67,
+   "prev": 15.48
+  },
+  {
+   "id": "de-sp-dod-pl-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−PL base spread widened 5.90 €/MWh tomorrow",
+   "detail": "26 Dec 2026: spread −6.79 €/MWh (DE 81.43, PL 88.22), from −0.89 the day before.",
+   "link": "de/prices/drift",
+   "partner": "PL",
+   "rule": "dod",
+   "move": -5.9
+  },
+  {
+   "id": "de-sp-drift-pl-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−PL spread drifting: 7-day average 17.20 €/MWh above its 30-day average",
+   "detail": "26 Dec 2026: 7-day average +2.14 €/MWh, 30-day −15.06 €/MWh (DE minus PL).",
+   "link": "de/prices/drift",
+   "partner": "PL",
+   "rule": "drift",
+   "move": 17.2,
+   "prev": 18.85
+  },
+  {
+   "id": "de-sp-dod-dk1-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−DK1 base spread widened 37.68 €/MWh tomorrow",
+   "detail": "26 Dec 2026: spread +38.14 €/MWh (DE 81.43, DK1 43.29), from +0.46 the day before.",
+   "link": "de/prices/drift",
+   "partner": "DK1",
+   "rule": "dod",
+   "move": 37.68
+  },
+  {
+   "id": "de-sp-dod-ch-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−CH base spread widened 24.09 €/MWh tomorrow",
+   "detail": "26 Dec 2026: spread −29.58 €/MWh (DE 81.43, CH 111.01), from −5.49 the day before.",
+   "link": "de/prices/drift",
+   "partner": "CH",
+   "rule": "dod",
+   "move": -24.09
+  },
+  {
+   "id": "de-sp-drift-ch-2026-12-26",
+   "date": "2026-12-26",
+   "level": "event",
+   "title": "DE−CH spread drifting: 7-day average 6.18 €/MWh below its 30-day average",
+   "detail": "26 Dec 2026: 7-day average −22.90 €/MWh, 30-day −16.72 €/MWh (DE minus CH).",
+   "link": "de/prices/drift",
+   "partner": "CH",
+   "rule": "drift",
+   "move": -6.18,
+   "prev": -6.48
+  },
   {
    "id": "de-sp-dod-fr-2026-12-25",
    "date": "2026-12-25",
