@@ -1,6 +1,14 @@
 {
- "generated_utc": "2026-12-26T11:50Z",
+ "generated_utc": "2026-12-26T12:05Z",
  "alerts": [
+  {
+   "id": "es-base-lo-2026-12-27",
+   "date": "2026-12-27",
+   "level": "since",
+   "title": "Spanish baseload 55.51 €/MWh tomorrow",
+   "detail": "27 Dec 2026: lowest since 20 Dec 2026.",
+   "link": "es/prices/explorer"
+  },
   {
    "id": "es-basin-cantabricooriental-lo-2026-12-22",
    "date": "2026-12-22",
