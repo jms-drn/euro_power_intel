@@ -1247,3 +1247,7 @@ Une nouvelle version sera publiée en fonction des diagnostics et des analyses q
 --------
 The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
 A new version will be published according to diagnostic and technical instruction."
+EDF-05470_EDF_T_00351883,2,2026-12-26T17:32Z,17W100P100P00982,BUGEY 4,880,UNPLANNED,FAILURE,ACTIVE,2026-12-26T17:04Z,2026-12-27T17:30Z,2026-12-26T17:04Z/2026-12-27T17:30Z/130/750,-
+EDF-05470_EDF_T_00350727,9,2026-12-26T17:33Z,17W100P100P00982,BUGEY 4,880,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-26T15:00Z,2026-12-27T01:30Z,2026-12-26T15:00Z/2026-12-27T01:30Z/878/2,"Remontée à puissance maximale sans palier.
+--------
+Ramp-up to maximal power without load threshold."
