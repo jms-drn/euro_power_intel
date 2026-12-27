@@ -1273,3 +1273,9 @@ Planned test. The unit will return to full load in 1hours and 15 minutes."
 EDF-05470_EDF_T_00351926,4,2026-12-27T08:59Z,17W100P100P0147F,ST LAURENT 1,915,UNPLANNED,FAILURE,INACTIVE,2026-12-27T04:30Z,2026-12-27T08:56Z,2026-12-27T04:30Z/2026-12-27T08:56Z/210/705,-
 EDF-05470_EDF_T_00352078,1,2026-12-27T13:37Z,17W100P100P0115S,CRUAS 1,915,UNPLANNED,FAILURE,ACTIVE,2026-12-27T13:35Z,2026-12-27T16:00Z,2026-12-27T13:35Z/2026-12-27T16:00Z/276/639,-
 EDF-05470_EDF_T_00351768,2,2026-12-27T15:09Z,17W100P100P0147F,ST LAURENT 1,915,PLANNED,FORESEEN_MAINTENANCE,INACTIVE,2026-12-27T14:00Z,2026-12-27T15:07Z,2026-12-27T14:00Z/2026-12-27T15:07Z/800/115,-
+EC-EDF-05470-EDF-T-00090867,40,2026-12-27T19:31Z,17W100P100P0126N,FLAMANVILLE 1,1330,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-09-17T15:00Z,2027-01-11T22:00Z,2026-09-17T15:00Z/2027-01-11T22:00Z/0/1330,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
+-------------------------------------
+After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours."
+EC-EDF-05470-EDF-T-00090867,41,2026-12-27T19:38Z,17W100P100P0126N,FLAMANVILLE 1,1330,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-09-17T15:00Z,2027-01-09T22:00Z,2026-09-17T15:00Z/2027-01-09T22:00Z/0/1330,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
+-------------------------------------
+After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours."

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T19:31Z",
+ "generated_utc": "2026-12-27T19:46Z",
  "alerts": [
   {
    "id": "fr_min-low-since-2026-12-28",
@@ -8,6 +8,14 @@
    "title": "Lowest single French day-ahead price since 22 Nov 2026",
    "detail": "\u20ac4.30/MWh on 28 Dec 2026.",
    "link": "prices/explorer?subject=FR&measure=min"
+  },
+  {
+   "id": "nuc-delay-EC-EDF-05470-EDF-T-00090867-40",
+   "date": "2026-12-27",
+   "level": "event",
+   "title": "Return pushed back 11 days: Flamanville 1",
+   "detail": "Now due back 2027-01-11 (was 2026-12-31).",
+   "link": "nuclear/today"
   },
   {
    "id": "gas-low-month-2026-12-26",
