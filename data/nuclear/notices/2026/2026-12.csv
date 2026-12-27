@@ -1279,3 +1279,8 @@ After its restart, the plant will gradually return by various load thresholds to
 EC-EDF-05470-EDF-T-00090867,41,2026-12-27T19:38Z,17W100P100P0126N,FLAMANVILLE 1,1330,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-09-17T15:00Z,2027-01-09T22:00Z,2026-09-17T15:00Z/2027-01-09T22:00Z/0/1330,"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.
 -------------------------------------
 After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours."
+EDF-05470_EDF_T_00352109,1,2026-12-27T22:15Z,17W100P100P0130W,GRAVELINES 1,910,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-28T21:50Z,2026-12-28T23:00Z,2026-12-28T21:50Z/2026-12-28T23:00Z/100/810,"Baisse avant arrêt
+Baisse à 100 MW : 50min - palier à 100 MW : 1h - baisse jusqu'à découplage
+--------
+Unit Ramping down before outage
+Ramp down to 100 MW : 50min - threshold at 100 MW : 1h - ramp down until decoupling."
