@@ -1,6 +1,129 @@
 {
- "generated_utc": "2026-12-27T13:21Z",
+ "generated_utc": "2026-12-27T14:59Z",
  "alerts": [
+  {
+   "id": "de-base-lo-2026-12-28",
+   "date": "2026-12-28",
+   "level": "since",
+   "title": "German baseload 32.85 €/MWh tomorrow",
+   "detail": "28 Dec 2026: lowest since 25 Oct 2026.",
+   "link": "de/prices/explorer"
+  },
+  {
+   "id": "de-sp-dod-fr-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−FR base spread widened 10.00 €/MWh tomorrow",
+   "detail": "28 Dec 2026: spread −19.62 €/MWh (DE 32.85, FR 52.48), from −9.62 the day before.",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "dod",
+   "move": -10.0
+  },
+  {
+   "id": "de-sp-drift-fr-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−FR spread drifting: 7-day average 13.18 €/MWh below its 30-day average",
+   "detail": "28 Dec 2026: 7-day average −1.28 €/MWh, 30-day +11.90 €/MWh (DE minus FR).",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "drift",
+   "move": -13.18,
+   "prev": -8.06
+  },
+  {
+   "id": "de-sp-drift-nl-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−NL spread drifting: 7-day average 12.09 €/MWh below its 30-day average",
+   "detail": "28 Dec 2026: 7-day average −8.83 €/MWh, 30-day +3.26 €/MWh (DE minus NL).",
+   "link": "de/prices/drift",
+   "partner": "NL",
+   "rule": "drift",
+   "move": -12.09,
+   "prev": -8.64
+  },
+  {
+   "id": "de-sp-dod-at-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−AT base spread widened 40.47 €/MWh tomorrow",
+   "detail": "28 Dec 2026: spread −67.02 €/MWh (DE 32.85, AT 99.87), from −26.55 the day before.",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "dod",
+   "move": -40.47
+  },
+  {
+   "id": "de-sp-drift-at-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−AT spread drifting: 7-day average 15.85 €/MWh above its 30-day average",
+   "detail": "28 Dec 2026: 7-day average −30.04 €/MWh, 30-day −45.89 €/MWh (DE minus AT).",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "drift",
+   "move": 15.85,
+   "prev": 23.89
+  },
+  {
+   "id": "de-sp-dod-cz-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−CZ base spread widened 25.40 €/MWh tomorrow",
+   "detail": "28 Dec 2026: spread −53.95 €/MWh (DE 32.85, CZ 86.80), from −28.55 the day before.",
+   "link": "de/prices/drift",
+   "partner": "CZ",
+   "rule": "dod",
+   "move": -25.4
+  },
+  {
+   "id": "de-sp-drift-cz-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−CZ spread drifting: 7-day average 6.98 €/MWh above its 30-day average",
+   "detail": "28 Dec 2026: 7-day average −18.16 €/MWh, 30-day −25.14 €/MWh (DE minus CZ).",
+   "link": "de/prices/drift",
+   "partner": "CZ",
+   "rule": "drift",
+   "move": 6.98,
+   "prev": 13.18
+  },
+  {
+   "id": "de-sp-dod-pl-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−PL base spread widened 30.17 €/MWh tomorrow",
+   "detail": "28 Dec 2026: spread −50.76 €/MWh (DE 32.85, PL 83.62), from −20.59 the day before.",
+   "link": "de/prices/drift",
+   "partner": "PL",
+   "rule": "dod",
+   "move": -30.17
+  },
+  {
+   "id": "de-sp-dod-ch-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−CH base spread widened 37.62 €/MWh tomorrow",
+   "detail": "28 Dec 2026: spread −65.12 €/MWh (DE 32.85, CH 97.98), from −27.50 the day before.",
+   "link": "de/prices/drift",
+   "partner": "CH",
+   "rule": "dod",
+   "move": -37.62
+  },
+  {
+   "id": "de-sp-drift-ch-2026-12-28",
+   "date": "2026-12-28",
+   "level": "event",
+   "title": "DE−CH spread drifting: 7-day average 15.79 €/MWh below its 30-day average",
+   "detail": "28 Dec 2026: 7-day average −34.35 €/MWh, 30-day −18.56 €/MWh (DE minus CH).",
+   "link": "de/prices/drift",
+   "partner": "CH",
+   "rule": "drift",
+   "move": -15.79,
+   "prev": -8.73
+  },
   {
    "id": "de-base-lo-2026-12-27",
    "date": "2026-12-27",
