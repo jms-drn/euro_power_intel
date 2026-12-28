@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T19:31Z",
+ "generated_utc": "2026-12-28T19:46Z",
  "alerts": [
   {
    "id": "nuclear_out-low-since-2026-12-27",
@@ -8,14 +8,6 @@
    "title": "Lowest nuclear output (daily average) since 25 Nov 2026",
    "detail": "44.6 GW on 27 Dec 2026.",
    "link": "generation/explorer?subject=nuclear"
-  },
-  {
-   "id": "nuc-delay-EC-EDF-05470-EDF-T-00090867-40",
-   "date": "2026-12-27",
-   "level": "event",
-   "title": "Return pushed back 11 days: Flamanville 1",
-   "detail": "Now due back 2027-01-11 (was 2026-12-31).",
-   "link": "nuclear/today"
   }
  ]
 }
