@@ -1,13 +1,4 @@
 {
- "generated_utc": "2026-12-28T22:46Z",
- "alerts": [
-  {
-   "id": "nuclear_out-low-since-2026-12-27",
-   "date": "2026-12-27",
-   "level": "since",
-   "title": "Lowest nuclear output (daily average) since 25 Nov 2026",
-   "detail": "44.6 GW on 27 Dec 2026.",
-   "link": "generation/explorer?subject=nuclear"
-  }
- ]
+ "generated_utc": "2026-12-28T23:01Z",
+ "alerts": []
 }
