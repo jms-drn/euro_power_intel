@@ -1,6 +1,14 @@
 {
- "generated_utc": "2026-12-29T11:50Z",
+ "generated_utc": "2026-12-29T12:05Z",
  "alerts": [
+  {
+   "id": "es-base-hi-2026-12-30",
+   "date": "2026-12-30",
+   "level": "since",
+   "title": "Spanish baseload 161.58 €/MWh tomorrow",
+   "detail": "30 Dec 2026: highest since 18 Dec 2026.",
+   "link": "es/prices/explorer"
+  },
   {
    "id": "es-base-lo-2026-12-27",
    "date": "2026-12-27",
