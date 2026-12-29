@@ -1,4 +1,13 @@
 {
- "generated_utc": "2026-12-29T15:31Z",
- "alerts": []
+ "generated_utc": "2026-12-29T15:46Z",
+ "alerts": [
+  {
+   "id": "nuc-new-EDF-05470_EDF_T_00352517",
+   "date": "2026-12-29",
+   "level": "event",
+   "title": "New unplanned outage: Cattenom 2",
+   "detail": "1,300 MW off from 2026-12-29 15:39 UTC to 2026-12-30 15:39 UTC.",
+   "link": "nuclear/today"
+  }
+ ]
 }

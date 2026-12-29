@@ -1313,3 +1313,8 @@ Le niveau de puissance pourra être réinterrogé si les conditions économiques
 Test at stable power.
 The power level will be reassessed depending on economic conditions."
 EDF-05470_EDF_T_00347963,4,2026-12-29T14:42Z,17W100P100P0138G,NOGENT 2,1310,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-28T23:00Z,2026-12-29T15:15Z,2026-12-28T23:00Z/2026-12-29T15:15Z/530/780,-
+EDF-05470_EDF_T_00352517,1,2026-12-29T15:41Z,17W100P100P0103Z,CATTENOM 2,1300,UNPLANNED,FAILURE,ACTIVE,2026-12-29T15:39Z,2026-12-30T15:39Z,2026-12-29T15:39Z/2026-12-30T15:39Z/0/1300,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+--------
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
