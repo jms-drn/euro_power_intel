@@ -1351,3 +1351,9 @@ Une nouvelle version sera publiée en fonction des diagnostics et des analyses q
 ----------------------------
 The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
 A new version will be published according to diagnostic and technical instruction."
+EDF-05470_EDF_T_00352699,2,2026-12-30T08:50Z,17W100P100P0128J,GOLFECH 1,1310,UNPLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2026-12-30T08:34Z,2026-12-31T08:35Z,2026-12-30T08:34Z/2026-12-31T08:35Z/0/1310,"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.
+Une nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.
+Baisse en 2h à 10 MW/minutes
+--
+The duration of the unavailability is a pre-defined 24 hours period, assessed on the basis of the nuclear fleet feedback
+A new version will be published according to diagnostic and technical instruction."
