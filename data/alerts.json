@@ -1,6 +1,14 @@
 {
- "generated_utc": "2026-12-30T08:31Z",
+ "generated_utc": "2026-12-30T08:46Z",
  "alerts": [
+  {
+   "id": "nuc-new-EDF-05470_EDF_T_00352699",
+   "date": "2026-12-30",
+   "level": "event",
+   "title": "New unplanned outage: Golfech 1",
+   "detail": "1,310 MW off from 2026-12-30 08:34 UTC to 2026-12-31 08:35 UTC.",
+   "link": "nuclear/today"
+  },
   {
    "id": "nuc-new-EDF-05470_EDF_T_00352557",
    "date": "2026-12-30",
