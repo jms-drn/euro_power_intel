@@ -1,6 +1,132 @@
 {
- "generated_utc": "2026-12-30T10:23Z",
+ "generated_utc": "2026-12-30T17:55Z",
  "alerts": [
+  {
+   "id": "de-sp-dod-fr-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−FR base spread widened 19.72 €/MWh tomorrow",
+   "detail": "31 Dec 2026: spread +11.20 €/MWh (DE 84.40, FR 73.20), from −8.52 the day before.",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "dod",
+   "move": 19.72
+  },
+  {
+   "id": "de-sp-drift-fr-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−FR spread drifting: 7-day average 15.73 €/MWh below its 30-day average",
+   "detail": "31 Dec 2026: 7-day average −3.86 €/MWh, 30-day +11.87 €/MWh (DE minus FR).",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "drift",
+   "move": -15.73,
+   "prev": -17.61
+  },
+  {
+   "id": "de-sp-dod-nl-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−NL base spread narrowed 8.85 €/MWh tomorrow",
+   "detail": "31 Dec 2026: spread −4.66 €/MWh (DE 84.40, NL 89.06), from −13.51 the day before.",
+   "link": "de/prices/drift",
+   "partner": "NL",
+   "rule": "dod",
+   "move": 8.85
+  },
+  {
+   "id": "de-sp-drift-nl-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−NL spread drifting: 7-day average 14.53 €/MWh below its 30-day average",
+   "detail": "31 Dec 2026: 7-day average −14.78 €/MWh, 30-day −0.25 €/MWh (DE minus NL).",
+   "link": "de/prices/drift",
+   "partner": "NL",
+   "rule": "drift",
+   "move": -14.53,
+   "prev": -16.24
+  },
+  {
+   "id": "de-sp-dod-at-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−AT base spread narrowed 24.55 €/MWh tomorrow",
+   "detail": "31 Dec 2026: spread −7.66 €/MWh (DE 84.40, AT 92.06), from −32.21 the day before.",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "dod",
+   "move": 24.55
+  },
+  {
+   "id": "de-sp-drift-at-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−AT spread drifting: 7-day average 21.08 €/MWh above its 30-day average",
+   "detail": "31 Dec 2026: 7-day average −25.45 €/MWh, 30-day −46.53 €/MWh (DE minus AT).",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "drift",
+   "move": 21.08,
+   "prev": 12.83
+  },
+  {
+   "id": "de-sp-dod-cz-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−CZ base spread narrowed 11.22 €/MWh tomorrow",
+   "detail": "31 Dec 2026: spread −4.79 €/MWh (DE 84.40, CZ 89.19), from −16.01 the day before.",
+   "link": "de/prices/drift",
+   "partner": "CZ",
+   "rule": "dod",
+   "move": 11.22
+  },
+  {
+   "id": "de-sp-drift-cz-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−CZ spread drifting: 7-day average 5.46 €/MWh above its 30-day average",
+   "detail": "31 Dec 2026: 7-day average −19.61 €/MWh, 30-day −25.07 €/MWh (DE minus CZ).",
+   "link": "de/prices/drift",
+   "partner": "CZ",
+   "rule": "drift",
+   "move": 5.46,
+   "prev": 3.25
+  },
+  {
+   "id": "de-sp-dod-pl-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−PL base spread narrowed 9.16 €/MWh tomorrow",
+   "detail": "31 Dec 2026: spread −13.24 €/MWh (DE 84.40, PL 97.64), from −22.40 the day before.",
+   "link": "de/prices/drift",
+   "partner": "PL",
+   "rule": "dod",
+   "move": 9.16
+  },
+  {
+   "id": "de-sp-dod-ch-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−CH base spread narrowed 16.56 €/MWh tomorrow",
+   "detail": "31 Dec 2026: spread −13.79 €/MWh (DE 84.40, CH 98.19), from −30.35 the day before.",
+   "link": "de/prices/drift",
+   "partner": "CH",
+   "rule": "dod",
+   "move": 16.56
+  },
+  {
+   "id": "de-sp-drift-ch-2026-12-31",
+   "date": "2026-12-31",
+   "level": "event",
+   "title": "DE−CH spread drifting: 7-day average 12.50 €/MWh below its 30-day average",
+   "detail": "31 Dec 2026: 7-day average −32.07 €/MWh, 30-day −19.57 €/MWh (DE minus CH).",
+   "link": "de/prices/drift",
+   "partner": "CH",
+   "rule": "drift",
+   "move": -12.5,
+   "prev": -20.23
+  },
   {
    "id": "de-sp-dod-fr-2026-12-30",
    "date": "2026-12-30",
