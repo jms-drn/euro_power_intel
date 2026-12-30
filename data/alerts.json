@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T22:46Z",
+ "generated_utc": "2026-12-30T23:01Z",
  "alerts": [
   {
    "id": "nuc-new-EDF-05470_EDF_T_00352699",
@@ -16,14 +16,6 @@
    "title": "New unplanned outage: Paluel 4",
    "detail": "1,074 MW off from 2026-12-30 01:00 UTC to 2026-12-31 01:00 UTC.",
    "link": "nuclear/today"
-  },
-  {
-   "id": "gas-low-month-2026-12-29",
-   "date": "2026-12-29",
-   "level": "month",
-   "title": "Lowest gas-fired output (daily average) for December",
-   "detail": "1.1 GW on 29 Dec 2026, the lowest for any December since 2015.",
-   "link": "generation/explorer?subject=gas"
   }
  ]
 }
