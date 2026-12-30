@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T15:16Z",
+ "generated_utc": "2026-12-30T15:46Z",
  "alerts": [
   {
    "id": "nuc-new-EDF-05470_EDF_T_00352699",
@@ -15,14 +15,6 @@
    "level": "event",
    "title": "New unplanned outage: Paluel 4",
    "detail": "1,074 MW off from 2026-12-30 01:00 UTC to 2026-12-31 01:00 UTC.",
-   "link": "nuclear/today"
-  },
-  {
-   "id": "nuc-new-EDF-05470_EDF_T_00352517",
-   "date": "2026-12-29",
-   "level": "event",
-   "title": "New unplanned outage: Cattenom 2",
-   "detail": "1,300 MW off from 2026-12-29 15:39 UTC to 2026-12-30 15:39 UTC.",
    "link": "nuclear/today"
   },
   {
