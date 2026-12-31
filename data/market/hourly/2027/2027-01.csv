@@ -1,5 +1,5 @@
 start_utc,price,demand,residual,nuclear,nuc_avail,nuc_unused,wind,solar,gas,hydro,coal,oil,bio,net_exports
-2026-12-31T23:00Z,40.55,,,,,,,,,,,,,
+2026-12-31T23:00Z,40.55,,,,49135,,,,,,,,,
 2027-01-01T00:00Z,38.46,,,,,,,,,,,,,
 2027-01-01T01:00Z,34.83,,,,,,,,,,,,,
 2027-01-01T02:00Z,28.83,,,,,,,,,,,,,

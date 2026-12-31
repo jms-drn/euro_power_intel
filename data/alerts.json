@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T22:46Z",
+ "generated_utc": "2026-12-31T23:01Z",
  "alerts": [
   {
    "id": "fr_base-low-since-2027-01-01",
@@ -16,6 +16,14 @@
    "title": "Return pushed back 7 days: Gravelines 3",
    "detail": "Now due back 2027-01-10 (was 2027-01-03).",
    "link": "nuclear/today"
+  },
+  {
+   "id": "low_carbon-high-month-2026-12-31",
+   "date": "2026-12-31",
+   "level": "month",
+   "title": "Highest low-carbon share of generation for December",
+   "detail": "98.3% on 31 Dec 2026, the highest for any December since 2015.",
+   "link": "generation/explorer?subject=lowc&measure=share"
   }
  ]
 }
