@@ -1405,3 +1405,6 @@ EDF-05470_EDF_T_00352538,3,2026-12-31T13:32Z,17W100P100P0112Y,CHOOZ 2,1500,PLANN
 --------
 Ramp-up to maximal power without load threshold."
 EDF-05470_EDF_T_00351480,6,2026-12-31T13:49Z,17W100P100P0094A,BLAYAIS 3,910,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2026-12-27T00:00Z,2027-01-02T19:00Z,2026-12-27T00:00Z/2027-01-02T19:00Z/0/910,-
+EDF-05470_EDF_T_00352985,1,2026-12-31T16:09Z,17W100P100P0148D,ST LAURENT 2,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2027-01-05T07:30Z,2027-01-05T14:00Z,2027-01-05T07:30Z/2027-01-05T14:00Z/269/646,"Baisse à 269 MW : 30min – palier à 269 MW : 3h – remontée à 403 MW : 30min – palier à 403 MW : 3h - remontée à pleine puissance : 30min
+-------------------------------------------------------------------
+Ramp down to 269 MW : 30 min – threshold at 269 MW : 3h – ramp up to 403 MW : 30min – threshold at 403 MW : 3h - ramp up to full power : 30min"
