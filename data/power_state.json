@@ -1,9 +1,9 @@
 {
  "flows_fetched_utc": "2027-01-01T13:16Z",
- "mix_fetched_utc": "2027-01-01T13:16Z",
- "notices_fetched_to_utc": "2027-01-01T13:15Z",
+ "mix_fetched_utc": "2027-01-01T13:46Z",
+ "notices_fetched_to_utc": "2027-01-01T13:45Z",
  "output_fetched_utc": "2027-01-01T13:15Z",
- "prices_fetched_utc": "2027-01-01T12:46Z",
+ "prices_fetched_utc": "2027-01-01T13:46Z",
  "reserves_fetched_utc": "2027-01-01T03:00Z",
  "units_fetched_utc": "2027-01-01T13:15Z"
 }
