@@ -6,3 +6,9 @@ Ramp-up to maximal power without load threshold"
 EDF-05470_EDF_T_00346579,6,2027-01-01T08:09Z,17W100P100P0116Q,CRUAS 2,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2027-01-02T21:30Z,2027-01-03T02:30Z,2027-01-02T21:30Z/2027-01-03T02:30Z/915/0,"Remontée à puissance maximale sans palier
 --------------------------------
 Ramp-up to maximal power without load threshold"
+EDF-05470_EDF_T_00353141,1,2027-01-01T08:57Z,17W100P100P0147F,ST LAURENT 1,915,PLANNED,COMPLEMENTARY_INFORMATION,ACTIVE,2027-01-03T14:00Z,2027-01-03T16:00Z,2027-01-03T14:00Z/2027-01-03T16:00Z/800/115,"Essai à puissance stable.
+Le niveau de puissance pourra être réinterrogé si les conditions économiques le justifient.
+--------
+Test at stable power.
+The power level will be reassessed depending on economic conditions."
+EDF-05470_EDF_T_00353142,1,2027-01-01T08:58Z,17W100P100P0147F,ST LAURENT 1,915,PLANNED,FORESEEN_MAINTENANCE,ACTIVE,2027-01-03T14:00Z,2027-01-03T16:00Z,2027-01-03T14:00Z/2027-01-03T16:00Z/800/115,-
