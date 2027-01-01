@@ -1,11 +1,11 @@
 {
- "generated_utc": "2027-01-01T22:49Z",
+ "generated_utc": "2027-01-01T23:02Z",
  "alerts": [
   {
    "id": "es-base-lo-2027-01-02",
    "date": "2027-01-02",
    "level": "since",
-   "title": "Spanish baseload 24.22 €/MWh tomorrow",
+   "title": "Spanish baseload 24.22 €/MWh",
    "detail": "2 Jan 2027: lowest since 10 May 2026.",
    "link": "es/prices/explorer"
   },

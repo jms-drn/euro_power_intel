@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T22:46Z",
+ "generated_utc": "2027-01-01T23:01Z",
  "alerts": [
   {
    "id": "fr_base-high-since-2027-01-02",
@@ -10,11 +10,27 @@
    "link": "prices/explorer?subject=FR&measure=base"
   },
   {
-   "id": "low_carbon-high-month-2026-12-31",
-   "date": "2026-12-31",
+   "id": "nuclear_out-low-since-2027-01-01",
+   "date": "2027-01-01",
+   "level": "since",
+   "title": "Lowest nuclear output (daily average) since 24 Nov 2026",
+   "detail": "44.4 GW on 1 Jan 2027.",
+   "link": "generation/explorer?subject=nuclear"
+  },
+  {
+   "id": "gas-low-month-2027-01-01",
+   "date": "2027-01-01",
    "level": "month",
-   "title": "Highest low-carbon share of generation for December",
-   "detail": "98.3% on 31 Dec 2026, the highest for any December since 2015.",
+   "title": "Lowest gas-fired output (daily average) for January",
+   "detail": "1.2 GW on 1 Jan 2027, the lowest for any January since 2015.",
+   "link": "generation/explorer?subject=gas"
+  },
+  {
+   "id": "low_carbon-high-month-2027-01-01",
+   "date": "2027-01-01",
+   "level": "month",
+   "title": "Highest low-carbon share of generation for January",
+   "detail": "98.2% on 1 Jan 2027, the highest for any January since 2015.",
    "link": "generation/explorer?subject=lowc&measure=share"
   }
  ]
