@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-01T12:16Z",
+ "generated_utc": "2027-01-01T12:46Z",
  "alerts": [
   {
-   "id": "fr_base-low-since-2027-01-01",
-   "date": "2027-01-01",
+   "id": "fr_base-high-since-2027-01-02",
+   "date": "2027-01-02",
    "level": "since",
-   "title": "Lowest French day-ahead baseload since 25 Oct 2026",
-   "detail": "\u20ac43.07/MWh on 1 Jan 2027.",
+   "title": "Highest French day-ahead baseload since 23 Dec 2026",
+   "detail": "\u20ac121.19/MWh on 2 Jan 2027.",
    "link": "prices/explorer?subject=FR&measure=base"
   },
   {
