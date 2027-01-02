@@ -1,6 +1,96 @@
 {
- "generated_utc": "2027-01-02T11:51Z",
+ "generated_utc": "2027-01-02T12:56Z",
  "alerts": [
+  {
+   "id": "de-base-hi-2027-01-03",
+   "date": "2027-01-03",
+   "level": "since",
+   "title": "German baseload 155.70 €/MWh tomorrow",
+   "detail": "3 Jan 2027: highest since 22 Dec 2026.",
+   "link": "de/prices/explorer"
+  },
+  {
+   "id": "de-sp-drift-fr-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−FR spread drifting: 7-day average 7.45 €/MWh below its 30-day average",
+   "detail": "3 Jan 2027: 7-day average −4.88 €/MWh, 30-day +2.57 €/MWh (DE minus FR).",
+   "link": "de/prices/drift",
+   "partner": "FR",
+   "rule": "drift",
+   "move": -7.45,
+   "prev": -12.13
+  },
+  {
+   "id": "de-sp-drift-nl-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−NL spread drifting: 7-day average 12.81 €/MWh below its 30-day average",
+   "detail": "3 Jan 2027: 7-day average −15.78 €/MWh, 30-day −2.97 €/MWh (DE minus NL).",
+   "link": "de/prices/drift",
+   "partner": "NL",
+   "rule": "drift",
+   "move": -12.81,
+   "prev": -16.91
+  },
+  {
+   "id": "de-sp-drift-at-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−AT spread drifting: 7-day average 24.81 €/MWh above its 30-day average",
+   "detail": "3 Jan 2027: 7-day average −20.80 €/MWh, 30-day −45.61 €/MWh (DE minus AT).",
+   "link": "de/prices/drift",
+   "partner": "AT",
+   "rule": "drift",
+   "move": 24.81,
+   "prev": 20.82
+  },
+  {
+   "id": "de-sp-drift-cz-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−CZ spread drifting: 7-day average 8.76 €/MWh above its 30-day average",
+   "detail": "3 Jan 2027: 7-day average −15.43 €/MWh, 30-day −24.19 €/MWh (DE minus CZ).",
+   "link": "de/prices/drift",
+   "partner": "CZ",
+   "rule": "drift",
+   "move": 8.76,
+   "prev": 4.51
+  },
+  {
+   "id": "de-sp-dod-pl-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−PL base spread narrowed 13.17 €/MWh tomorrow",
+   "detail": "3 Jan 2027: spread −2.38 €/MWh (DE 155.70, PL 158.08), from +10.79 the day before.",
+   "link": "de/prices/drift",
+   "partner": "PL",
+   "rule": "dod",
+   "move": -13.17
+  },
+  {
+   "id": "de-sp-dod-dk1-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−DK1 base spread narrowed 5.26 €/MWh tomorrow",
+   "detail": "3 Jan 2027: spread −2.26 €/MWh (DE 155.70, DK1 157.96), from −7.52 the day before.",
+   "link": "de/prices/drift",
+   "partner": "DK1",
+   "rule": "dod",
+   "move": 5.26
+  },
+  {
+   "id": "de-sp-drift-dk1-2027-01-03",
+   "date": "2027-01-03",
+   "level": "event",
+   "title": "DE−DK1 spread drifting: 7-day average 10.17 €/MWh below its 30-day average",
+   "detail": "3 Jan 2027: 7-day average −10.25 €/MWh, 30-day −0.08 €/MWh (DE minus DK1).",
+   "link": "de/prices/drift",
+   "partner": "DK1",
+   "rule": "drift",
+   "move": -10.17,
+   "prev": -9.17
+  },
   {
    "id": "de-base-hi-2027-01-02",
    "date": "2027-01-02",
